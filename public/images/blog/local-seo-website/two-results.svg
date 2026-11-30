@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="600" fill="#f7f7f4"/>
+  <rect x="190" y="24" width="420" height="72" rx="10" fill="#191c19"/>
+  <text x="400" y="70" font-size="28" fill="#ffffff" text-anchor="middle" font-weight="bold">「地域名＋業種」で検索</text>
+  <line x1="300" y1="96" x2="205" y2="146" stroke="#806222" stroke-width="4"/>
+  <polygon points="195,152 214,150 204,138" fill="#806222"/>
+  <line x1="500" y1="96" x2="595" y2="146" stroke="#806222" stroke-width="4"/>
+  <polygon points="605,152 586,150 596,138" fill="#806222"/>
+  <rect x="30" y="156" width="355" height="250" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="207" y="200" font-size="26" fill="#806222" text-anchor="middle" font-weight="bold">地図の枠</text>
+  <text x="207" y="232" font-size="22" fill="#41483c" text-anchor="middle">（ローカル検索結果）</text>
+  <text x="54" y="282" font-size="24" fill="#191c19">出るもの：Googleビジ</text>
+  <text x="54" y="314" font-size="24" fill="#191c19">ネスプロフィール</text>
+  <text x="54" y="358" font-size="24" fill="#191c19">順位：関連性・距離・</text>
+  <text x="54" y="390" font-size="24" fill="#191c19">知名度</text>
+  <rect x="415" y="156" width="355" height="250" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="592" y="200" font-size="26" fill="#806222" text-anchor="middle" font-weight="bold">通常の検索結果</text>
+  <text x="439" y="282" font-size="24" fill="#191c19">出るもの：自社サイト</text>
+  <text x="439" y="314" font-size="24" fill="#191c19">のページ</text>
+  <text x="439" y="358" font-size="24" fill="#191c19">関連性：所在地など</text>
+  <text x="439" y="390" font-size="24" fill="#191c19">多くの要素で決まる</text>
+  <rect x="30" y="436" width="740" height="140" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+  <text x="54" y="480" font-size="24" fill="#191c19" font-weight="bold">2つの枠のつながり</text>
+  <text x="54" y="518" font-size="24" fill="#41483c">サイト→プロフィール：公式サイトは情報源の一つ</text>
+  <text x="54" y="554" font-size="24" fill="#41483c">プロフィール→サイト：ウェブサイト欄から訪問</text>
+</svg>
