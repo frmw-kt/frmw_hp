@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="480" fill="#f7f7f4"/>
+  <text x="400" y="44" text-anchor="middle" font-size="28" font-weight="bold" fill="#191c19">LCPは4つの時間の合計</text>
+
+  <text x="40" y="96" font-size="22" fill="#41483c">ページを開き始める</text>
+  <text x="760" y="96" text-anchor="end" font-size="22" fill="#41483c">最大の要素が表示（LCP）</text>
+
+  <rect x="40" y="112" width="302" height="72" fill="#806222"/>
+  <rect x="342" y="112" width="58" height="72" fill="#f3ead2" stroke="#c9a84c" stroke-width="2"/>
+  <rect x="400" y="112" width="302" height="72" fill="#c9a84c"/>
+  <rect x="702" y="112" width="58" height="72" fill="#f3ead2" stroke="#c9a84c" stroke-width="2"/>
+  <text x="191" y="157" text-anchor="middle" font-size="26" font-weight="bold" fill="#ffffff">1 約40%</text>
+  <text x="371" y="157" text-anchor="middle" font-size="26" font-weight="bold" fill="#191c19">2</text>
+  <text x="551" y="157" text-anchor="middle" font-size="26" font-weight="bold" fill="#191c19">3 約40%</text>
+  <text x="731" y="157" text-anchor="middle" font-size="26" font-weight="bold" fill="#191c19">4</text>
+
+  <text x="40" y="240" font-size="22" font-weight="bold" fill="#191c19">1 TTFB（約40%）</text>
+  <text x="300" y="240" font-size="22" fill="#41483c">HTMLの最初の1バイトが届くまで</text>
+  <text x="40" y="282" font-size="22" font-weight="bold" fill="#191c19">2 読み込みの遅れ（10%未満）</text>
+  <text x="40" y="312" font-size="22" fill="#41483c">　LCPの画像などを読み込み始めるまで</text>
+  <text x="40" y="354" font-size="22" font-weight="bold" fill="#191c19">3 読み込み時間（約40%）</text>
+  <text x="340" y="354" font-size="22" fill="#41483c">LCPの画像そのものの読み込み</text>
+  <text x="40" y="396" font-size="22" font-weight="bold" fill="#191c19">4 表示の遅れ（10%未満）</text>
+  <text x="340" y="396" font-size="22" fill="#41483c">読み込み後、表示されるまで</text>
+
+  <line x1="40" y1="424" x2="760" y2="424" stroke="#e3e2dc" stroke-width="2"/>
+  <text x="40" y="460" font-size="22" fill="#41483c">割合はよく最適化されたページの目安。秒数に換算しない</text>
+</svg>

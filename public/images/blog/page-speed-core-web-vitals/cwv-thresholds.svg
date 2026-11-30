@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="520" fill="#f7f7f4"/>
+  <text x="400" y="50" text-anchor="middle" font-size="28" font-weight="bold" fill="#191c19">Core Web Vitalsの3指標と判定の境目</text>
+  <text x="310" y="110" text-anchor="middle" font-size="24" font-weight="bold" fill="#191c19">良好</text>
+  <text x="500" y="110" text-anchor="middle" font-size="24" font-weight="bold" fill="#191c19">改善が必要</text>
+  <text x="690" y="110" text-anchor="middle" font-size="24" font-weight="bold" fill="#191c19">低速</text>
+
+  <text x="30" y="160" font-size="26" font-weight="bold" fill="#191c19">LCP</text>
+  <text x="30" y="192" font-size="22" fill="#41483c">読み込み</text>
+  <rect x="220" y="130" width="180" height="80" rx="8" fill="#ffffff" stroke="#c9a84c" stroke-width="2"/>
+  <text x="310" y="180" text-anchor="middle" font-size="24" fill="#191c19">2.5秒以下</text>
+  <rect x="410" y="130" width="180" height="80" rx="8" fill="#f3ead2" stroke="#c9a84c" stroke-width="2"/>
+  <text x="500" y="180" text-anchor="middle" font-size="24" fill="#191c19">4秒以下</text>
+  <rect x="600" y="130" width="180" height="80" rx="8" fill="#806222"/>
+  <text x="690" y="180" text-anchor="middle" font-size="24" fill="#ffffff">4秒超</text>
+
+  <text x="30" y="260" font-size="26" font-weight="bold" fill="#191c19">INP</text>
+  <text x="30" y="292" font-size="22" fill="#41483c">操作への反応</text>
+  <rect x="220" y="230" width="180" height="80" rx="8" fill="#ffffff" stroke="#c9a84c" stroke-width="2"/>
+  <text x="310" y="280" text-anchor="middle" font-size="22" fill="#191c19">200ミリ秒以下</text>
+  <rect x="410" y="230" width="180" height="80" rx="8" fill="#f3ead2" stroke="#c9a84c" stroke-width="2"/>
+  <text x="500" y="280" text-anchor="middle" font-size="22" fill="#191c19">500ミリ秒以下</text>
+  <rect x="600" y="230" width="180" height="80" rx="8" fill="#806222"/>
+  <text x="690" y="280" text-anchor="middle" font-size="22" fill="#ffffff">500ミリ秒超</text>
+
+  <text x="30" y="360" font-size="26" font-weight="bold" fill="#191c19">CLS</text>
+  <text x="30" y="392" font-size="22" fill="#41483c">表示のずれ</text>
+  <rect x="220" y="330" width="180" height="80" rx="8" fill="#ffffff" stroke="#c9a84c" stroke-width="2"/>
+  <text x="310" y="380" text-anchor="middle" font-size="24" fill="#191c19">0.1以下</text>
+  <rect x="410" y="330" width="180" height="80" rx="8" fill="#f3ead2" stroke="#c9a84c" stroke-width="2"/>
+  <text x="500" y="380" text-anchor="middle" font-size="24" fill="#191c19">0.25以下</text>
+  <rect x="600" y="330" width="180" height="80" rx="8" fill="#806222"/>
+  <text x="690" y="380" text-anchor="middle" font-size="24" fill="#ffffff">0.25超</text>
+
+  <line x1="30" y1="435" x2="780" y2="435" stroke="#e3e2dc" stroke-width="2"/>
+  <text x="30" y="472" font-size="22" fill="#41483c">判定は実際の利用者の75パーセンタイル（過去28日）</text>
+  <text x="30" y="504" font-size="22" fill="#41483c">モバイルとパソコンは別々。3指標とも良好で合格</text>
+</svg>

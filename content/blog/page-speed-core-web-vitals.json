@@ -1,0 +1,113 @@
+{
+  "slug": "page-speed-core-web-vitals",
+  "title": "ページの表示速度を改善する：Core Web Vitalsの見方と直す順番",
+  "description": "ページの表示速度を改善したいが、PageSpeed Insightsの点数の読み方や制作会社への頼み方が分からない事業者向けに、Core Web Vitals（LCP2.5秒・INP200ミリ秒・CLS0.1以下が良好）の見方、Search Consoleで直す順番、依頼に書く5項目を公式資料で示します。",
+  "date": "2026-11-30",
+  "category": "LP・Webサイト",
+  "readTime": "18分",
+  "keywords": {
+    "primary": "表示速度 改善",
+    "variants": [
+      "Core Web Vitals",
+      "PageSpeed Insights",
+      "ページスピード",
+      "読み込み速度",
+      "LCP"
+    ]
+  },
+  "summary": "表示速度の改善は、Core Web Vitalsの3指標を実際の利用者のデータで確かめ、「低速」のページから直します。PageSpeed Insightsの0〜100の点数は合否ではなく、原因を探すための診断の目安です。良好の基準はLCP2.5秒以下・INP200ミリ秒以下・CLS0.1以下で、訪問の75パーセンタイルをモバイルとパソコンで別々に判定します。",
+  "takeaways": [
+    "表示速度を測るCore Web Vitalsの3指標（LCP・INP・CLS）と、良好・低速の境目",
+    "Search Console、PageSpeed Insightsの実測、ラボの診断を見る順番と、点数の読み方",
+    "「低速」と影響の大きさから直す順番を決める方法と、事業者側で見直せる9点",
+    "LCPの内訳で直す場所が変わる理由と、制作会社に伝える5項目",
+    "業態ごとに先に測るページと、修正後に28日間の実測で確かめる方法"
+  ],
+  "content": "<p>ページの表示速度を改善するには、GoogleのCore Web Vitals（コア ウェブ バイタル）の3つの指標を実際に訪れた人のデータで確かめ、「低速」と判定されたページから直します。3つの指標は読み込みの速さを表すLCP、操作への反応を表すINP、表示のずれを表すCLSで、良好の基準はLCPが2.5秒以下、INPが200ミリ秒以下、CLSが0.1以下です（<a href=\"#source-sc-cwv-report\">Search Console ヘルプ：Core Web Vitals レポート</a>）。</p><p>判定はモバイルとパソコンで別々に、訪問の75パーセンタイル（訪問を速い順に並べたとき、75%の位置にくる値）で行い、3つとも良好ならページは合格です（<a href=\"#source-webdev-vitals\">web.dev：Web Vitals</a>）。PageSpeed Insightsに出る点数（0〜100）は、合格の判定とは別の、シミュレーションによる診断の結果です（<a href=\"#source-psi-about\">PageSpeed Insights について</a>）。</p><p>この記事は、Googleの公式資料で確認できることをもとに、Search ConsoleとPageSpeed Insightsを見る順番、直す順番、制作会社への伝え方を整理します。指標の基準と画面の名称は、2026年11月30日時点の公式情報に基づきます。</p><h2>表示速度はCore Web Vitalsの3指標で測る</h2><p>ページの表示速度は、Googleが示すCore Web Vitalsの3指標（LCP・INP・CLS）で測り、指標ごとに「良好」「改善が必要」「低速」の3段階で判定されます。Googleの日本語の資料では、Core Web Vitalsは「ウェブに関する主な指標」とも訳されています。</p><p>読み込み速度（ページスピード）だけでなく、操作への反応と表示の安定も含む点が、一般にいう「表示速度」より広いところです。web.devは、現在のCore Web Vitalsは読み込み、インタラクティブ性、視覚的な安定性の3つの側面に焦点を当てているとしています（<a href=\"#source-webdev-vitals\">web.dev：Web Vitals</a>）。</p><table><thead><tr><th>指標</th><th>測るもの</th></tr></thead><tbody><tr><td>LCP（Largest Contentful Paint）</td><td>ページを開き始めてから、画面に見える最も大きな画像・動画・文字のかたまりが表示されるまでの時間</td></tr><tr><td>INP（Interaction to Next Paint）</td><td>訪問中のクリック・タップ・キー操作に画面が反応するまでの時間のうち、最も長かったもの（外れ値は除く）</td></tr><tr><td>CLS（Cumulative Layout Shift）</td><td>表示中にレイアウトが予期せずずれた量の合計（単位のない数値。0ならずれなし）</td></tr></tbody></table><p>根拠：<a href=\"#source-sc-cwv-report\">Search Console ヘルプ：Core Web Vitals レポート</a>。3つの指標はどれも小さいほど良く、LCPは4秒、INPは500ミリ秒、CLSは0.25を超えると「低速」です。</p><figure><img src=\"/images/blog/page-speed-core-web-vitals/cwv-thresholds.svg\" alt=\"LCPは2.5秒以下が良好・4秒以下が改善が必要・4秒超が低速、INPは200ミリ秒以下・500ミリ秒以下・500ミリ秒超、CLSは0.1以下・0.25以下・0.25超で判定されることを示した表形式の図\" width=\"800\" height=\"520\"><figcaption>図1 Core Web Vitalsの3指標と判定の境目。Search Console ヘルプ「Core Web Vitals レポート」、web.dev「Web Vitals」をもとに作成（Framework作成）</figcaption></figure><p>Search Consoleでは、ページのまとまり（URLグループ）のステータスは3指標のうち最も悪いものになります。たとえばCLSが「低速」でINPが「良好」なら、そのグループは「低速」です（<a href=\"#source-sc-cwv-report\">Core Web Vitals レポート</a>）。</p><p>判定に使うのは、過去28日間の実際の利用者のデータ（フィールドデータ）です。Googleは、75パーセンタイルに注目するのは、条件の厳しい端末やネットワークでも大多数の利用者に良い体験を届けるためだと説明しています（<a href=\"#source-psi-about\">PageSpeed Insights について</a>）。</p><h2>検索順位への影響は、考慮されるが上位は保証されない</h2><p>Core Web Vitalsは、Googleのコア ランキング システムが順位を決めるときに考慮する要素の1つですが、良好な結果が出ても検索結果での上位表示が保証されるわけではありません（<a href=\"#source-gsc-cwv\">Google 検索セントラル：Core Web Vitals と Google 検索の検索結果について</a>、<a href=\"#source-gsc-page-exp\">ページ エクスペリエンスと Google 検索結果への影響</a>）。</p><p>Googleは、このスコアはサイト全体の利用者の体験を良くするためのもので、SEO（検索エンジン最適化）のためだけに満点を目指すのは有効な時間の使い方とは言えないとしています。そのうえで、検索語句に合う役立つコンテンツが多数ある場合には、順位を上げるうえで優れたページ エクスペリエンスが重要になるとしています（<a href=\"#source-gsc-page-exp\">ページ エクスペリエンス</a>）。</p><p>広告でも、Google広告の品質スコアを高める方法の1つとして、ランディングページ（広告をクリックした人が最初に開くページ）の読み込み速度の改善が挙がっています。同じヘルプは、ページの読み込み速度が、ユーザーが商品を購入するか離脱するかを左右することもあるとしています（<a href=\"#source-gads-qs\">Google 広告ヘルプ：品質スコアを使って広告のパフォーマンスを高める 5 つの方法</a>）。</p><p>公式資料のこうした書き方から、この記事では表示速度の改善を、順位を直接上げる作業ではなく、検索や広告から来た人がページを見る前に離れるのを防ぐ作業として扱います。SEO全体で何から手を付けるかは<a href=\"/blog/seo-basics-for-smb\">SEO対策のやり方の基本</a>で整理しています。</p><h2>見る順番はSearch Console、実測、ラボの診断</h2><p>表示速度の状態は、Search Consoleの「Core Web Vitals レポート」でどのページ群が遅いかを見て、PageSpeed Insightsで代表のURLの実測データを確かめ、最後に同じ画面の下にあるラボの診断で原因の候補を探す順に確かめます。</p><p>実際の利用者のデータを先に見て、シミュレーションは原因を探すときに使う、という役割の分け方です。</p><table><thead><tr><th>見る場所</th><th>データ</th><th>分かること</th><th>気をつける点</th></tr></thead><tbody><tr><td>Search Console「Core Web Vitals レポート」</td><td>実際の利用者（過去28日）</td><td>似たページをまとめたURLグループごとのステータスと問題の種類</td><td>サイトの所有者の確認が必要。特定のURLを調べる用途ではない</td></tr><tr><td>PageSpeed Insightsの上部（実測）</td><td>CrUX（Chromeの利用者の匿名の実測データ。過去28日、毎日更新）</td><td>このURLとオリジン（サイト全体）の指標と合否。モバイルとパソコン別</td><td>訪問が少ないとオリジンのデータに切り替わるか、表示されない</td></tr><tr><td>PageSpeed Insightsの下部（ラボデータ）</td><td>Lighthouseによる1回の読み込みのシミュレーション</td><td>0〜100の点数、改善の候補、LCPの内訳</td><td>INPは測れない。実際の体験と一致しないことがある</td></tr></tbody></table><p>根拠：<a href=\"#source-sc-cwv-report\">Core Web Vitals レポート</a>、<a href=\"#source-psi-about\">PageSpeed Insights について</a>、<a href=\"#source-webdev-vitals\">web.dev：Web Vitals</a>、<a href=\"#source-webdev-business\">web.dev：ビジネスの意思決定者向けに Core Web Vitals を最適化する</a>。ラボではINPの代わりにTBT（読み込み中に操作を受け付けられなかった時間の合計）が使われます。</p><p>web.devは、PageSpeed Insightsで実測データがあるなら常にそちらを優先して見るよう勧め、ラボと実測のLCPが食い違うときは実測のほうが体験を正確に表している可能性が高いとしています（<a href=\"#source-webdev-lcp\">web.dev：Largest Contentful Paint を最適化する</a>）。</p><figure><img src=\"/images/blog/page-speed-core-web-vitals/check-order.svg\" alt=\"Search ConsoleのCore Web Vitalsレポートで低速のURLグループを探し、PageSpeed Insightsの実測データ、ラボの診断の順に見て、制作会社に伝え、修正後にトラッキングを開始して28日間で確かめる5段階の流れの図\" width=\"800\" height=\"700\"><figcaption>図2 表示速度を確かめる順番。Search Console ヘルプ「Core Web Vitals レポート」、web.dev「Largest Contentful Paint を最適化する」の内容を、確かめる順に並べたもの（Framework作成）</figcaption></figure><p>実測データが出ないのは、ページが公開されたばかりか、訪問が少ない場合です。そのときPageSpeed Insightsはオリジンのデータを表示し、それも足りなければ実測データは表示されません（<a href=\"#source-psi-about\">PageSpeed Insights について</a>）。実測が出ないサイトでは、ラボの診断を手がかりにし、直す前後で同じ条件のラボの値を比べます。Search Consoleの登録と基本の見方は<a href=\"/blog/search-console-guide\">Search Consoleの使い方</a>で扱っています。</p><h2>PageSpeed Insightsの点数は合否ではなく診断の目安</h2><p>PageSpeed Insightsの0〜100の点数はLighthouseのシミュレーションによるもので、90以上が良好、50〜89が改善が必要、50未満が不良とされますが、Core Web Vitalsの合格・不合格を決めるのは実測データです（<a href=\"#source-psi-about\">PageSpeed Insights について</a>）。</p><p>同じ資料のよくある質問は、ラボのデータが良好でも実際の利用者の体験が良いとは限らないとし、ページを変えていなくても点数が実行のたびに変わる原因として、ネットワークや端末の状況を挙げています。モバイルのラボは、中程度の性能の端末とモバイル回線を想定して読み込みを再現しています（<a href=\"#source-psi-about\">PageSpeed Insights について</a>。英語版と照合）。</p><p>そのため、制作会社との目標を「点数を90以上にする」にすると、実際の利用者の体験とずれることがあります。この記事では、目標は「対象のURLグループのモバイルのLCPを、実測で2.5秒以下にする」のように、指標と実測の基準で決めることを勧めます。点数は、直す前後の変化と改善の候補を見るために使います。</p><h2>直す順番は「低速」から、影響の大きいページを優先する</h2><p>Search Console ヘルプは、まず「低速」の問題をすべて直し、次に影響するURLが最も多い問題か、最も重要なURLに影響する問題から取り組むことを勧めています（<a href=\"#source-sc-cwv-report\">Core Web Vitals レポート</a>）。「改善が必要」のURLは、直す余地はあるものの「低速」より重要度は低いとされています。</p><p>同じグループの例のURLは表示回数の多い順に並んでいるので、上から順に直すとステータスへの影響が最も大きくなります（同）。ステータスと影響の大きさを組み合わせると、直す順番は4段階になります。</p><figure><img src=\"/images/blog/page-speed-core-web-vitals/fix-priority.svg\" alt=\"縦に低速と改善が必要、横に影響するURLが多いか重要なページとそれ以外をとり、低速で影響が大きいものを1番目、低速のそれ以外を2番目、改善が必要で影響が大きいものを3番目、それ以外を4番目に直すことを示した図\" width=\"800\" height=\"520\"><figcaption>図3 直す順番。Search Console ヘルプ「Core Web Vitals レポート」の優先順位をもとに、重要なページの例を足して並べたもの（Framework作成）</figcaption></figure><p>「重要なURL」が何かは公式資料では決められていないため、この記事では、広告のリンク先、問い合わせや予約の直前に読まれるページ、検索からの入口になっているページを重要なページとします。入口のページはGA4（Googleアナリティクス4）のランディング ページ レポートで確かめられ、手順は<a href=\"/blog/website-inquiry-increase\">ホームページの問い合わせを増やす方法</a>で扱っています。</p><p>Search Console ヘルプは、技術者でない人向けの一般的な修正として、画像やスクリプトなどのリソースを含めた1ページのサイズを500KB未満にすること、モバイルで最高のパフォーマンスを出すにはリソースの数を1ページ50までにすることも挙げています（<a href=\"#source-sc-cwv-report\">Core Web Vitals レポート</a>。英語版と照合）。</p><h2>画像・動画・タグ・転送は、事業者側の判断で減らせる</h2><p>web.devは、サイトのコードを書かない事業者側でも判断できる原因として、印刷用の大きな画像、ページ上部の動画やカルーセル、広告やメールのリンクの転送（リダイレクト）、使っていないプラグインやタグ、後から差し込まれるバナーなどを挙げています（<a href=\"#source-webdev-business\">web.dev：ビジネスの意思決定者向けに Core Web Vitals を最適化する</a>）。</p><p>次の9点は、web.devの内容をFrameworkが指標ごとに確かめやすい順に並べたものです。LCPに関わる1〜5は、ページに何を載せ、どこへリンクするかという判断なので、制作会社に頼む前に社内で決められます。</p><table><thead><tr><th>番号・指標</th><th>確かめること</th><th>見直し方</th></tr></thead><tbody><tr><td>1 LCP</td><td>画像を印刷用の高い解像度のまま載せていないか</td><td>デザイン会社などにはウェブ用に最適化した画像をもらう</td></tr><tr><td>2 LCP</td><td>ページ上部に動画や、複数の画像を切り替えるカルーセルを置いていないか</td><td>動画はページの下のほうに置く。カルーセルを使うかを見直す</td></tr><tr><td>3 LCP</td><td>広告やメールのリンクが転送を何度も経ていないか（短縮URLの重ね掛け、wwwやhttpsへの転送）</td><td>転送されない最終のURLをリンク先にする</td></tr><tr><td>4 LCP</td><td>UTM（流入元を見分けるためにURLに付ける文字列）でキャッシュが効かなくなっていないか</td><td>CDNやサーバーの担当者に、UTMを無視してキャッシュする設定を確かめる</td></tr><tr><td>5 LCP</td><td>比較のためのABテストのツールが、表示を待たせていないか</td><td>テストするページ・利用者・期間に絞り、終わったら外す</td></tr><tr><td>6 CLS</td><td>スクロールして後から読み込む画像の場所を、テンプレートが確保しているか</td><td>確保しないテンプレートなら変更を検討する</td></tr><tr><td>7 CLS</td><td>本文の途中の広告や、読み込み後にページ上部へ出るCookieの通知・特典のバナーがないか</td><td>通知やバナーは本文の上に重ねて表示する</td></tr><tr><td>8 INP</td><td>使っていないプラグイン・ウィジェットや、終わったキャンペーンのタグが残っていないか</td><td>削除する。タグマネージャーのタグも定期的に整理する</td></tr><tr><td>9 INP</td><td>地図の埋め込みなど重いウィジェットを、不要なページでも読み込んでいないか</td><td>必要なページだけで読み込む</td></tr></tbody></table><p>根拠：<a href=\"#source-webdev-business\">web.dev：ビジネスの意思決定者向けに Core Web Vitals を最適化する</a>（英語版と照合）。CDN（コンテンツ配信ネットワーク）は、サイトの複製を利用者の近くのサーバーから配信する仕組みです。ABテストの比べ方と、終わった後にテスト用の設定を外す手順は<a href=\"/blog/lp-ab-test\">LPのABテストのやり方</a>にまとめています。</p><h2>LCPは4つの内訳のどこが長いかで直す場所が変わる</h2><p>LCPは、TTFB（HTMLの最初の1バイトが届くまで）、読み込みの遅れ、読み込み時間、表示の遅れの4つの時間に分けられ、その合計がLCPになるので、どの内訳が長いかで直す場所が変わります（<a href=\"#source-webdev-lcp\">web.dev：Largest Contentful Paint を最適化する</a>）。</p><p>web.devは、よく最適化されたページの目安として、TTFBと読み込み時間がそれぞれ約40%、2つの「遅れ」がそれぞれ10%未満としています。ただし割合は目安で、2.5秒の基準に当てはめて秒数に換算しないよう注意しています（同。英語版と照合）。</p><figure><img src=\"/images/blog/page-speed-core-web-vitals/lcp-breakdown.svg\" alt=\"LCPをTTFB約40%、読み込みの遅れ10%未満、読み込み時間約40%、表示の遅れ10%未満の4つの時間の合計として横に並べた図\" width=\"800\" height=\"480\"><figcaption>図4 LCPの4つの内訳と、よく最適化されたページでの割合の目安。web.dev「Largest Contentful Paint を最適化する」をもとに作成（Framework作成）</figcaption></figure><p>内訳を見るのは、1か所だけ直しても効かない場合があるからです。web.devは、画像を圧縮して読み込み時間を短くしても、JavaScriptが読み終わるまで画像を隠すページでは、短くなった分が表示の遅れに移るだけでLCPは改善しない例を示しています（<a href=\"#source-webdev-lcp\">Largest Contentful Paint を最適化する</a>）。</p><p>LCPが4つの合計という定義なので、サーバーの変更で短くなるTTFBが長くないページでは、サーバーを変えてもLCPはほとんど縮みません。内訳はPageSpeed Insightsの下部の診断で確かめられます（同）。</p><p>制作会社側の修正のうち、Chromeのチームが多くのサイトで効果が大きく実装しやすいとして挙げる方法は次のとおりです（<a href=\"#source-webdev-top\">web.dev：Core Web Vitals を改善する最も効果的な方法</a>。英語版と照合）。</p><ul><li><strong>LCP</strong>：LCPの画像をHTMLから見つけられる形で読み込み、fetchpriority=\"high\"で優先する。LCPの画像からはloading=\"lazy\"（遅延読み込み）を外す。CDNを使ってTTFBを短くする</li><li><strong>CLS</strong>：画像にwidth・height属性などで大きさを指定し、場所を先に確保する。戻る・進むで前の状態をすぐ表示できる仕組み（bfcache）を使えるようにする</li><li><strong>INP</strong>：長い処理（50ミリ秒を超えるタスク）を分けて、操作に反応する隙間を作る。不要なJavaScriptを減らす</li></ul><h2>制作会社には、指標・URL・値・内訳・確かめ方を伝える</h2><p>制作会社に表示速度の改善を頼むときは、①どの指標がどのステータスか、②対象のURLグループ、③実測の値、④原因の候補（LCPならどの内訳が長いか）、⑤直ったことの確かめ方と時期、の5項目をそろえて伝えます。</p><p>Search Console ヘルプも、技術者でない人は優先順位を付けたうえで、レポートをエンジニアやページの更新担当者と共有するよう勧めています（<a href=\"#source-sc-cwv-report\">Core Web Vitals レポート</a>）。問題の詳細ページは共有のボタンでリンクを渡せます。</p><table><thead><tr><th>項目</th><th>書き方の例（数値は仮定）</th><th>確かめる場所</th></tr></thead><tbody><tr><td>1 指標とステータス</td><td>モバイルのLCPが「低速」</td><td>Core Web Vitals レポート</td></tr><tr><td>2 対象のURLグループ</td><td>サービス紹介のページ群（例のURLを添える）</td><td>同レポートの例のURL</td></tr><tr><td>3 実測の値</td><td>75パーセンタイルで4.5秒（仮定）</td><td>PageSpeed Insightsの上部</td></tr><tr><td>4 原因の候補</td><td>LCPの内訳で読み込みの遅れが長い</td><td>PageSpeed Insightsの下部の診断</td></tr><tr><td>5 確かめ方と時期</td><td>公開後に［トラッキングを開始］し、28日後に合否を確認</td><td>Core Web Vitals レポート</td></tr></tbody></table><p>web.devは、表示速度は一度で終わる作業ではなく、改善の後も悪化しないよう定期的な監視と保守が必要だとしています（<a href=\"#source-webdev-business\">ビジネスの意思決定者向けに Core Web Vitals を最適化する</a>）。依頼のときは、公開後の確認と、新しいプラグインやタグを足すときの確認を、保守の範囲に入れるかも決めます。</p><p>外注の費用は、直す指標とテンプレート（同じ作りのページ群）の数、サーバーやCDNの変更を含むかで作業の量が変わります。費用の相場は一次資料で確かめられないため、この記事では金額を示しません。Search ConsoleとPageSpeed Insightsでの確認と、上の9点の見直しは社内で進められます。見積もりの行ごとに確かめる点は<a href=\"/blog/website-production-request\">ホームページ制作の依頼前に決めること</a>で整理しています。</p><h2>業態で変わるのは、先に測るページと確かめる部品</h2><p>問い合わせ型、予約・来店型、EC型では、問い合わせ・予約・購入の直前に読まれるページが違うので、先に測るページと、9点のうちどれから確かめるかが変わります。</p><table><thead><tr><th>業態</th><th>先に測るページ</th><th>先に確かめる点（9点の番号）</th></tr></thead><tbody><tr><td>問い合わせ型（工務店・士業・BtoBサービス）</td><td>広告のリンク先、サービス・事例のページ、フォームのページ</td><td>施工例などの大きな画像（1）、上部の動画・カルーセル（2）、計測やチャットのタグ（8）</td></tr><tr><td>予約・来店型（店舗・クリニック）</td><td>トップ、メニュー・料金、アクセスのページ</td><td>地図の埋め込み（9）、予約システムへの転送（3）、上部に後から出る特典のバナー（7）</td></tr><tr><td>EC型（ネットショップ）</td><td>商品一覧、商品ページ</td><td>商品画像の大きさと場所の確保（1・6）、ABテストのツール（5）</td></tr></tbody></table><p>EC型の商品一覧について、web.devは、1,000点の商品を並べるような大きく複雑なページは表示に時間がかかるため、ページを分けることを検討するよう勧めています（<a href=\"#source-webdev-business\">ビジネスの意思決定者向けに Core Web Vitals を最適化する</a>）。</p><p>表の番号は確かめる順番の例です。どの業態でも、Search Consoleの判定はモバイルとパソコンで分かれるので、スマホから訪れる人が多いサイトではモバイルの判定から見ます。フォームの項目や入力のしやすさは、<a href=\"/blog/form-optimization-efo\">EFO（入力フォーム最適化）の点検表</a>で別に確かめます。</p><h2>直したら［トラッキングを開始］し、28日間の実測で確かめる</h2><p>修正を公開したら、Search Consoleの問題の詳細ページで［トラッキングを開始］を押し、28日間のモニタリングでどのURLにも問題が出なければ、その問題は解決したと判断されます（<a href=\"#source-sc-cwv-report\">Search Console ヘルプ：Core Web Vitals レポート</a>）。</p><p>［トラッキングを開始］を押しても、再インデックス登録などをGoogleが行うわけではなく、CrUXのデータの4週間のモニタリングが始まるだけです。1つのURLでも問題が出れば未解決とされ、直し直したら検証の詳細ページの［新しい検証を開始］で期間をやり直します（同）。</p><figure><img src=\"/images/blog/page-speed-core-web-vitals/validation-timeline.svg\" alt=\"修正を公開し、トラッキングを開始すると28日間のモニタリングが始まり、どのURLでも問題が出なければ合格、1つでも出れば不合格となり、もう一度直して新しい検証を開始する流れの図\" width=\"800\" height=\"460\"><figcaption>図5 修正を確かめるまでの流れ。Search Console ヘルプ「Core Web Vitals レポート」、「PageSpeed Insights について」をもとに作成（Framework作成）</figcaption></figure><p>PageSpeed Insightsの実測も過去28日間の集計という定義なので、修正の直後は修正前の訪問が混ざり、修正後の訪問だけの値になるのは28日たってからです。修正の前に、対象のURLの実測の値とラボの点数を日付つきで控えておくと、前後を比べられます。</p><p>計測のタグを新しく足すときは、9点の8のとおり使わなくなったタグも合わせて整理します。何を成果として測るかの決め方は<a href=\"/blog/conversion-tracking-design\">コンバージョン計測の設計</a>で扱っています。</p><h2>まとめ</h2><p>まず、Search Consoleの「Core Web Vitals レポート」を開き、モバイルに「低速」のURLグループがあるかを確かめてください。あれば例のURLをPageSpeed Insightsに入れ、実測の値とLCPの内訳を日付つきで控えます。次に9点のうち社内で判断できるものを直し、残りは5項目をそろえて制作会社に依頼します。公開後は［トラッキングを開始］を押し、28日後の判定で効果を確かめます。</p>",
+  "faq": [
+    {
+      "question": "PageSpeed Insightsの点数は何点あれば合格ですか？",
+      "answer": "PageSpeed Insightsの点数に「合格点」という区分はなく、公式ドキュメント「PageSpeed Insights について」は90以上を良好、50〜89を改善が必要、50未満を不良としています。Core Web Vitalsの合格はこの点数ではなく、実際の利用者のデータでLCP・INP・CLSの75パーセンタイルがすべて良好かで決まります。同じ資料は、ラボの点数が良くても実際の体験が良いとは限らないとしています。"
+    },
+    {
+      "question": "何も変えていないのに、Search Consoleのステータスが「良好」から「改善が必要」に変わったのはなぜですか？",
+      "answer": "Search Console ヘルプ「Core Web Vitals レポート」によると、多くのページが境目の近くにあった場合、アクセスの急増や画像を配信するサービスの遅延など、サイト全体に及ぶ小さな変化でステータスが変わることがあります。可能性は低いとしつつ、広く使われるブラウザの更新や遅い回線の利用者の増加など、利用者側の変化も挙げられています。グループのLCP・INP・CLSの値が境目に近いかを確かめます。"
+    },
+    {
+      "question": "PageSpeed Insightsで実測データが表示されないのはなぜですか？",
+      "answer": "公式ドキュメント「PageSpeed Insights について」によると、実測データはChromeの利用者のデータ（CrUX）に十分な件数があるページだけに表示されます。公開されたばかりのページや訪問の少ないページはサイト全体（オリジン）のデータに切り替わり、それも足りなければ表示されません。その場合はラボの診断で原因の候補を探し、直す前後で同じ条件の値を比べます。"
+    },
+    {
+      "question": "サーバーを変えれば表示速度は改善しますか？",
+      "answer": "サーバーの変更で主に短くなるのは、HTMLの最初の1バイトが届くまでの時間（TTFB）です。web.dev「Largest Contentful Paint を最適化する」はLCPをTTFBを含む4つの時間の合計としているため、画像の読み込み開始の遅れや表示の遅れが長いページでは、サーバーを変えてもLCPはあまり縮みません。PageSpeed Insightsの診断で内訳を確かめてから判断します。"
+    }
+  ],
+  "cta": {
+    "lead": "Search ConsoleとPageSpeed Insightsの数値から、直す順番と制作会社に伝える内容を一緒に整理します。"
+  },
+  "sources": [
+    {
+      "id": "sc-cwv-report",
+      "title": "Core Web Vitals レポート",
+      "publisher": "Search Console ヘルプ",
+      "url": "https://support.google.com/webmasters/answer/9205520?hl=ja",
+      "accessedAt": "2026-11-30"
+    },
+    {
+      "id": "webdev-vitals",
+      "title": "Web Vitals",
+      "publisher": "web.dev（Google）",
+      "url": "https://web.dev/articles/vitals?hl=ja",
+      "accessedAt": "2026-11-30"
+    },
+    {
+      "id": "psi-about",
+      "title": "PageSpeed Insights について",
+      "publisher": "Google for Developers",
+      "url": "https://developers.google.com/speed/docs/insights/v5/about?hl=ja",
+      "accessedAt": "2026-11-30"
+    },
+    {
+      "id": "gsc-cwv",
+      "title": "Core Web Vitals と Google 検索の検索結果について",
+      "publisher": "Google 検索セントラル",
+      "url": "https://developers.google.com/search/docs/appearance/core-web-vitals?hl=ja",
+      "accessedAt": "2026-11-30"
+    },
+    {
+      "id": "gsc-page-exp",
+      "title": "ページ エクスペリエンスと Google 検索結果への影響",
+      "publisher": "Google 検索セントラル",
+      "url": "https://developers.google.com/search/docs/appearance/page-experience?hl=ja",
+      "accessedAt": "2026-11-30"
+    },
+    {
+      "id": "gads-qs",
+      "title": "品質スコアを使って広告のパフォーマンスを高める 5 つの方法",
+      "publisher": "Google 広告ヘルプ",
+      "url": "https://support.google.com/google-ads/answer/6167130?hl=ja",
+      "accessedAt": "2026-11-30"
+    },
+    {
+      "id": "webdev-lcp",
+      "title": "Largest Contentful Paint を最適化する",
+      "publisher": "web.dev（Google）",
+      "url": "https://web.dev/articles/optimize-lcp?hl=ja",
+      "accessedAt": "2026-11-30"
+    },
+    {
+      "id": "webdev-top",
+      "title": "Core Web Vitals を改善する最も効果的な方法",
+      "publisher": "web.dev（Google）",
+      "url": "https://web.dev/articles/top-cwv?hl=ja",
+      "accessedAt": "2026-11-30"
+    },
+    {
+      "id": "webdev-business",
+      "title": "ビジネスの意思決定者向けに Core Web Vitals を最適化する",
+      "publisher": "web.dev（Google）",
+      "url": "https://web.dev/articles/optimize-cwv-business?hl=ja",
+      "accessedAt": "2026-11-30"
+    }
+  ]
+}

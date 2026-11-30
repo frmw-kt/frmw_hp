@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#c9a84c"/>
+    </marker>
+  </defs>
+  <rect width="800" height="460" fill="#f7f7f4"/>
+  <text x="400" y="44" text-anchor="middle" font-size="28" font-weight="bold" fill="#191c19">修正を確かめるまでの流れ</text>
+
+  <rect x="40" y="80" width="190" height="100" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+  <text x="135" y="138" text-anchor="middle" font-size="24" font-weight="bold" fill="#191c19">修正を公開</text>
+  <line x1="232" y1="130" x2="262" y2="130" stroke="#c9a84c" stroke-width="4" marker-end="url(#arrow)"/>
+
+  <rect x="268" y="80" width="230" height="100" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="2"/>
+  <text x="383" y="122" text-anchor="middle" font-size="24" font-weight="bold" fill="#191c19">［トラッキング</text>
+  <text x="383" y="156" text-anchor="middle" font-size="24" font-weight="bold" fill="#191c19">を開始］</text>
+  <line x1="500" y1="130" x2="530" y2="130" stroke="#c9a84c" stroke-width="4" marker-end="url(#arrow)"/>
+
+  <rect x="536" y="80" width="224" height="100" rx="10" fill="#806222"/>
+  <text x="648" y="122" text-anchor="middle" font-size="24" font-weight="bold" fill="#ffffff">28日間の</text>
+  <text x="648" y="156" text-anchor="middle" font-size="24" font-weight="bold" fill="#ffffff">モニタリング</text>
+
+  <line x1="600" y1="182" x2="215" y2="236" stroke="#c9a84c" stroke-width="4" marker-end="url(#arrow)"/>
+  <line x1="680" y1="182" x2="585" y2="236" stroke="#c9a84c" stroke-width="4" marker-end="url(#arrow)"/>
+
+  <rect x="40" y="244" width="350" height="110" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="2"/>
+  <text x="215" y="290" text-anchor="middle" font-size="22" fill="#41483c">どのURLでも問題が出ない</text>
+  <text x="215" y="330" text-anchor="middle" font-size="26" font-weight="bold" fill="#191c19">→「合格」</text>
+
+  <rect x="410" y="244" width="350" height="110" rx="10" fill="#f3ead2" stroke="#c9a84c" stroke-width="2"/>
+  <text x="585" y="282" text-anchor="middle" font-size="22" fill="#41483c">1つのURLでも出る→「不合格」</text>
+  <text x="585" y="314" text-anchor="middle" font-size="22" fill="#41483c">もう一度直して</text>
+  <text x="585" y="342" text-anchor="middle" font-size="22" font-weight="bold" fill="#191c19">［新しい検証を開始］</text>
+
+  <line x1="40" y1="380" x2="760" y2="380" stroke="#e3e2dc" stroke-width="2"/>
+  <text x="40" y="414" font-size="22" fill="#41483c">PageSpeed Insightsの実測も過去28日の集計なので、</text>
+  <text x="40" y="444" font-size="22" fill="#41483c">修正の直後は修正前の訪問が混ざる</text>
+</svg>

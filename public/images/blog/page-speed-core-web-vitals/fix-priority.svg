@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="520" fill="#f7f7f4"/>
+  <text x="400" y="44" text-anchor="middle" font-size="28" font-weight="bold" fill="#191c19">直す順番：ステータス×影響の大きさ</text>
+
+  <text x="375" y="104" text-anchor="middle" font-size="22" font-weight="bold" fill="#191c19">影響するURLが多い</text>
+  <text x="375" y="132" text-anchor="middle" font-size="22" font-weight="bold" fill="#191c19">または重要なページ</text>
+  <text x="640" y="118" text-anchor="middle" font-size="22" font-weight="bold" fill="#191c19">それ以外</text>
+
+  <text x="40" y="215" font-size="24" font-weight="bold" fill="#191c19">「低速」</text>
+  <rect x="230" y="152" width="290" height="120" rx="10" fill="#806222"/>
+  <text x="375" y="205" text-anchor="middle" font-size="30" font-weight="bold" fill="#ffffff">1番目</text>
+  <text x="375" y="243" text-anchor="middle" font-size="22" fill="#ffffff">最初に直す</text>
+  <rect x="530" y="152" width="230" height="120" rx="10" fill="#c9a84c"/>
+  <text x="645" y="205" text-anchor="middle" font-size="30" font-weight="bold" fill="#191c19">2番目</text>
+  <text x="645" y="243" text-anchor="middle" font-size="22" fill="#191c19">低速は残さない</text>
+
+  <text x="40" y="330" font-size="24" font-weight="bold" fill="#191c19">「改善が</text>
+  <text x="40" y="362" font-size="24" font-weight="bold" fill="#191c19">必要」</text>
+  <rect x="230" y="284" width="290" height="120" rx="10" fill="#f3ead2" stroke="#c9a84c" stroke-width="2"/>
+  <text x="375" y="337" text-anchor="middle" font-size="30" font-weight="bold" fill="#191c19">3番目</text>
+  <text x="375" y="375" text-anchor="middle" font-size="22" fill="#41483c">低速を直した後</text>
+  <rect x="530" y="284" width="230" height="120" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+  <text x="645" y="337" text-anchor="middle" font-size="30" font-weight="bold" fill="#191c19">4番目</text>
+  <text x="645" y="375" text-anchor="middle" font-size="22" fill="#41483c">余力があれば</text>
+
+  <line x1="40" y1="430" x2="760" y2="430" stroke="#e3e2dc" stroke-width="2"/>
+  <text x="40" y="466" font-size="22" fill="#41483c">重要なページの例：広告のリンク先、問い合わせ・予約の</text>
+  <text x="40" y="498" font-size="22" fill="#41483c">直前に読まれるページ、検索からの入口になるページ</text>
+</svg>
