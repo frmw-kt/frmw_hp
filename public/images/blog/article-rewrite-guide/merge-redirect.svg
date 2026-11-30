@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="440" fill="#f7f7f4"/>
+  <defs>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#806222"/></marker>
+  </defs>
+  <g font-size="24" fill="#191c19">
+    <text x="30" y="45" font-weight="bold">同じ検索語で自社の記事が2本出ている</text>
+    <rect x="30" y="75" width="300" height="120" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <text x="50" y="120" font-weight="bold">記事X（残す）</text>
+    <text x="50" y="160">内容を足して書き直す</text>
+    <rect x="30" y="270" width="300" height="120" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <text x="50" y="315" font-weight="bold">記事Y（廃止）</text>
+    <text x="50" y="355">役立つ部分をXへ移す</text>
+    <rect x="470" y="160" width="300" height="140" rx="10" fill="#c9a84c" fill-opacity="0.25" stroke="#c9a84c" stroke-width="2"/>
+    <text x="490" y="210" font-weight="bold">統合後の記事X</text>
+    <text x="490" y="250">YのURLへの訪問も</text>
+    <text x="490" y="285">Xに届く</text>
+  </g>
+  <g stroke="#806222" stroke-width="3" fill="none" marker-end="url(#ar)">
+    <line x1="330" y1="135" x2="462" y2="200"/>
+    <line x1="330" y1="330" x2="462" y2="265"/>
+  </g>
+  <g font-size="22" fill="#806222">
+    <text x="345" y="345">301/308で</text>
+    <text x="345" y="375">転送</text>
+  </g>
+</svg>

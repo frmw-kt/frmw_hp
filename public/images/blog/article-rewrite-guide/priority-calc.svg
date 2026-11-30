@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="500" fill="#f7f7f4"/>
+  <g font-size="24" fill="#191c19">
+    <text x="30" y="50" font-weight="bold">見込めるクリック数の差（数値は仮定・28日間）</text>
+    <text x="30" y="92">＝ 表示回数 ×（比べるCTR − その記事のCTR）</text>
+  </g>
+  <rect x="30" y="120" width="740" height="120" rx="10" fill="#c9a84c" fill-opacity="0.25" stroke="#c9a84c" stroke-width="2"/>
+  <g font-size="24" fill="#191c19">
+    <text x="50" y="165">記事A：表示回数3,000、CTR0.8%</text>
+    <text x="50" y="210" font-weight="bold">3,000 ×（2.0% − 0.8%）＝ 36クリック</text>
+  </g>
+  <rect x="30" y="260" width="740" height="120" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+  <g font-size="24" fill="#191c19">
+    <text x="50" y="305">記事B：表示回数600、CTR0.5%</text>
+    <text x="50" y="350" font-weight="bold">600 ×（2.0% − 0.5%）＝ 9クリック</text>
+  </g>
+  <g font-size="24" fill="#41483c">
+    <text x="30" y="425">比べるCTR 2.0%＝掲載順位が近い自社の記事（仮定）</text>
+    <text x="30" y="470" fill="#806222" font-weight="bold">→ CTRが低いのは記事Bでも、先に直すのは記事A</text>
+  </g>
+</svg>

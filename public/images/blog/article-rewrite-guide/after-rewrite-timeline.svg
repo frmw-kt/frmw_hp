@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="500" fill="#f7f7f4"/>
+  <line x1="110" y1="60" x2="110" y2="440" stroke="#c9a84c" stroke-width="4"/>
+  <g fill="#c9a84c">
+    <circle cx="110" cy="70" r="12"/>
+    <circle cx="110" cy="180" r="12"/>
+    <circle cx="110" cy="290" r="12"/>
+    <circle cx="110" cy="400" r="12"/>
+  </g>
+  <g font-size="22" fill="#806222" font-weight="bold" text-anchor="end">
+    <text x="90" y="62">変更日</text>
+    <text x="90" y="172">同じ日</text>
+    <text x="90" y="282">数日〜</text>
+    <text x="90" y="310">数週間</text>
+    <text x="90" y="392">数週間</text>
+    <text x="90" y="420">たったら</text>
+  </g>
+  <g font-size="24" fill="#191c19">
+    <rect x="140" y="30" width="630" height="80" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <text x="160" y="80">日付・ページ・変えた内容を記録する</text>
+    <rect x="140" y="140" width="630" height="80" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <text x="160" y="190">URL検査でインデックス登録をリクエスト</text>
+    <rect x="140" y="250" width="630" height="80" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <text x="160" y="300">Googleがクロール（すぐ反映される保証はない）</text>
+    <rect x="140" y="360" width="630" height="80" rx="10" fill="#c9a84c" fill-opacity="0.25" stroke="#c9a84c" stroke-width="2"/>
+    <text x="160" y="410" font-weight="bold">変更前と同じ日数の期間を並べて比べる</text>
+  </g>
+</svg>
