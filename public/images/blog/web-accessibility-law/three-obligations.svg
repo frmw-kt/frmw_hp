@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="600" fill="#f7f7f4"/>
+  <text x="400" y="50" text-anchor="middle" font-size="28" font-weight="bold" fill="#191c19">事業者に求められる3つのこと</text>
+  <g>
+    <rect x="30" y="80" width="740" height="140" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <text x="55" y="125" font-size="26" font-weight="bold" fill="#191c19">不当な差別的取扱いの禁止</text>
+    <text x="55" y="165" font-size="24" fill="#41483c">第8条第1項　施行時（2016年）から禁止</text>
+    <text x="55" y="200" font-size="24" fill="#41483c">例：障害を理由にサービスを断る</text>
+  </g>
+  <g>
+    <rect x="30" y="240" width="740" height="140" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="4"/>
+    <text x="55" y="285" font-size="26" font-weight="bold" fill="#806222">合理的配慮の提供</text>
+    <text x="55" y="325" font-size="24" fill="#41483c">第8条第2項　2024年4月1日から義務</text>
+    <text x="55" y="360" font-size="24" fill="#41483c">申し出があったときに、個別に対応する</text>
+  </g>
+  <g>
+    <rect x="30" y="400" width="740" height="170" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <text x="55" y="445" font-size="26" font-weight="bold" fill="#191c19">環境の整備</text>
+    <text x="55" y="485" font-size="24" fill="#41483c">第5条　努力義務のまま</text>
+    <text x="55" y="520" font-size="24" fill="#41483c">申し出の前に、不特定多数に向けて整える</text>
+    <text x="55" y="555" font-size="24" font-weight="bold" fill="#806222">→ ウェブアクセシビリティの向上はここ</text>
+  </g>
+</svg>
