@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="600" fill="#f7f7f4"/>
+  <rect x="20" y="20" width="370" height="400" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <rect x="410" y="20" width="370" height="400" rx="10" fill="#ffffff" stroke="#191c19" stroke-width="2"/>
+  <g font-size="26" font-weight="bold" fill="#191c19">
+    <text x="205" y="66" text-anchor="middle">アカウント全体</text>
+    <text x="595" y="66" text-anchor="middle">投稿ごと</text>
+  </g>
+  <line x1="40" y1="86" x2="370" y2="86" stroke="#e3e2dc" stroke-width="2"/>
+  <line x1="430" y1="86" x2="760" y2="86" stroke="#e3e2dc" stroke-width="2"/>
+  <g font-size="23" fill="#41483c">
+    <text x="40" y="128">選べる期間</text>
+    <text x="40" y="164" fill="#806222" font-weight="bold">過去90日以内</text>
+    <text x="40" y="200">7・14・30・90日など</text>
+    <text x="40" y="236">または任意の期間</text>
+    <text x="40" y="294">主な数字</text>
+    <text x="40" y="330">閲覧数、インタラクション、</text>
+    <text x="40" y="366">新規フォロワー、</text>
+    <text x="40" y="402">シェアしたコンテンツ</text>
+
+    <text x="430" y="128">投稿・リール動画・</text>
+    <text x="430" y="164">ストーリーズ・ライブ</text>
+    <text x="430" y="222">各投稿の</text>
+    <text x="430" y="258">［インサイトを見る］</text>
+    <text x="430" y="294">ストーリーズは開いて上へ</text>
+    <text x="430" y="352">見られる期間</text>
+    <text x="430" y="388" fill="#806222" font-weight="bold">公開から最大2年間</text>
+  </g>
+  <rect x="20" y="440" width="760" height="140" rx="10" fill="#191c19"/>
+  <g font-size="23" fill="#ffffff">
+    <text x="40" y="484">入口　アプリ：プロフェッショナルダッシュボード</text>
+    <text x="40" y="522">　　　PC：instagram.comの［ダッシュボード］</text>
+    <text x="40" y="560">　　　→［インサイト］→［アカウント］か［コンテンツ］</text>
+  </g>
+</svg>

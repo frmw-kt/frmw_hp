@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 820" width="800" height="820" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#806222"/></marker>
+  </defs>
+  <rect width="800" height="820" fill="#f7f7f4"/>
+  <g font-size="24" fill="#191c19">
+    <rect x="20" y="20" width="760" height="90" rx="10" fill="#191c19"/>
+    <text x="40" y="58" fill="#ffffff" font-weight="bold">0 比べる期間をそろえる</text>
+    <text x="40" y="92" fill="#ffffff" font-size="22">同じ長さの期間どうし。投稿した本数も並べる</text>
+
+    <rect x="20" y="150" width="400" height="110" rx="10" fill="#ffffff" stroke="#191c19" stroke-width="2"/>
+    <text x="40" y="194">1 閲覧者が減った？</text>
+    <text x="40" y="232" font-size="22">（届いた人数）</text>
+    <rect x="500" y="150" width="280" height="110" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+    <text x="516" y="194" font-size="22">届く量を確かめる</text>
+    <text x="516" y="230" font-size="22">投稿数・フォロワー</text>
+    <text x="516" y="254" font-size="22">以外の反応</text>
+
+    <rect x="20" y="300" width="400" height="110" rx="10" fill="#ffffff" stroke="#191c19" stroke-width="2"/>
+    <text x="40" y="344">2 インタラクション</text>
+    <text x="40" y="382">　が減った？</text>
+    <rect x="500" y="300" width="280" height="110" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+    <text x="516" y="344" font-size="22">内容を確かめる</text>
+    <text x="516" y="380" font-size="22">反応の多い投稿と比べる</text>
+
+    <rect x="20" y="450" width="400" height="110" rx="10" fill="#ffffff" stroke="#191c19" stroke-width="2"/>
+    <text x="40" y="494">3 プロフィールの</text>
+    <text x="40" y="532">　アクティビティが減った？</text>
+    <rect x="500" y="450" width="280" height="110" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+    <text x="516" y="494" font-size="22">プロフィールの文と</text>
+    <text x="516" y="530" font-size="22">リンクを確かめる</text>
+
+    <rect x="20" y="600" width="400" height="110" rx="10" fill="#ffffff" stroke="#191c19" stroke-width="2"/>
+    <text x="40" y="644">4 問い合わせ・予約・</text>
+    <text x="40" y="682">　購入が減った？</text>
+    <rect x="500" y="600" width="280" height="110" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+    <text x="516" y="644" font-size="22">サイトのページ、</text>
+    <text x="516" y="680" font-size="22">フォーム、計測を確認</text>
+
+    <rect x="20" y="740" width="760" height="60" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <text x="40" y="780" font-size="22" fill="#41483c">1〜3はインサイト、4はInstagramの外の記録で見る</text>
+  </g>
+  <g stroke="#806222" stroke-width="3" fill="none" marker-end="url(#a)">
+    <line x1="220" y1="110" x2="220" y2="144"/>
+    <line x1="420" y1="205" x2="494" y2="205"/>
+    <line x1="420" y1="355" x2="494" y2="355"/>
+    <line x1="420" y1="505" x2="494" y2="505"/>
+    <line x1="420" y1="655" x2="494" y2="655"/>
+    <line x1="220" y1="260" x2="220" y2="294"/>
+    <line x1="220" y1="410" x2="220" y2="444"/>
+    <line x1="220" y1="560" x2="220" y2="594"/>
+  </g>
+  <g font-size="22" fill="#806222" font-weight="bold">
+    <text x="432" y="194">はい</text>
+    <text x="432" y="344">はい</text>
+    <text x="432" y="494">はい</text>
+    <text x="432" y="644">はい</text>
+    <text x="232" y="284">いいえ</text>
+    <text x="232" y="434">いいえ</text>
+    <text x="232" y="584">いいえ</text>
+  </g>
+</svg>
