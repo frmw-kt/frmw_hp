@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="620" fill="#f7f7f4"/>
+  <defs>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#806222"/></marker>
+  </defs>
+  <g font-size="22" font-weight="bold" fill="#806222">
+    <text x="30" y="44">検索結果の上位に並ぶもの</text>
+    <text x="450" y="44">自社で用意するページ</text>
+  </g>
+  <g stroke="#e3e2dc" stroke-width="2" fill="#ffffff">
+    <rect x="20" y="64" width="370" height="96" rx="10"/>
+    <rect x="20" y="174" width="370" height="96" rx="10"/>
+    <rect x="20" y="284" width="370" height="96" rx="10"/>
+    <rect x="20" y="394" width="370" height="96" rx="10"/>
+    <rect x="20" y="504" width="370" height="96" rx="10"/>
+  </g>
+  <g stroke="#c9a84c" stroke-width="2" fill="#c9a84c" fill-opacity="0.2">
+    <rect x="440" y="64" width="340" height="96" rx="10"/>
+    <rect x="440" y="174" width="340" height="96" rx="10"/>
+    <rect x="440" y="284" width="340" height="96" rx="10"/>
+    <rect x="440" y="394" width="340" height="96" rx="10"/>
+    <rect x="440" y="504" width="340" height="96" rx="10"/>
+  </g>
+  <g font-size="24" fill="#191c19">
+    <text x="40" y="104">意味・原因・手順を</text>
+    <text x="40" y="140">説明する記事</text>
+    <text x="40" y="214">比較・選び方・</text>
+    <text x="40" y="250">費用の記事</text>
+    <text x="40" y="324">企業のサービスページ・</text>
+    <text x="40" y="360">料金ページ</text>
+    <text x="40" y="434">地図と店舗の一覧</text>
+    <text x="40" y="544">商品の一覧・</text>
+    <text x="40" y="580">商品ページ</text>
+  </g>
+  <g font-size="24" fill="#191c19">
+    <text x="460" y="104">疑問に答える記事</text>
+    <text x="460" y="214">判断基準・比較表の</text>
+    <text x="460" y="250">ある記事</text>
+    <text x="460" y="324">サービス・料金の</text>
+    <text x="460" y="360">ページを整える</text>
+    <text x="460" y="434">ビジネスプロフィール</text>
+    <text x="460" y="470">と所在地のページ</text>
+    <text x="460" y="544">商品・カテゴリの</text>
+    <text x="460" y="580">ページを整える</text>
+  </g>
+  <g stroke="#806222" stroke-width="3" fill="none" marker-end="url(#ar)">
+    <line x1="392" y1="112" x2="432" y2="112"/>
+    <line x1="392" y1="222" x2="432" y2="222"/>
+    <line x1="392" y1="332" x2="432" y2="332"/>
+    <line x1="392" y1="442" x2="432" y2="442"/>
+    <line x1="392" y1="552" x2="432" y2="552"/>
+  </g>
+</svg>

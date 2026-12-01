@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="560" fill="#f7f7f4"/>
+  <defs>
+    <marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#806222"/></marker>
+  </defs>
+  <text x="30" y="40" font-size="22" fill="#806222">例は外壁塗装の会社を仮定したもの</text>
+  <rect x="20" y="60" width="440" height="140" rx="10" fill="#c9a84c" fill-opacity="0.45" stroke="#806222" stroke-width="2"/>
+  <rect x="20" y="220" width="440" height="140" rx="10" fill="#c9a84c" fill-opacity="0.2" stroke="#c9a84c" stroke-width="2"/>
+  <rect x="20" y="380" width="440" height="140" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+  <g font-size="24" font-weight="bold" fill="#191c19">
+    <text x="40" y="100">A サービスを探している</text>
+    <text x="40" y="260">B 悩みを調べている</text>
+    <text x="40" y="420">C 関係が薄い</text>
+  </g>
+  <g font-size="22" fill="#41483c">
+    <text x="40" y="140">例「外壁塗装 費用 地域名」</text>
+    <text x="40" y="176">依頼先を比べている</text>
+    <text x="40" y="300">例「外壁 ひび割れ 原因」</text>
+    <text x="40" y="336">解決策を知りたい</text>
+    <text x="40" y="460">例「ペンキ 落とし方 服」</text>
+    <text x="40" y="496">依頼につながらない</text>
+  </g>
+  <g stroke="#806222" stroke-width="3" fill="none" marker-end="url(#ar)">
+    <line x1="462" y1="130" x2="512" y2="130"/>
+    <line x1="462" y1="290" x2="512" y2="290"/>
+    <line x1="462" y1="450" x2="512" y2="450"/>
+  </g>
+  <g font-size="24" fill="#191c19">
+    <text x="525" y="118">サービスページ・</text>
+    <text x="525" y="154">料金ページで答える</text>
+    <text x="525" y="278">記事で答え、</text>
+    <text x="525" y="314">サービスへつなぐ</text>
+    <text x="525" y="438">書かない</text>
+    <text x="525" y="474" font-size="22" fill="#41483c">（読者が違う）</text>
+  </g>
+</svg>
