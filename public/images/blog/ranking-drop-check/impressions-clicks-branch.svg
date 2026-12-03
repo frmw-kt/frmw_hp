@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="520" fill="#f7f7f4"/>
+  <rect x="200" y="30" width="400" height="70" rx="10" fill="#191c19"/>
+  <text x="400" y="74" text-anchor="middle" font-size="26" font-weight="bold" fill="#ffffff">クリック数が減った</text>
+  <line x1="400" y1="100" x2="400" y2="134" stroke="#41483c" stroke-width="3"/>
+  <rect x="170" y="134" width="460" height="70" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="400" y="178" text-anchor="middle" font-size="26" font-weight="bold" fill="#191c19">表示回数も減った？</text>
+  <line x1="300" y1="204" x2="210" y2="250" stroke="#41483c" stroke-width="3"/>
+  <line x1="500" y1="204" x2="590" y2="250" stroke="#41483c" stroke-width="3"/>
+  <text x="200" y="236" text-anchor="middle" font-size="24" font-weight="bold" fill="#806222">はい</text>
+  <text x="620" y="236" text-anchor="middle" font-size="24" font-weight="bold" fill="#806222">いいえ</text>
+  <rect x="20" y="250" width="370" height="240" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+  <text x="205" y="292" text-anchor="middle" font-size="24" font-weight="bold" fill="#191c19">主な原因を順に調べる</text>
+  <text x="44" y="336" font-size="22" fill="#41483c">・技術的な問題</text>
+  <text x="44" y="370" font-size="22" fill="#41483c">・セキュリティ、スパム</text>
+  <text x="44" y="404" font-size="22" fill="#41483c">・季節性、関心の変化</text>
+  <text x="44" y="438" font-size="22" fill="#41483c">・アルゴリズムの更新</text>
+  <text x="44" y="472" font-size="22" fill="#41483c">・サイトの移転</text>
+  <rect x="410" y="250" width="370" height="240" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+  <text x="595" y="292" text-anchor="middle" font-size="24" font-weight="bold" fill="#191c19">検索結果での見え方</text>
+  <text x="434" y="336" font-size="22" fill="#41483c">・タイトルとスニペット</text>
+  <text x="434" y="370" font-size="22" fill="#41483c">・他サイトのリッチリザルト</text>
+  <text x="434" y="404" font-size="22" fill="#41483c">・上位での小さな順位の</text>
+  <text x="434" y="438" font-size="22" fill="#41483c">　変化（例：2位→4位）</text>
+</svg>

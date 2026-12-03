@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="760" fill="#f7f7f4"/>
+  <text x="400" y="48" text-anchor="middle" font-size="28" font-weight="bold" fill="#191c19">順位が下がったときに確かめる順番</text>
+  <g>
+    <rect x="30" y="80" width="740" height="96" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <circle cx="80" cy="128" r="26" fill="#c9a84c"/>
+    <text x="80" y="137" text-anchor="middle" font-size="26" font-weight="bold" fill="#ffffff">1</text>
+    <text x="126" y="120" font-size="26" font-weight="bold" fill="#191c19">計測：本当に下がったか</text>
+    <text x="126" y="156" font-size="22" fill="#41483c">データ異常のページ、GA4と傾向が同じか</text>
+  </g>
+  <g>
+    <rect x="30" y="190" width="740" height="96" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <circle cx="80" cy="238" r="26" fill="#c9a84c"/>
+    <text x="80" y="247" text-anchor="middle" font-size="26" font-weight="bold" fill="#ffffff">2</text>
+    <text x="126" y="230" font-size="26" font-weight="bold" fill="#191c19">落ち方：表示回数とクリック数</text>
+    <text x="126" y="266" font-size="22" fill="#41483c">両方か、クリック数だけか（図2）</text>
+  </g>
+  <g>
+    <rect x="30" y="300" width="740" height="96" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <circle cx="80" cy="348" r="26" fill="#c9a84c"/>
+    <text x="80" y="357" text-anchor="middle" font-size="26" font-weight="bold" fill="#ffffff">3</text>
+    <text x="126" y="340" font-size="26" font-weight="bold" fill="#191c19">範囲：サイト全体か一部のページか</text>
+    <text x="126" y="376" font-size="22" fill="#41483c">比較の期間を並べ、ページの表で差の大きい順に</text>
+  </g>
+  <g>
+    <rect x="30" y="410" width="740" height="96" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <circle cx="80" cy="458" r="26" fill="#c9a84c"/>
+    <text x="80" y="467" text-anchor="middle" font-size="26" font-weight="bold" fill="#ffffff">4</text>
+    <text x="126" y="450" font-size="26" font-weight="bold" fill="#191c19">技術・セキュリティ・手動による対策</text>
+    <text x="126" y="486" font-size="22" fill="#41483c">Search Consoleのレポートで有無を確かめる</text>
+  </g>
+  <g>
+    <rect x="30" y="520" width="740" height="96" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <circle cx="80" cy="568" r="26" fill="#c9a84c"/>
+    <text x="80" y="577" text-anchor="middle" font-size="26" font-weight="bold" fill="#ffffff">5</text>
+    <text x="126" y="560" font-size="26" font-weight="bold" fill="#191c19">季節性・関心の変化</text>
+    <text x="126" y="596" font-size="22" fill="#41483c">過去16か月・前年比、Googleトレンド</text>
+  </g>
+  <g>
+    <rect x="30" y="630" width="740" height="96" rx="10" fill="#ffffff" stroke="#806222" stroke-width="2"/>
+    <circle cx="80" cy="678" r="26" fill="#806222"/>
+    <text x="80" y="687" text-anchor="middle" font-size="26" font-weight="bold" fill="#ffffff">6</text>
+    <text x="126" y="670" font-size="26" font-weight="bold" fill="#191c19">コアアップデート</text>
+    <text x="126" y="706" font-size="22" fill="#41483c">完了から1週間後に、前後の週を比べる</text>
+  </g>
+</svg>
