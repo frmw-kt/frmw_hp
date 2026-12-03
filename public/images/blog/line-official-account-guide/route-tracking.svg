@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-label="友だち追加ガイドで入口ごとに経路を作り、店頭のQRコード、サイトのボタン、SNSのURLから追加された友だちを、分析の追加経路で比べる流れ。数値は経路ごとに20回以上で表示される">
+  <rect width="800" height="560" fill="#f7f7f4"/>
+  <g font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+    <text x="24" y="46" font-size="28" font-weight="700" fill="#191c19">入口ごとに経路を分けて、追加経路で比べる</text>
+
+    <rect x="24" y="74" width="230" height="110" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <text x="139" y="118" font-size="24" font-weight="700" fill="#191c19" text-anchor="middle">店頭</text>
+    <text x="139" y="156" font-size="22" fill="#41483c" text-anchor="middle">QRコード</text>
+    <rect x="285" y="74" width="230" height="110" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <text x="400" y="118" font-size="24" font-weight="700" fill="#191c19" text-anchor="middle">自社サイト</text>
+    <text x="400" y="156" font-size="22" fill="#41483c" text-anchor="middle">ボタン</text>
+    <rect x="546" y="74" width="230" height="110" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <text x="661" y="118" font-size="24" font-weight="700" fill="#191c19" text-anchor="middle">SNS・メール</text>
+    <text x="661" y="156" font-size="22" fill="#41483c" text-anchor="middle">URL</text>
+
+    <path d="M139 184 L139 214 M400 184 L400 214 M661 184 L661 214" stroke="#806222" stroke-width="4"/>
+    <path d="M129 210 L139 226 L149 210 Z M390 210 L400 226 L410 210 Z M651 210 L661 226 L671 210 Z" fill="#806222"/>
+
+    <rect x="24" y="232" width="752" height="110" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+    <text x="48" y="276" font-size="24" font-weight="700" fill="#191c19">友だち追加ガイドで経路を作る</text>
+    <text x="48" y="316" font-size="22" fill="#41483c">経路（必須）・流入元・キャンペーンを入口ごとに</text>
+
+    <path d="M400 342 L400 372" stroke="#806222" stroke-width="4"/>
+    <path d="M390 368 L400 384 L410 368 Z" fill="#806222"/>
+
+    <rect x="24" y="390" width="752" height="110" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+    <text x="48" y="434" font-size="24" font-weight="700" fill="#191c19">［分析］の「追加経路」で比べる</text>
+    <text x="48" y="474" font-size="22" fill="#41483c">追加数・ブロック数を経路ごとに確認</text>
+
+    <text x="24" y="540" font-size="22" fill="#41483c">数値が出るのは、期間内に20回以上の追加・ブロックがある経路</text>
+  </g>
+</svg>

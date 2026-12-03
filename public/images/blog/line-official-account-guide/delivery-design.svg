@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" width="800" height="620" role="img" aria-label="友だち追加後の配信の3段。追加した直後はあいさつメッセージで通数に数えない。追加から1から30日の待ち時間ごとにステップ配信で、1ルート10ステップまで。その後は全員への配信か絞り込み配信で、属性で絞るにはターゲットリーチ100人以上が必要。ステップ配信と絞り込み配信は通数に数える">
+  <rect width="800" height="620" fill="#f7f7f4"/>
+  <g font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+    <text x="24" y="46" font-size="28" font-weight="700" fill="#191c19">友だち追加からの配信の3段</text>
+
+    <rect x="24" y="72" width="752" height="140" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <rect x="24" y="72" width="150" height="140" rx="10" fill="#191c19"/>
+    <text x="99" y="134" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">追加した</text>
+    <text x="99" y="166" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">直後</text>
+    <text x="196" y="116" font-size="24" font-weight="700" fill="#191c19">あいさつメッセージ</text>
+    <text x="196" y="152" font-size="22" fill="#41483c">自己紹介・特典・次に押す場所</text>
+    <text x="196" y="188" font-size="22" fill="#806222">通数に数えない</text>
+
+    <path d="M99 212 L99 236" stroke="#806222" stroke-width="4"/>
+    <path d="M89 232 L99 248 L109 232 Z" fill="#806222"/>
+
+    <rect x="24" y="252" width="752" height="140" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <rect x="24" y="252" width="150" height="140" rx="10" fill="#806222"/>
+    <text x="99" y="314" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">1〜30日</text>
+    <text x="99" y="346" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">ごと</text>
+    <text x="196" y="296" font-size="24" font-weight="700" fill="#191c19">ステップ配信</text>
+    <text x="196" y="332" font-size="22" fill="#41483c">追加日から順に自動で送る</text>
+    <text x="196" y="368" font-size="22" fill="#806222">通数に数える（1ルート10ステップまで）</text>
+
+    <path d="M99 392 L99 416" stroke="#806222" stroke-width="4"/>
+    <path d="M89 412 L99 428 L109 412 Z" fill="#806222"/>
+
+    <rect x="24" y="432" width="752" height="140" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <rect x="24" y="432" width="150" height="140" rx="10" fill="#c9a84c"/>
+    <text x="99" y="494" font-size="24" font-weight="700" fill="#191c19" text-anchor="middle">その後</text>
+    <text x="99" y="526" font-size="24" font-weight="700" fill="#191c19" text-anchor="middle">随時</text>
+    <text x="196" y="476" font-size="24" font-weight="700" fill="#191c19">メッセージ配信（絞り込み）</text>
+    <text x="196" y="512" font-size="22" fill="#41483c">属性で絞るにはターゲットリーチ100人以上</text>
+    <text x="196" y="548" font-size="22" fill="#806222">通数に数える</text>
+
+    <text x="24" y="604" font-size="22" fill="#41483c">個別のやりとりはチャット・応答メッセージで（通数に数えない）</text>
+  </g>
+</svg>
