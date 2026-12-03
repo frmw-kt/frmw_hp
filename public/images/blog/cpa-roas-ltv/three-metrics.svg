@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+  <text x="400" y="44" font-size="28" font-weight="bold" fill="#191c19" text-anchor="middle">3つの指標は、何を何で割るかが違う</text>
+  <g>
+    <rect x="30" y="76" width="740" height="140" rx="10" fill="#f7f7f4" stroke="#806222" stroke-width="3"/>
+    <text x="54" y="122" font-size="30" font-weight="bold" fill="#806222">CPA</text>
+    <text x="180" y="122" font-size="26" fill="#191c19">広告費 ÷ 成果の件数</text>
+    <text x="180" y="166" font-size="24" fill="#41483c">成果1件にいくらかかったか</text>
+    <text x="180" y="200" font-size="24" fill="#41483c">単位：円/件（低いほど効率がよい）</text>
+  </g>
+  <g>
+    <rect x="30" y="230" width="740" height="140" rx="10" fill="#f7f7f4" stroke="#806222" stroke-width="3"/>
+    <text x="54" y="276" font-size="30" font-weight="bold" fill="#806222">ROAS</text>
+    <text x="180" y="276" font-size="26" fill="#191c19">広告経由の売上 ÷ 広告費 × 100%</text>
+    <text x="180" y="320" font-size="24" fill="#41483c">広告費1円あたり売上が何円戻ったか</text>
+    <text x="180" y="354" font-size="24" fill="#41483c">単位：%（高いほど効率がよい）</text>
+  </g>
+  <g>
+    <rect x="30" y="384" width="740" height="150" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="3"/>
+    <text x="54" y="430" font-size="30" font-weight="bold" fill="#806222">LTV</text>
+    <text x="180" y="430" font-size="26" fill="#191c19">1回の粗利 × 期間内の購入回数</text>
+    <text x="180" y="474" font-size="24" fill="#41483c">顧客1人が取引を続ける間の価値</text>
+    <text x="180" y="508" font-size="24" fill="#41483c">単位：円/人（CPAの上限を決める）</text>
+  </g>
+</svg>

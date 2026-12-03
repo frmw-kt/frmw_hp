@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+  <text x="400" y="40" font-size="28" font-weight="bold" fill="#191c19" text-anchor="middle">2つの問いで、見る指標と上限の決め方が決まる</text>
+  <text x="485" y="86" font-size="24" font-weight="bold" fill="#41483c" text-anchor="middle">2回目以降の購入・継続契約は？</text>
+  <text x="340" y="124" font-size="24" fill="#41483c" text-anchor="middle">少ない</text>
+  <text x="630" y="124" font-size="24" fill="#41483c" text-anchor="middle">多い</text>
+  <g font-size="22" fill="#41483c" text-anchor="middle">
+    <text x="100" y="214">成果の時点で</text>
+    <text x="100" y="246">売上額が</text>
+    <text x="100" y="278" font-weight="bold">決まらない</text>
+    <text x="100" y="446">成果の時点で</text>
+    <text x="100" y="478">売上額が</text>
+    <text x="100" y="510" font-weight="bold">決まる</text>
+  </g>
+  <g>
+    <rect x="190" y="140" width="290" height="220" rx="10" fill="#f7f7f4" stroke="#e3e2dc" stroke-width="2"/>
+    <text x="206" y="180" font-size="24" font-weight="bold" fill="#806222">CPAで見る</text>
+    <text x="206" y="218" font-size="22" fill="#41483c">問い合わせ型</text>
+    <text x="206" y="248" font-size="22" fill="#41483c">（工務店・リフォーム）</text>
+    <text x="206" y="290" font-size="22" fill="#191c19">上限＝成約1件の粗利</text>
+    <text x="206" y="320" font-size="22" fill="#191c19">　　×成約までの割合</text>
+  </g>
+  <g>
+    <rect x="490" y="140" width="290" height="220" rx="10" fill="#f7f7f4" stroke="#e3e2dc" stroke-width="2"/>
+    <text x="506" y="180" font-size="24" font-weight="bold" fill="#806222">CPA＋LTV</text>
+    <text x="506" y="218" font-size="22" fill="#41483c">予約・来店型、</text>
+    <text x="506" y="248" font-size="22" fill="#41483c">問い合わせ型（顧問契約）</text>
+    <text x="506" y="290" font-size="22" fill="#191c19">上限＝回収期間内の</text>
+    <text x="506" y="320" font-size="22" fill="#191c19">　　粗利×成果に至る割合</text>
+  </g>
+  <g>
+    <rect x="190" y="372" width="290" height="220" rx="10" fill="#ffffff" stroke="#806222" stroke-width="3"/>
+    <text x="206" y="412" font-size="24" font-weight="bold" fill="#806222">ROASで見る</text>
+    <text x="206" y="450" font-size="22" fill="#41483c">EC型（単発の商品）</text>
+    <text x="206" y="492" font-size="22" fill="#191c19">下限＝1÷粗利率</text>
+    <text x="206" y="522" font-size="22" fill="#191c19">　　×100%</text>
+  </g>
+  <g>
+    <rect x="490" y="372" width="290" height="220" rx="10" fill="#ffffff" stroke="#806222" stroke-width="3"/>
+    <text x="506" y="412" font-size="24" font-weight="bold" fill="#806222">ROAS＋LTV</text>
+    <text x="506" y="450" font-size="22" fill="#41483c">EC型（消耗品・定期購入）</text>
+    <text x="506" y="492" font-size="22" fill="#191c19">新規客のCPAを</text>
+    <text x="506" y="522" font-size="22" fill="#191c19">回収期間内の粗利と比べる</text>
+  </g>
+  <text x="400" y="626" font-size="22" fill="#41483c" text-anchor="middle">上限・下限は、利益を残す前の損益分岐の値</text>
+</svg>

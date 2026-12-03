@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect x="0" y="0" width="800" height="520" fill="#ffffff"/>
+  <text x="400" y="44" font-size="28" font-weight="bold" fill="#191c19" text-anchor="middle">CPAが同じ2,500円でも、ROASは単価で変わる</text>
+  <text x="400" y="82" font-size="24" fill="#41483c" text-anchor="middle">ROAS ＝ 1件あたりの売上 ÷ CPA × 100%（数値は仮定）</text>
+  <line x1="60" y1="440" x2="740" y2="440" stroke="#41483c" stroke-width="2"/>
+  <g>
+    <rect x="110" y="410" width="110" height="30" fill="#e3e2dc" stroke="#41483c" stroke-width="1"/>
+    <text x="165" y="398" font-size="22" fill="#41483c" text-anchor="middle">CPA 2,500円</text>
+    <rect x="240" y="380" width="110" height="60" fill="#c9a84c"/>
+    <text x="295" y="366" font-size="22" fill="#41483c" text-anchor="middle">売上5,000円</text>
+    <text x="230" y="480" font-size="26" font-weight="bold" fill="#191c19" text-anchor="middle">商品A：ROAS 200%</text>
+  </g>
+  <g>
+    <rect x="450" y="410" width="110" height="30" fill="#e3e2dc" stroke="#41483c" stroke-width="1"/>
+    <text x="505" y="398" font-size="22" fill="#41483c" text-anchor="middle">CPA 2,500円</text>
+    <rect x="580" y="200" width="110" height="240" fill="#806222"/>
+    <text x="635" y="186" font-size="22" fill="#41483c" text-anchor="middle">売上2万円</text>
+    <text x="570" y="480" font-size="26" font-weight="bold" fill="#191c19" text-anchor="middle">商品B：ROAS 800%</text>
+  </g>
+  <text x="400" y="140" font-size="24" fill="#41483c" text-anchor="middle">CPAだけを見ると、AとBの違いが見えない</text>
+  <text x="400" y="510" font-size="22" fill="#41483c" text-anchor="middle">棒の高さは金額に比例（仮定の数値）</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" width="800" height="540" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect x="0" y="0" width="800" height="540" fill="#ffffff"/>
+  <text x="400" y="44" font-size="28" font-weight="bold" fill="#191c19" text-anchor="middle">顧客1人あたりの累計の粗利とCPA（仮定）</text>
+  <line x1="110" y1="440" x2="760" y2="440" stroke="#41483c" stroke-width="2"/>
+  <line x1="110" y1="90" x2="110" y2="440" stroke="#41483c" stroke-width="2"/>
+  <!-- y scale: 0 at 440, 10,000 at 140 (30px per 1,000) -->
+  <line x1="110" y1="260" x2="760" y2="260" stroke="#806222" stroke-width="3" stroke-dasharray="10,8"/>
+  <text x="120" y="250" font-size="24" font-weight="bold" fill="#806222">CPA 6,000円</text>
+  <g fill="#c9a84c">
+    <rect x="150" y="320" width="100" height="120"/>
+    <rect x="300" y="260" width="100" height="180"/>
+    <rect x="450" y="200" width="100" height="240"/>
+    <rect x="600" y="140" width="100" height="300"/>
+  </g>
+  <g font-size="24" fill="#191c19" text-anchor="middle">
+    <text x="200" y="308">4,000円</text>
+    <text x="350" y="296">6,000円</text>
+    <text x="500" y="188">8,000円</text>
+    <text x="650" y="128">1万円</text>
+  </g>
+  <g font-size="24" fill="#41483c" text-anchor="middle">
+    <text x="200" y="476">初回</text>
+    <text x="350" y="476">3か月</text>
+    <text x="500" y="476">6か月</text>
+    <text x="650" y="476">12か月</text>
+  </g>
+  <text x="350" y="360" font-size="24" font-weight="bold" fill="#191c19" text-anchor="middle">回収</text>
+  <text x="400" y="520" font-size="22" fill="#41483c" text-anchor="middle">初回の粗利だけでは2,000円不足。3か月で累計の粗利がCPAに届く</text>
+</svg>
