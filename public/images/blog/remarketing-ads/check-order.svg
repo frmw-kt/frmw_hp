@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect x="0" y="0" width="800" height="640" fill="#ffffff"/>
+  <text x="400" y="44" font-size="28" font-weight="bold" fill="#191c19" text-anchor="middle">始める前に確かめる順番</text>
+  <g>
+    <rect x="40" y="70" width="330" height="110" rx="10" fill="#f7f7f4" stroke="#806222" stroke-width="3"/>
+    <text x="60" y="114" font-size="26" font-weight="bold" fill="#191c19">① 業種</text>
+    <text x="60" y="154" font-size="24" fill="#41483c">制限の対象に当たるか</text>
+    <line x1="372" y1="125" x2="416" y2="125" stroke="#806222" stroke-width="4"/>
+    <polygon points="414,113 414,137 428,125" fill="#806222"/>
+    <rect x="430" y="70" width="330" height="110" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <text x="448" y="114" font-size="23" fill="#41483c">当たればGoogleでは使わず、</text>
+    <text x="448" y="150" font-size="23" fill="#41483c">Metaはカテゴリを確認</text>
+  </g>
+  <line x1="205" y1="182" x2="205" y2="203" stroke="#806222" stroke-width="4"/>
+  <polygon points="193,201 217,201 205,213" fill="#806222"/>
+  <g>
+    <rect x="40" y="215" width="330" height="110" rx="10" fill="#f7f7f4" stroke="#806222" stroke-width="3"/>
+    <text x="60" y="259" font-size="26" font-weight="bold" fill="#191c19">② 人数</text>
+    <text x="60" y="299" font-size="24" fill="#41483c">条件の人数に届くか</text>
+    <line x1="372" y1="270" x2="416" y2="270" stroke="#806222" stroke-width="4"/>
+    <polygon points="414,258 414,282 428,270" fill="#806222"/>
+    <rect x="430" y="215" width="330" height="110" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <text x="448" y="259" font-size="23" fill="#41483c">届かなければ期間を</text>
+    <text x="448" y="295" font-size="23" fill="#41483c">延ばすか条件を広げる</text>
+  </g>
+  <line x1="205" y1="327" x2="205" y2="348" stroke="#806222" stroke-width="4"/>
+  <polygon points="193,346 217,346 205,358" fill="#806222"/>
+  <g>
+    <rect x="40" y="360" width="330" height="110" rx="10" fill="#f7f7f4" stroke="#806222" stroke-width="3"/>
+    <text x="60" y="404" font-size="26" font-weight="bold" fill="#191c19">③ 拡張</text>
+    <text x="60" y="444" font-size="24" fill="#41483c">リストの外に広がるか</text>
+    <line x1="372" y1="415" x2="416" y2="415" stroke="#806222" stroke-width="4"/>
+    <polygon points="414,403 414,427 428,415" fill="#806222"/>
+    <rect x="430" y="360" width="330" height="110" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <text x="448" y="404" font-size="23" fill="#41483c">再配信だけにするなら</text>
+    <text x="448" y="440" font-size="23" fill="#41483c">拡張を外す</text>
+  </g>
+  <line x1="205" y1="472" x2="205" y2="493" stroke="#806222" stroke-width="4"/>
+  <polygon points="193,491 217,491 205,503" fill="#806222"/>
+  <g>
+    <rect x="40" y="505" width="330" height="110" rx="10" fill="#f7f7f4" stroke="#806222" stroke-width="3"/>
+    <text x="60" y="549" font-size="26" font-weight="bold" fill="#191c19">④ 除外</text>
+    <text x="60" y="589" font-size="24" fill="#41483c">成果済みの人を外したか</text>
+    <line x1="372" y1="560" x2="416" y2="560" stroke="#806222" stroke-width="4"/>
+    <polygon points="414,548 414,572 428,560" fill="#806222"/>
+    <rect x="430" y="505" width="330" height="110" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <text x="448" y="549" font-size="23" fill="#41483c">問い合わせ・購入済みの</text>
+    <text x="448" y="585" font-size="23" fill="#41483c">リストを除外に設定</text>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect x="0" y="0" width="800" height="560" fill="#ffffff"/>
+  <text x="400" y="44" font-size="28" font-weight="bold" fill="#191c19" text-anchor="middle">リストの外に広がる設定と、除外の関係</text>
+  <rect x="40" y="70" width="460" height="330" rx="14" fill="#f7f7f4" stroke="#c9a84c" stroke-width="3" stroke-dasharray="10 6"/>
+  <text x="270" y="110" font-size="25" fill="#806222" text-anchor="middle">自動で広がる範囲</text>
+  <rect x="100" y="140" width="340" height="180" rx="12" fill="#ffffff" stroke="#806222" stroke-width="3"/>
+  <text x="270" y="216" font-size="27" font-weight="bold" fill="#191c19" text-anchor="middle">選んだリスト</text>
+  <text x="270" y="256" font-size="24" fill="#41483c" text-anchor="middle">（サイト訪問者など）</text>
+  <text x="270" y="370" font-size="23" fill="#41483c" text-anchor="middle">成果が見込めればリスト外にも配信</text>
+  <rect x="540" y="140" width="220" height="180" rx="12" fill="#ffffff" stroke="#41483c" stroke-width="3"/>
+  <text x="650" y="200" font-size="25" font-weight="bold" fill="#191c19" text-anchor="middle">除外した</text>
+  <text x="650" y="236" font-size="25" font-weight="bold" fill="#191c19" text-anchor="middle">リスト</text>
+  <text x="650" y="284" font-size="24" fill="#41483c" text-anchor="middle">表示しない</text>
+  <text x="40" y="452" font-size="25" font-weight="bold" fill="#191c19">再配信だけにしたいとき</text>
+  <text x="40" y="494" font-size="24" fill="#41483c">Google：最適化されたターゲティングを無効にする</text>
+  <text x="40" y="534" font-size="24" fill="#41483c">Meta：提案ではなく制限としてリストを指定する</text>
+</svg>

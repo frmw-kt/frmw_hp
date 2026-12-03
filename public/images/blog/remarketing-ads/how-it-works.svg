@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect x="0" y="0" width="800" height="600" fill="#ffffff"/>
+  <text x="400" y="44" font-size="28" font-weight="bold" fill="#191c19" text-anchor="middle">リマーケティング広告の仕組み</text>
+  <rect x="40" y="70" width="720" height="76" rx="10" fill="#f7f7f4" stroke="#e3e2dc" stroke-width="2"/>
+  <text x="400" y="118" font-size="26" fill="#191c19" text-anchor="middle">① 自社サイトを訪れる（例：料金ページ）</text>
+  <line x1="400" y1="148" x2="400" y2="166" stroke="#806222" stroke-width="4"/>
+  <polygon points="388,164 412,164 400,176" fill="#806222"/>
+  <rect x="40" y="176" width="720" height="76" rx="10" fill="#f7f7f4" stroke="#e3e2dc" stroke-width="2"/>
+  <text x="400" y="224" font-size="26" fill="#191c19" text-anchor="middle">② タグが訪問を記録（Googleタグ／Metaピクセル）</text>
+  <line x1="400" y1="254" x2="400" y2="272" stroke="#806222" stroke-width="4"/>
+  <polygon points="388,270 412,270 400,282" fill="#806222"/>
+  <rect x="40" y="282" width="720" height="104" rx="10" fill="#ffffff" stroke="#806222" stroke-width="3"/>
+  <text x="400" y="324" font-size="26" font-weight="bold" fill="#191c19" text-anchor="middle">③ 訪問者のリストに入る</text>
+  <text x="400" y="364" font-size="23" fill="#41483c" text-anchor="middle">Google：データ セグメント／Meta：カスタムオーディエンス</text>
+  <line x1="400" y1="388" x2="400" y2="406" stroke="#806222" stroke-width="4"/>
+  <polygon points="388,404 412,404 400,416" fill="#806222"/>
+  <rect x="40" y="416" width="720" height="76" rx="10" fill="#f7f7f4" stroke="#e3e2dc" stroke-width="2"/>
+  <text x="400" y="464" font-size="26" fill="#191c19" text-anchor="middle">④ 別のサイト・検索・SNSを見ているときに広告が出る</text>
+  <rect x="40" y="512" width="720" height="72" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3" stroke-dasharray="10 6"/>
+  <text x="400" y="557" font-size="25" fill="#806222" text-anchor="middle">問い合わせ・購入を済ませた人は、除外のリストで外せる</text>
+</svg>
