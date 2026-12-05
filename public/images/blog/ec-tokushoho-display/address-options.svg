@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 840" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="840" fill="#f7f7f4"/>
+  <rect x="40" y="24" width="720" height="96" rx="12" fill="#191c19"/>
+  <text x="400" y="64" text-anchor="middle" font-size="26" font-weight="bold" fill="#ffffff">個人事業者が自宅の住所・電話番号を</text>
+  <text x="400" y="100" text-anchor="middle" font-size="26" font-weight="bold" fill="#ffffff">広告に出したくない場合</text>
+  <polygon points="388,128 412,128 412,146 428,146 400,170 372,146 388,146" fill="#c9a84c"/>
+  <rect x="40" y="178" width="720" height="196" rx="12" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="68" y="220" font-size="26" font-weight="bold" fill="#806222">A　請求があれば遅滞なく提供する</text>
+  <text x="68" y="262" font-size="24" fill="#41483c">その旨を広告に書き、請求があれば実際に</text>
+  <text x="68" y="298" font-size="24" fill="#41483c">書面や電子メールで提供できる措置をとる</text>
+  <text x="68" y="346" font-size="24" font-weight="bold" fill="#191c19">→ 住所・電話番号の表示を省略できる</text>
+  <rect x="40" y="394" width="720" height="290" rx="12" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="68" y="436" font-size="26" font-weight="bold" fill="#806222">B　バーチャルオフィス等の住所を表示する</text>
+  <text x="68" y="476" font-size="24" fill="#41483c">（販売するプラットフォームの住所も同様）</text>
+  <text x="68" y="520" font-size="24" fill="#41483c">1. 連絡先として使う合意がある</text>
+  <text x="68" y="558" font-size="24" fill="#41483c">2. 運営者が現住所と本人名義の番号を把握</text>
+  <text x="68" y="596" font-size="24" fill="#41483c">3. 運営者と本人が確実に連絡を取れる</text>
+  <text x="68" y="652" font-size="24" font-weight="bold" fill="#191c19">→ 3条件を満たせば表示してよいとされる</text>
+  <rect x="40" y="704" width="720" height="112" rx="12" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+  <text x="68" y="748" font-size="26" font-weight="bold" fill="#41483c">×　私書箱を表示する</text>
+  <text x="68" y="790" font-size="24" fill="#41483c">→ 活動の拠点ではないので住所の表示にならない</text>
+</svg>

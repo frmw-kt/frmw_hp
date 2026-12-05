@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="640" fill="#f7f7f4"/>
+  <rect x="40" y="24" width="720" height="128" rx="12" fill="#191c19"/>
+  <text x="400" y="66" text-anchor="middle" font-size="26" font-weight="bold" fill="#ffffff">返品の条件（返品特約）を広告に</text>
+  <text x="400" y="102" text-anchor="middle" font-size="26" font-weight="bold" fill="#ffffff">明記しているか</text>
+  <text x="400" y="136" text-anchor="middle" font-size="22" fill="#e3e2dc">ネット通販は最終確認画面にも明記</text>
+  <polygon points="190,160 214,160 214,178 230,178 202,204 174,178 190,178" fill="#c9a84c"/>
+  <polygon points="586,160 610,160 610,178 626,178 598,204 570,178 586,178" fill="#c9a84c"/>
+  <rect x="40" y="212" width="350" height="300" rx="12" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="215" y="256" text-anchor="middle" font-size="26" font-weight="bold" fill="#806222">明記している</text>
+  <text x="215" y="320" text-anchor="middle" font-size="26" font-weight="bold" fill="#191c19">特約に従う</text>
+  <text x="215" y="372" text-anchor="middle" font-size="24" fill="#41483c">返品の可否</text>
+  <text x="215" y="410" text-anchor="middle" font-size="24" fill="#41483c">期間などの条件</text>
+  <text x="215" y="448" text-anchor="middle" font-size="24" fill="#41483c">返品の送料負担</text>
+  <text x="215" y="486" text-anchor="middle" font-size="24" fill="#41483c">を書いたとおり</text>
+  <rect x="410" y="212" width="350" height="300" rx="12" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+  <text x="585" y="256" text-anchor="middle" font-size="26" font-weight="bold" fill="#41483c">明記していない</text>
+  <text x="585" y="290" text-anchor="middle" font-size="22" fill="#41483c">（「その都度相談」も同じ）</text>
+  <text x="585" y="344" text-anchor="middle" font-size="24" fill="#191c19" font-weight="bold">受け取りから8日以内</text>
+  <text x="585" y="382" text-anchor="middle" font-size="24" fill="#191c19" font-weight="bold">なら撤回・解除できる</text>
+  <text x="585" y="436" text-anchor="middle" font-size="24" fill="#41483c">返品の送料は</text>
+  <text x="585" y="474" text-anchor="middle" font-size="24" fill="#41483c">消費者の負担</text>
+  <text x="400" y="566" text-anchor="middle" font-size="22" fill="#41483c">欠陥など契約の内容に適合しない場合の</text>
+  <text x="400" y="600" text-anchor="middle" font-size="22" fill="#41483c">販売業者の責任は、これとは別の定め</text>
+</svg>

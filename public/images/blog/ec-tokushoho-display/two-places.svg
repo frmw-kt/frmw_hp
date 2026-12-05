@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 780" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="780" fill="#f7f7f4"/>
+  <rect x="40" y="24" width="720" height="320" rx="12" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+  <rect x="40" y="24" width="720" height="60" rx="12" fill="#191c19"/>
+  <rect x="40" y="64" width="720" height="20" fill="#191c19"/>
+  <text x="400" y="64" text-anchor="middle" font-size="26" font-weight="bold" fill="#ffffff">① 広告（商品ページ・LP・表記のページ）</text>
+  <text x="72" y="128" font-size="24" fill="#41483c">・販売価格と送料</text>
+  <text x="72" y="166" font-size="24" fill="#41483c">・代金の支払時期と方法／商品の引渡時期</text>
+  <text x="72" y="204" font-size="24" fill="#41483c">・申込期間（定めがある場合）</text>
+  <text x="72" y="242" font-size="24" fill="#41483c">・申込みの撤回・解除（返品特約を含む）</text>
+  <text x="72" y="280" font-size="24" fill="#806222" font-weight="bold">・事業者の氏名（名称）・住所・電話番号など</text>
+  <text x="72" y="320" font-size="22" fill="#41483c">法第11条。該当する場合の項目を含め15項目</text>
+  <polygon points="380,360 420,360 420,392 444,392 400,430 356,392 380,392" fill="#c9a84c"/>
+  <text x="470" y="404" font-size="24" fill="#41483c">カート・注文の入力</text>
+  <rect x="40" y="446" width="720" height="282" rx="12" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <rect x="40" y="446" width="720" height="60" rx="12" fill="#806222"/>
+  <rect x="40" y="486" width="720" height="20" fill="#806222"/>
+  <text x="400" y="486" text-anchor="middle" font-size="26" font-weight="bold" fill="#ffffff">② 最終確認画面（注文を確定する直前）</text>
+  <text x="72" y="550" font-size="24" fill="#806222" font-weight="bold">・分量</text>
+  <text x="72" y="588" font-size="24" fill="#41483c">・販売価格と送料</text>
+  <text x="72" y="626" font-size="24" fill="#41483c">・代金の支払時期と方法／商品の引渡時期</text>
+  <text x="72" y="664" font-size="24" fill="#41483c">・申込期間（定めがある場合）</text>
+  <text x="72" y="702" font-size="24" fill="#41483c">・申込みの撤回・解除（返品特約を含む）</text>
+  <text x="400" y="764" text-anchor="middle" font-size="22" fill="#41483c">法第12条の6。①の第1号〜第5号と分量の6項目</text>
+</svg>
