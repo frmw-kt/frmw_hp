@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 720" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="720" fill="#f7f7f4"/>
+  <text x="400" y="46" text-anchor="middle" font-size="28" font-weight="bold" fill="#191c19">CTRでタイトルと説明文を見直す順番</text>
+  <g>
+    <rect x="40" y="76" width="720" height="96" rx="12" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+    <circle cx="88" cy="124" r="26" fill="#c9a84c"/>
+    <text x="88" y="133" text-anchor="middle" font-size="26" font-weight="bold" fill="#191c19">1</text>
+    <text x="132" y="116" font-size="24" fill="#191c19">ページを選ぶ：掲載順位が近いページ</text>
+    <text x="132" y="150" font-size="24" fill="#41483c">よりCTRが低いページ</text>
+  </g>
+  <path d="M400 172 L400 198" stroke="#806222" stroke-width="3"/>
+  <path d="M390 192 L400 206 L410 192 Z" fill="#806222"/>
+  <g>
+    <rect x="40" y="208" width="720" height="96" rx="12" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+    <circle cx="88" cy="256" r="26" fill="#c9a84c"/>
+    <text x="88" y="265" text-anchor="middle" font-size="26" font-weight="bold" fill="#191c19">2</text>
+    <text x="132" y="248" font-size="24" fill="#191c19">ページで絞り込み、表示回数の</text>
+    <text x="132" y="282" font-size="24" fill="#41483c">多いクエリを書き出す</text>
+  </g>
+  <path d="M400 304 L400 330" stroke="#806222" stroke-width="3"/>
+  <path d="M390 324 L400 338 L410 324 Z" fill="#806222"/>
+  <g>
+    <rect x="40" y="340" width="720" height="96" rx="12" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+    <circle cx="88" cy="388" r="26" fill="#c9a84c"/>
+    <text x="88" y="397" text-anchor="middle" font-size="26" font-weight="bold" fill="#191c19">3</text>
+    <text x="132" y="380" font-size="24" fill="#191c19">そのクエリで検索し、表示された</text>
+    <text x="132" y="414" font-size="24" fill="#41483c">見出しと説明文を確かめる</text>
+  </g>
+  <path d="M400 436 L400 462" stroke="#806222" stroke-width="3"/>
+  <path d="M390 456 L400 470 L410 456 Z" fill="#806222"/>
+  <g>
+    <rect x="40" y="472" width="720" height="96" rx="12" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+    <circle cx="88" cy="520" r="26" fill="#c9a84c"/>
+    <text x="88" y="529" text-anchor="middle" font-size="26" font-weight="bold" fill="#191c19">4</text>
+    <text x="132" y="512" font-size="24" fill="#191c19">title要素・大見出し・メタ</text>
+    <text x="132" y="546" font-size="24" fill="#41483c">ディスクリプションを直し、日付を記録</text>
+  </g>
+  <path d="M400 568 L400 594" stroke="#806222" stroke-width="3"/>
+  <path d="M390 588 L400 602 L410 588 Z" fill="#806222"/>
+  <g>
+    <rect x="40" y="604" width="720" height="96" rx="12" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+    <circle cx="88" cy="652" r="26" fill="#c9a84c"/>
+    <text x="88" y="661" text-anchor="middle" font-size="26" font-weight="bold" fill="#191c19">5</text>
+    <text x="132" y="644" font-size="24" fill="#191c19">再クロールを依頼し、数週間後に</text>
+    <text x="132" y="678" font-size="24" fill="#41483c">同じ日数の前後でCTRを比べる</text>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="560" fill="#f7f7f4"/>
+  <text x="400" y="46" text-anchor="middle" font-size="28" font-weight="bold" fill="#191c19">検索結果の見出しと説明文の材料</text>
+  <rect x="24" y="76" width="368" height="390" rx="12" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+  <rect x="24" y="76" width="368" height="64" rx="12" fill="#c9a84c"/>
+  <text x="208" y="117" text-anchor="middle" font-size="26" font-weight="bold" fill="#191c19">タイトルリンク（見出し）</text>
+  <text x="48" y="182" font-size="24" fill="#41483c">・title要素</text>
+  <text x="48" y="224" font-size="24" fill="#41483c">・大見出し、h1などの見出し</text>
+  <text x="48" y="266" font-size="24" fill="#41483c">・og:title</text>
+  <text x="48" y="308" font-size="24" fill="#41483c">・大きく目立つ文字</text>
+  <text x="48" y="350" font-size="24" fill="#41483c">・ページ内のその他の文字</text>
+  <text x="48" y="392" font-size="24" fill="#41483c">・ページ上とページへの</text>
+  <text x="72" y="424" font-size="24" fill="#41483c">リンクの文字</text>
+  <text x="48" y="456" font-size="24" fill="#41483c">・WebSite構造化データ</text>
+  <rect x="408" y="76" width="368" height="390" rx="12" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+  <rect x="408" y="76" width="368" height="64" rx="12" fill="#c9a84c"/>
+  <text x="592" y="117" text-anchor="middle" font-size="26" font-weight="bold" fill="#191c19">スニペット（説明文）</text>
+  <text x="432" y="182" font-size="24" fill="#41483c">・主にページの内容</text>
+  <text x="456" y="216" font-size="22" fill="#806222">検索語ごとに変わりうる</text>
+  <text x="432" y="276" font-size="24" fill="#41483c">・ときにメタ</text>
+  <text x="456" y="308" font-size="24" fill="#41483c">ディスクリプション</text>
+  <text x="456" y="342" font-size="22" fill="#806222">ページの内容より正確に</text>
+  <text x="456" y="372" font-size="22" fill="#806222">説明できる場合</text>
+  <text x="400" y="510" text-anchor="middle" font-size="24" font-weight="bold" fill="#191c19">どちらもGoogleが自動で決め、手動では変えられない</text>
+</svg>
