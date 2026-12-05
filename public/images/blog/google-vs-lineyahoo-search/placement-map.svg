@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="600" fill="#f7f7f4"/>
+  <rect x="20" y="20" width="370" height="380" rx="12" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+  <rect x="410" y="20" width="370" height="380" rx="12" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+  <text x="205" y="62" text-anchor="middle" font-size="28" font-weight="bold" fill="#191c19">Google広告</text>
+  <text x="205" y="96" text-anchor="middle" font-size="24" fill="#41483c">（検索キャンペーン）</text>
+  <text x="595" y="62" text-anchor="middle" font-size="28" font-weight="bold" fill="#191c19">LINEヤフー広告</text>
+  <text x="595" y="96" text-anchor="middle" font-size="24" fill="#41483c">検索広告（旧Yahoo!広告）</text>
+  <rect x="45" y="120" width="320" height="64" rx="8" fill="#f7f7f4" stroke="#c9a84c" stroke-width="2"/>
+  <text x="205" y="161" text-anchor="middle" font-size="24" fill="#191c19">Google検索の検索結果</text>
+  <rect x="45" y="200" width="320" height="84" rx="8" fill="#f7f7f4" stroke="#c9a84c" stroke-width="2"/>
+  <text x="205" y="236" text-anchor="middle" font-size="24" fill="#191c19">Googleマップ・</text>
+  <text x="205" y="268" text-anchor="middle" font-size="24" fill="#191c19">画像検索など</text>
+  <rect x="45" y="300" width="320" height="84" rx="8" fill="#ffffff" stroke="#c9a84c" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="205" y="336" text-anchor="middle" font-size="24" fill="#191c19">Google検索パートナー</text>
+  <text x="205" y="368" text-anchor="middle" font-size="24" fill="#806222">（初期設定で含む）</text>
+  <rect x="435" y="120" width="320" height="84" rx="8" fill="#f7f7f4" stroke="#c9a84c" stroke-width="2"/>
+  <text x="595" y="156" text-anchor="middle" font-size="24" fill="#191c19">Yahoo! JAPANの</text>
+  <text x="595" y="188" text-anchor="middle" font-size="24" fill="#191c19">検索結果</text>
+  <rect x="435" y="220" width="320" height="84" rx="8" fill="#ffffff" stroke="#c9a84c" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="595" y="256" text-anchor="middle" font-size="24" fill="#191c19">国内の主要な</text>
+  <text x="595" y="288" text-anchor="middle" font-size="24" fill="#191c19">提携サイトの検索結果</text>
+  <text x="595" y="350" text-anchor="middle" font-size="22" fill="#41483c">点線＝パートナーのサイト</text>
+  <rect x="20" y="420" width="760" height="160" rx="12" fill="#191c19"/>
+  <text x="400" y="460" text-anchor="middle" font-size="26" font-weight="bold" fill="#c9a84c">両方に共通する仕組み</text>
+  <text x="400" y="500" text-anchor="middle" font-size="24" fill="#ffffff">検索語句と登録したキーワードの関連で表示</text>
+  <text x="400" y="534" text-anchor="middle" font-size="24" fill="#ffffff">検索のたびのオークションで掲載順位が決まる</text>
+  <text x="400" y="568" text-anchor="middle" font-size="24" fill="#ffffff">広告がクリックされたときに費用が発生</text>
+</svg>

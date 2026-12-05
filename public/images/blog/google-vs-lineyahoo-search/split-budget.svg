@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="560" fill="#f7f7f4"/>
+  <text x="400" y="44" text-anchor="middle" font-size="24" fill="#41483c">仮定：月10万円・クリック単価200円・</text>
+  <text x="400" y="76" text-anchor="middle" font-size="24" fill="#41483c">コンバージョン率（CVR）2%</text>
+  <rect x="20" y="100" width="370" height="300" rx="12" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+  <text x="205" y="142" text-anchor="middle" font-size="26" font-weight="bold" fill="#191c19">1媒体に集める</text>
+  <text x="205" y="190" text-anchor="middle" font-size="24" fill="#41483c">10万円÷200円</text>
+  <text x="205" y="224" text-anchor="middle" font-size="24" fill="#41483c">＝500クリック</text>
+  <text x="205" y="272" text-anchor="middle" font-size="24" fill="#41483c">500×2%＝10件</text>
+  <text x="205" y="330" text-anchor="middle" font-size="22" fill="#41483c">1件減ると9件</text>
+  <text x="205" y="370" text-anchor="middle" font-size="24" font-weight="bold" fill="#806222">単価 約11%上昇</text>
+  <rect x="410" y="100" width="370" height="300" rx="12" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+  <text x="595" y="142" text-anchor="middle" font-size="26" font-weight="bold" fill="#191c19">2媒体に半分ずつ</text>
+  <text x="595" y="190" text-anchor="middle" font-size="24" fill="#41483c">5万円÷200円</text>
+  <text x="595" y="224" text-anchor="middle" font-size="24" fill="#41483c">＝250クリック</text>
+  <text x="595" y="272" text-anchor="middle" font-size="24" fill="#41483c">250×2%＝各5件</text>
+  <text x="595" y="330" text-anchor="middle" font-size="22" fill="#41483c">1件減ると4件</text>
+  <text x="595" y="370" text-anchor="middle" font-size="24" font-weight="bold" fill="#806222">単価 25%上昇</text>
+  <rect x="20" y="420" width="760" height="120" rx="12" fill="#191c19"/>
+  <text x="400" y="464" text-anchor="middle" font-size="24" fill="#ffffff">合計の件数は同じ10件でも、媒体ごとの件数が</text>
+  <text x="400" y="500" text-anchor="middle" font-size="24" fill="#ffffff">少ないほど、1件の差で単価が大きく動く</text>
+  <text x="400" y="530" text-anchor="middle" font-size="22" fill="#c9a84c">数値はすべて仮定</text>
+</svg>
