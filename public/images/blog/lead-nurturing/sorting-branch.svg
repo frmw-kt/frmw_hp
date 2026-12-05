@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640" role="img" aria-label="問い合わせの振り分けの分岐。日程や見積もりを求めていればすぐ商談として担当者が連絡する。求めていなければ、地域・予算・商材が合うかを確かめ、合わなければ対象外としてお礼と案内で終える。合えば育成とし、配信への同意がある人だけに配信する">
+  <rect width="800" height="640" fill="#f7f7f4"/>
+  <g font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+    <text x="24" y="46" font-size="28" font-weight="700" fill="#191c19">問い合わせの振り分け</text>
+
+    <rect x="24" y="70" width="420" height="64" rx="10" fill="#191c19"/>
+    <text x="234" y="111" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">問い合わせが届いた</text>
+    <line x1="234" y1="134" x2="234" y2="164" stroke="#41483c" stroke-width="3"/>
+
+    <rect x="24" y="164" width="420" height="96" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <text x="40" y="204" font-size="24" font-weight="700" fill="#191c19">日程・見積もりを</text>
+    <text x="40" y="238" font-size="24" font-weight="700" fill="#191c19">求めている？</text>
+    <line x1="444" y1="212" x2="484" y2="212" stroke="#41483c" stroke-width="3"/>
+    <text x="448" y="200" font-size="22" fill="#41483c">はい</text>
+    <rect x="484" y="164" width="292" height="96" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+    <text x="500" y="204" font-size="24" font-weight="700" fill="#806222">すぐ商談</text>
+    <text x="500" y="238" font-size="22" fill="#41483c">担当者が連絡</text>
+
+    <line x1="234" y1="260" x2="234" y2="300" stroke="#41483c" stroke-width="3"/>
+    <text x="246" y="288" font-size="22" fill="#41483c">いいえ</text>
+
+    <rect x="24" y="300" width="420" height="96" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <text x="40" y="340" font-size="24" font-weight="700" fill="#191c19">地域・予算・商材が</text>
+    <text x="40" y="374" font-size="24" font-weight="700" fill="#191c19">合う？</text>
+    <line x1="444" y1="348" x2="484" y2="348" stroke="#41483c" stroke-width="3"/>
+    <text x="448" y="336" font-size="22" fill="#41483c">いいえ</text>
+    <rect x="484" y="300" width="292" height="96" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <text x="500" y="340" font-size="24" font-weight="700" fill="#191c19">対象外</text>
+    <text x="500" y="374" font-size="22" fill="#41483c">お礼と案内で終える</text>
+
+    <line x1="234" y1="396" x2="234" y2="436" stroke="#41483c" stroke-width="3"/>
+    <text x="246" y="424" font-size="22" fill="#41483c">はい</text>
+
+    <rect x="24" y="436" width="420" height="96" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <text x="40" y="476" font-size="24" font-weight="700" fill="#191c19">育成</text>
+    <text x="40" y="510" font-size="22" fill="#41483c">配信への同意はある？</text>
+    <line x1="444" y1="484" x2="484" y2="484" stroke="#41483c" stroke-width="3"/>
+    <text x="448" y="472" font-size="22" fill="#41483c">はい</text>
+    <rect x="484" y="436" width="292" height="96" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+    <text x="500" y="476" font-size="24" font-weight="700" fill="#806222">配信する</text>
+    <text x="500" y="510" font-size="22" fill="#41483c">メール・LINE</text>
+
+    <text x="24" y="580" font-size="22" fill="#41483c">同意がなければ配信リストに入れず、</text>
+    <text x="24" y="614" font-size="22" fill="#41483c">担当者からの個別の連絡で追う</text>
+  </g>
+</svg>

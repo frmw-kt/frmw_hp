@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" width="800" height="620" role="img" aria-label="広告・宣伝のメールを送る前に確かめる4点。1同意を取る、2同意の記録を残す（最後に送った日から1か月を経過する日まで）、3送信者名・配信停止の連絡先・停止できる旨・住所・問い合わせ先を表示する、4電話などで届いた停止の申し出も反映する">
+  <rect width="800" height="620" fill="#f7f7f4"/>
+  <g font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+    <text x="24" y="46" font-size="28" font-weight="700" fill="#191c19">広告・宣伝のメールを送る前の4点</text>
+
+    <rect x="24" y="70" width="752" height="110" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <circle cx="66" cy="125" r="24" fill="#191c19"/>
+    <text x="66" y="134" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+    <text x="108" y="114" font-size="24" font-weight="700" fill="#191c19">同意を取る（法第3条第1項）</text>
+    <text x="108" y="152" font-size="22" fill="#41483c">送信者名と送る内容を示して確認する</text>
+
+    <rect x="24" y="196" width="752" height="110" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <circle cx="66" cy="251" r="24" fill="#191c19"/>
+    <text x="66" y="260" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+    <text x="108" y="240" font-size="24" font-weight="700" fill="#191c19">記録を残す（法第3条第2項）</text>
+    <text x="108" y="278" font-size="22" fill="#41483c">最後の送信から1か月を経過する日まで</text>
+
+    <rect x="24" y="322" width="752" height="110" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <circle cx="66" cy="377" r="24" fill="#191c19"/>
+    <text x="66" y="386" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+    <text x="108" y="366" font-size="24" font-weight="700" fill="#191c19">表示する（法第4条）</text>
+    <text x="108" y="404" font-size="22" fill="#41483c">送信者名・停止の連絡先・住所・問い合わせ先</text>
+
+    <rect x="24" y="448" width="752" height="110" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+    <circle cx="66" cy="503" r="24" fill="#806222"/>
+    <text x="66" y="512" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+    <text x="108" y="492" font-size="24" font-weight="700" fill="#191c19">停止を反映する（法第3条第3項）</text>
+    <text x="108" y="530" font-size="22" fill="#41483c">電話など、メール以外で届いた申し出も</text>
+
+    <text x="24" y="598" font-size="22" fill="#41483c">特定電子メール法と施行規則の条文から並べたもの</text>
+  </g>
+</svg>
