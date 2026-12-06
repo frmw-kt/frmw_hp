@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect x="0" y="0" width="800" height="600" fill="#f7f7f4"/>
+  <text x="40" y="52" font-size="28" font-weight="bold" fill="#191c19">トライアルリール動画の流れ</text>
+
+  <circle cx="80" cy="128" r="26" fill="#806222"/>
+  <text x="80" y="137" font-size="24" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+  <text x="130" y="120" font-size="24" font-weight="bold" fill="#191c19">［トライアル］をオンにしてシェア</text>
+  <text x="130" y="156" font-size="22" fill="#41483c">最初はフォロワー以外の人に表示される</text>
+
+  <line x1="80" y1="156" x2="80" y2="222" stroke="#c9a84c" stroke-width="4"/>
+
+  <circle cx="80" cy="250" r="26" fill="#806222"/>
+  <text x="80" y="259" font-size="24" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+  <text x="130" y="242" font-size="24" font-weight="bold" fill="#191c19">約24時間後：反応を確かめる</text>
+  <text x="130" y="278" font-size="22" fill="#41483c">閲覧数・「いいね！」・コメント・シェア</text>
+
+  <line x1="80" y1="278" x2="80" y2="344" stroke="#c9a84c" stroke-width="4"/>
+
+  <circle cx="80" cy="372" r="26" fill="#806222"/>
+  <text x="80" y="381" font-size="24" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+  <text x="130" y="364" font-size="24" font-weight="bold" fill="#191c19">全員にシェアするかを決める</text>
+  <text x="130" y="400" font-size="22" fill="#41483c">手動で選ぶか、最初の72時間の再生数で</text>
+  <text x="130" y="432" font-size="22" fill="#41483c">自動的にシェアする設定にできる</text>
+
+  <line x1="80" y1="400" x2="80" y2="476" stroke="#c9a84c" stroke-width="4"/>
+
+  <circle cx="80" cy="504" r="26" fill="#806222"/>
+  <text x="80" y="513" font-size="24" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+  <text x="130" y="496" font-size="24" font-weight="bold" fill="#191c19">全員にシェアした後</text>
+  <text x="130" y="532" font-size="22" fill="#41483c">プロフィールのグリッドに載り、</text>
+  <text x="130" y="564" font-size="22" fill="#41483c">フォロワーにも表示される</text>
+</svg>

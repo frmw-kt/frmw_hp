@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect x="0" y="0" width="800" height="560" fill="#f7f7f4"/>
+  <text x="40" y="52" font-size="28" font-weight="bold" fill="#191c19">主に届く相手と、残る期間</text>
+  <line x1="240" y1="100" x2="752" y2="100" stroke="#41483c" stroke-width="3"/>
+  <polygon points="760,100 744,92 744,108" fill="#41483c"/>
+  <polygon points="232,100 248,92 248,108" fill="#41483c"/>
+  <text x="240" y="138" font-size="24" fill="#41483c">フォロワー</text>
+  <text x="760" y="138" font-size="24" fill="#41483c" text-anchor="end">まだフォローしていない人</text>
+
+  <text x="40" y="208" font-size="26" font-weight="bold" fill="#191c19">ストーリーズ</text>
+  <rect x="240" y="180" width="200" height="40" rx="6" fill="#806222"/>
+  <text x="240" y="258" font-size="24" fill="#41483c">24時間で消える（ハイライトで残せる）</text>
+
+  <line x1="40" y1="290" x2="760" y2="290" stroke="#e3e2dc" stroke-width="2"/>
+
+  <text x="40" y="348" font-size="26" font-weight="bold" fill="#191c19">投稿</text>
+  <rect x="240" y="320" width="260" height="40" rx="6" fill="#806222"/>
+  <rect x="500" y="320" width="140" height="40" rx="6" fill="#c9a84c"/>
+  <text x="240" y="398" font-size="24" fill="#41483c">プロフィールに残る（おすすめにも出る）</text>
+
+  <line x1="40" y1="430" x2="760" y2="430" stroke="#e3e2dc" stroke-width="2"/>
+
+  <text x="40" y="488" font-size="26" font-weight="bold" fill="#191c19">リール</text>
+  <rect x="240" y="460" width="180" height="40" rx="6" fill="#c9a84c"/>
+  <rect x="420" y="460" width="340" height="40" rx="6" fill="#806222"/>
+  <text x="240" y="538" font-size="24" fill="#41483c">プロフィールに残る（おすすめは3分以内）</text>
+</svg>
