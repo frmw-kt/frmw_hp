@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <defs>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#41483c"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="640" fill="#f7f7f4"/>
+  <rect x="220" y="25" width="360" height="70" rx="35" fill="#191c19"/>
+  <text x="400" y="70" text-anchor="middle" font-size="26" font-weight="bold" fill="#ffffff">キャンペーンの目的は？</text>
+  <line x1="320" y1="95" x2="210" y2="150" stroke="#41483c" stroke-width="3" marker-end="url(#b)"/>
+  <line x1="480" y1="95" x2="590" y2="150" stroke="#41483c" stroke-width="3" marker-end="url(#b)"/>
+  <!-- left -->
+  <rect x="30" y="155" width="360" height="110" rx="8" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="210" y="200" text-anchor="middle" font-size="24" font-weight="bold" fill="#191c19">リード・アプリの宣伝</text>
+  <text x="210" y="236" text-anchor="middle" font-size="24" font-weight="bold" fill="#191c19">・売上</text>
+  <line x1="210" y1="265" x2="210" y2="305" stroke="#41483c" stroke-width="3" marker-end="url(#b)"/>
+  <rect x="30" y="310" width="360" height="120" rx="8" fill="#ffffff" stroke="#e3e2dc" stroke-width="3"/>
+  <text x="210" y="355" text-anchor="middle" font-size="24" fill="#41483c">Advantage+ 配置が既定</text>
+  <text x="210" y="392" text-anchor="middle" font-size="22" fill="#41483c">広告セットで配置を選べない</text>
+  <text x="210" y="420" text-anchor="middle" font-size="22" fill="#41483c">（段階的に導入）</text>
+  <line x1="210" y1="430" x2="210" y2="470" stroke="#41483c" stroke-width="3" marker-end="url(#b)"/>
+  <rect x="30" y="475" width="360" height="120" rx="8" fill="#ffffff" stroke="#806222" stroke-width="4"/>
+  <text x="210" y="525" text-anchor="middle" font-size="26" font-weight="bold" fill="#806222">4:5と9:16の</text>
+  <text x="210" y="562" text-anchor="middle" font-size="26" font-weight="bold" fill="#806222">両方を用意</text>
+  <!-- right -->
+  <rect x="410" y="155" width="360" height="110" rx="8" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="590" y="200" text-anchor="middle" font-size="24" font-weight="bold" fill="#191c19">認知度・トラフィック</text>
+  <text x="590" y="236" text-anchor="middle" font-size="24" font-weight="bold" fill="#191c19">・エンゲージメント</text>
+  <line x1="590" y1="265" x2="590" y2="305" stroke="#41483c" stroke-width="3" marker-end="url(#b)"/>
+  <rect x="410" y="310" width="360" height="120" rx="8" fill="#ffffff" stroke="#e3e2dc" stroke-width="3"/>
+  <text x="590" y="355" text-anchor="middle" font-size="24" fill="#41483c">配置を選べる</text>
+  <text x="590" y="392" text-anchor="middle" font-size="22" fill="#41483c">Metaの推奨は</text>
+  <text x="590" y="420" text-anchor="middle" font-size="22" fill="#41483c">すべての配置</text>
+  <line x1="590" y1="430" x2="590" y2="470" stroke="#41483c" stroke-width="3" marker-end="url(#b)"/>
+  <rect x="410" y="475" width="360" height="120" rx="8" fill="#ffffff" stroke="#806222" stroke-width="4"/>
+  <text x="590" y="525" text-anchor="middle" font-size="24" font-weight="bold" fill="#806222">選んだ配置の比率</text>
+  <text x="590" y="562" text-anchor="middle" font-size="22" fill="#41483c">（すべてなら両方）</text>
+</svg>

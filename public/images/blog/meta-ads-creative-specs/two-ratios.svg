@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect x="0" y="0" width="800" height="600" fill="#f7f7f4"/>
+  <text x="400" y="50" text-anchor="middle" font-size="28" font-weight="bold" fill="#191c19">画像の推奨は配置で2つに分かれる</text>
+  <!-- 4:5 -->
+  <rect x="80" y="90" width="240" height="300" fill="#ffffff" stroke="#806222" stroke-width="4"/>
+  <text x="200" y="225" text-anchor="middle" font-size="48" font-weight="bold" fill="#806222">4:5</text>
+  <text x="200" y="270" text-anchor="middle" font-size="24" fill="#41483c">1,440×1,800</text>
+  <text x="200" y="300" text-anchor="middle" font-size="24" fill="#41483c">ピクセル</text>
+  <text x="200" y="440" text-anchor="middle" font-size="26" font-weight="bold" fill="#191c19">フィード</text>
+  <text x="200" y="478" text-anchor="middle" font-size="24" fill="#41483c">Facebookフィード</text>
+  <text x="200" y="512" text-anchor="middle" font-size="24" fill="#41483c">Instagramフィード</text>
+  <!-- 9:16 -->
+  <rect x="500" y="80" width="186" height="330" fill="#ffffff" stroke="#c9a84c" stroke-width="4"/>
+  <text x="593" y="225" text-anchor="middle" font-size="48" font-weight="bold" fill="#806222">9:16</text>
+  <text x="593" y="270" text-anchor="middle" font-size="24" fill="#41483c">1,440×2,560</text>
+  <text x="593" y="300" text-anchor="middle" font-size="24" fill="#41483c">ピクセル</text>
+  <text x="593" y="440" text-anchor="middle" font-size="26" font-weight="bold" fill="#191c19">全画面の縦型</text>
+  <text x="593" y="478" text-anchor="middle" font-size="24" fill="#41483c">ストーリーズ</text>
+  <text x="593" y="512" text-anchor="middle" font-size="24" fill="#41483c">リール</text>
+  <line x1="40" y1="545" x2="760" y2="545" stroke="#e3e2dc" stroke-width="2"/>
+  <text x="400" y="582" text-anchor="middle" font-size="22" fill="#41483c">JPGまたはPNG・最大30MB（画像広告の場合）</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 720" width="800" height="720" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect x="0" y="0" width="800" height="720" fill="#f7f7f4"/>
+  <!-- whole 9:16 frame (1,440x2,560) -->
+  <rect x="60" y="60" width="338" height="600" fill="#e3e2dc" stroke="#191c19" stroke-width="3"/>
+  <!-- safe area -->
+  <rect x="80" y="144" width="298" height="306" fill="#ffffff" stroke="#806222" stroke-width="3" stroke-dasharray="10 6"/>
+  <text x="229" y="110" text-anchor="middle" font-size="22" fill="#41483c">プロフィール</text>
+  <text x="229" y="290" text-anchor="middle" font-size="24" font-weight="bold" fill="#806222">文字・ロゴは</text>
+  <text x="229" y="322" text-anchor="middle" font-size="24" font-weight="bold" fill="#806222">ここに置く</text>
+  <text x="229" y="545" text-anchor="middle" font-size="22" fill="#41483c">コールトゥアクション</text>
+  <text x="229" y="575" text-anchor="middle" font-size="22" fill="#41483c">などで隠れる</text>
+  <text x="229" y="45" text-anchor="middle" font-size="24" fill="#191c19">9:16（1,440×2,560）</text>
+  <!-- labels -->
+  <line x1="398" y1="102" x2="440" y2="102" stroke="#41483c" stroke-width="2"/>
+  <text x="450" y="96" font-size="24" font-weight="bold" fill="#191c19">上 約14%</text>
+  <text x="450" y="128" font-size="22" fill="#41483c">約358ピクセル</text>
+  <line x1="398" y1="297" x2="440" y2="297" stroke="#806222" stroke-width="2"/>
+  <text x="450" y="290" font-size="24" font-weight="bold" fill="#806222">残る範囲</text>
+  <text x="450" y="322" font-size="22" fill="#41483c">約1,267×1,306ピクセル</text>
+  <line x1="398" y1="555" x2="440" y2="555" stroke="#41483c" stroke-width="2"/>
+  <text x="450" y="548" font-size="24" font-weight="bold" fill="#191c19">下 約35%</text>
+  <text x="450" y="580" font-size="22" fill="#41483c">約896ピクセル</text>
+  <text x="450" y="420" font-size="24" font-weight="bold" fill="#191c19">左右 各約6%</text>
+  <text x="450" y="452" font-size="22" fill="#41483c">各約86ピクセル</text>
+  <text x="400" y="700" text-anchor="middle" font-size="22" fill="#41483c">ストーリーズ・リール共通（Meta広告ガイドの推奨）</text>
+</svg>

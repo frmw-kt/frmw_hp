@@ -1,0 +1,193 @@
+{
+  "slug": "meta-ads-creative-specs",
+  "title": "Meta広告の画像・動画サイズ：配置ごとの仕様の確認方法",
+  "description": "Meta広告の画像サイズは配置で決まり、公式の推奨はフィードが4:5（1,440×1,800）、ストーリーズ・リールが9:16（1,440×2,560）です。Facebook広告・インスタ広告を少ない素材で出したい事業者向けに、仕様の確認先、セーフゾーン、1つの素材を複数の配置で使うときの注意を整理します。",
+  "date": "2026-12-07",
+  "category": "Meta広告",
+  "readTime": "15分",
+  "keywords": {
+    "primary": "Meta広告 画像サイズ",
+    "variants": [
+      "インスタ広告 サイズ",
+      "Facebook広告",
+      "アスペクト比",
+      "セーフゾーン",
+      "配置ごとのアセットカスタマイズ"
+    ]
+  },
+  "content": "<p>Meta広告（Facebook広告・インスタ広告）の画像サイズは配置ごとに決まっていて、Meta広告ガイドの推奨は、FacebookフィードとInstagramフィードの画像が4:5（1,440×1,800ピクセル）、FacebookとInstagramのストーリーズの画像が9:16（1,440×2,560ピクセル）です（<a href=\"#source-guide-fb-feed-image\">Meta広告ガイド：Facebookフィードの画像広告の仕様</a>、<a href=\"#source-guide-ig-story-image\">Instagramストーリーズの画像広告の仕様</a>）。</p><p>Instagramリールの動画も9:16（1,440×2,560ピクセル）が推奨です（<a href=\"#source-guide-ig-reels-video\">Instagramリールの動画広告の仕様</a>）。</p><p>主な配置に出すなら、4:5と9:16の2つの比率をそろえれば推奨を満たせます。比率の合わない配置では、Metaが余白や切り取りなどで素材を自動的に調整するため、公開前に配置ごとの見え方を確かめます（<a href=\"#source-meta-ratio-best\">Meta：アスペクト比のベストプラクティス</a>）。この記事の仕様は2026年12月7日時点の公式情報に基づきます。仕様は変わることがあるので、入稿の前にMeta広告ガイドの該当ページを開き直してください。</p><h2>Meta広告の推奨サイズは、フィードが4:5、ストーリーズ・リールが9:16</h2><p>Meta広告の推奨サイズは、FacebookフィードとInstagramフィードが4:5、ストーリーズとリールが9:16で、どちらも横幅1,440ピクセルが推奨の解像度です。アスペクト比は画像や動画の横幅と縦幅の比率で、1:1は正方形、9:16は縦長を指します（<a href=\"#source-meta-ratio-support\">Meta：各配置でサポートされるアスペクト比</a>）。</p><figure><img src=\"/images/blog/meta-ads-creative-specs/two-ratios.svg\" alt=\"フィード向けの4:5（1,440×1,800ピクセル）と、ストーリーズ・リール向けの9:16（1,440×2,560ピクセル）の2つの比率を並べた図\" width=\"800\" height=\"600\"><figcaption>図1 画像の推奨はフィードの4:5と、ストーリーズ・リールの9:16の2つ。Meta広告ガイドの各配置の仕様をもとに作成（Framework作成）</figcaption></figure><p>画像と動画で推奨の比率は同じでも、ファイルの要件は違い、画像はJPGかPNGで最大30MB、動画は最大4GBです。主な配置の仕様は次のとおりです。</p><table><thead><tr><th>配置・形式</th><th>推奨の比率と解像度</th><th>主な技術的要件</th></tr></thead><tbody><tr><td>Facebookフィード（画像）</td><td>4:5、1,440×1,800</td><td>JPG・PNG、最大30MB、最小幅600ピクセル、比率の許容誤差3%</td></tr><tr><td>Instagramフィード（画像）</td><td>4:5、1,440×1,800</td><td>JPG・PNG、最大30MB、最小幅500ピクセル、許容誤差1%</td></tr><tr><td>Facebookストーリーズ（画像）</td><td>9:16、1,440×2,560</td><td>JPG・PNG、最大30MB、最小幅500ピクセル、許容誤差1%</td></tr><tr><td>Instagramストーリーズ（画像）</td><td>9:16、1,440×2,560</td><td>JPG・PNG、最大30MB、最小幅500ピクセル、許容誤差1%</td></tr><tr><td>Facebookフィード（動画）</td><td>4:5、1,440×1,800</td><td>MP4・MOV・GIF、1秒〜241分、最大4GB、最小幅120ピクセル</td></tr><tr><td>Instagramストーリーズ（動画）</td><td>9:16、1,440×2,560</td><td>MP4・MOV・GIF、1秒〜60分、最大4GB、最小幅250ピクセル</td></tr><tr><td>Instagramリール（動画）</td><td>9:16、1,440×2,560</td><td>MP4・MOV、0秒〜15分、最大4GB、最小幅250ピクセル（30秒以上は500ピクセル）</td></tr></tbody></table><p>表はMeta広告ガイドの各ページに基づきます（<a href=\"#source-guide-fb-feed-image\">Facebookフィードの画像</a>、<a href=\"#source-guide-ig-feed-image\">Instagramフィードの画像</a>、<a href=\"#source-guide-fb-story-image\">Facebookストーリーズの画像</a>、<a href=\"#source-guide-ig-story-image\">Instagramストーリーズの画像</a>、<a href=\"#source-guide-fb-feed-video\">Facebookフィードの動画</a>、<a href=\"#source-guide-ig-story-video\">Instagramストーリーズの動画</a>、<a href=\"#source-guide-ig-reels-video\">Instagramリールの動画</a>）。</p><p>広告の文字の長さにも推奨があります。ほとんどの配置で、メインテキストは125文字、見出しは40文字、説明は25文字が推奨の長さで、超えると途中で切れる可能性があり、配置や端末によってはさらに省略されます（<a href=\"#source-meta-text-best\">Meta：広告内テキストのクリエイティブのベストプラクティス</a>）。</p><h2>仕様はMeta広告ガイドで、フォーマットと配置を選んで確かめる</h2><p>Meta広告の仕様は、Meta広告ガイドでフォーマット（画像・動画・カルーセル・コレクション）と配置を選び、表示されるページで確かめます。Meta広告ガイドは、フォーマットと配置ごとのデザイン仕様と技術的要件（寸法、ファイルサイズ、文字数の上限など）をまとめた公式のページです（<a href=\"#source-guide-top\">Meta広告ガイド</a>）。確かめる順番は次のとおりです。</p><ol><li>Meta広告ガイドを開き、使うフォーマット（画像、動画など）を選ぶ</li><li>配置の一覧から、出したい配置（Facebookフィード、Instagramストーリーズ、Instagramリールなど）を選ぶ</li><li>デザインの推奨事項（比率・解像度）と、技術的要件（最大ファイルサイズ・最小幅・比率の許容誤差）を控える</li><li>ストーリーズとリールでは、文字やロゴを置かない範囲（セーフゾーン）の記載も控える</li><li>推奨以外にどの比率が使えるかは、Metaのヘルプ「各配置でサポートされるアスペクト比」の表で確かめる</li></ol><p>公式のページ同士で推奨が違う箇所もあります。Instagramフィードの画像は、Meta広告ガイドでは4:5が推奨ですが（<a href=\"#source-guide-ig-feed-image\">Meta広告ガイド：Instagramフィードの画像</a>）、ヘルプ「アスペクト比のベストプラクティス」ではシングル画像広告に1:1が勧められています（<a href=\"#source-meta-ratio-best\">Meta：アスペクト比のベストプラクティス</a>）。</p><p>Instagramフィードの動画も、Meta広告ガイドは9:16（1,080×1,920ピクセル）を推奨とし（<a href=\"#source-guide-ig-feed-video\">Meta広告ガイド：Instagramフィードの動画</a>）、同じヘルプはフィードの配置に1:1と4:5を挙げています。</p><p>Instagramフィードは6種類すべての比率に対応しているので（<a href=\"#source-meta-ratio-support\">Meta：各配置でサポートされるアスペクト比</a>）、どちらで作っても対応の範囲に入ります。FacebookフィードとInstagramフィードに同じ素材を出すなら、両方のフィードの推奨に入る4:5が1つで済みます。</p><p>解説記事には1,080×1,080や1,080×1,350ピクセルを推奨とするものもありますが、2026年12月7日時点のMeta広告ガイドが示す推奨の解像度は横幅1,440ピクセルです。1,080ピクセル幅でも、画像の最小幅（500〜600ピクセル）は満たします（<a href=\"#source-guide-fb-feed-image\">Meta広告ガイド：Facebookフィードの画像</a>）。</p><h2>ストーリーズとリールは、上14%・下35%・左右6%に文字やロゴを置かない</h2><p>ストーリーズとリールの広告では、素材の上から約14%、下から約35%、左右の約6%の範囲に、文字やロゴなどの重要な要素を置かないようMetaは勧めています。この範囲は、プロフィールアイコンやコールトゥアクション（CTA。「詳しくはこちら」など行動を促すボタン）で隠れたり、切り取られたりするためです（<a href=\"#source-guide-ig-story-image\">Meta広告ガイド：Instagramストーリーズの画像</a>、<a href=\"#source-guide-ig-reels-video\">Instagramリールの動画</a>）。</p><p>推奨の1,440×2,560ピクセルで計算すると、上は約358ピクセル（2,560×14%）、下は約896ピクセル（2,560×35%）、左右は各約86ピクセル（1,440×6%）で、文字やロゴを置ける範囲は約1,267×1,306ピクセルに縮みます。小数点以下は四捨五入しています。</p><figure><img src=\"/images/blog/meta-ads-creative-specs/safe-zone.svg\" alt=\"9:16の素材のうち、上約14%（約358ピクセル）と下約35%（約896ピクセル）と左右各約6%（約86ピクセル）を除いた、約1,267×1,306ピクセルの範囲に文字やロゴを置くことを示す図\" width=\"800\" height=\"720\"><figcaption>図2 ストーリーズ・リールで文字やロゴを置く範囲（1,440×2,560ピクセルの場合）。Meta広告ガイド「Instagramストーリーズ」「Instagramリール」の推奨をもとに計算（Framework作成）</figcaption></figure><p>端末によっては、さらに端が切れます。画面が9:16より縦長の端末では、Metaが全画面に合わせて素材を拡大し、セーフゾーンの外が切り取られる場合と、9:16のまま表示して余白を黒で埋める場合があります（<a href=\"#source-meta-ratio-support\">Meta：各配置でサポートされるアスペクト比</a>）。Metaは、どちらの場合にも備えて、重要な文字や画像をセーフゾーンの内側に余裕を持って置くよう勧めています（同上）。</p><h2>1つの素材で複数の配置に出すと、Metaが自動で比率を調整する</h2><p>4:5の画像1つだけで広告を作っても、Metaは広告マネージャで作成するときにメディアをより多くの配置に合わせて自動的に調整するため、ストーリーズやリールにも出ることがあります。提供していない比率は、余白の追加、メディアの拡張、切り取り、AIを使った調整などで埋められます（<a href=\"#source-meta-ratio-best\">Meta：アスペクト比のベストプラクティス</a>）。</p><p>Metaは同じヘルプで、自動で作られた切り取りを公開前に確かめ、重要な内容が切れていないかを見るよう勧めています。さらに、特定の素材を特定の配置だけに出したい場合は、切り取りに加えて配置の除外を使うよう案内しており、切り取りだけでは配信は制限されません（同上）。</p><figure><img src=\"/images/blog/meta-ads-creative-specs/auto-adjust.svg\" alt=\"4:5の画像を1つだけ入稿すると、フィードではそのまま表示され、ストーリーズ・リールでは余白・拡張・切り取りなどで自動調整されるため、公開前に切り取りを確かめ、9:16の素材に差し替えるか配置を除外する流れの図\" width=\"800\" height=\"640\"><figcaption>図3 4:5の素材1つで広告を作ったときの扱い。Meta「アスペクト比のベストプラクティス」をもとに作成（Framework作成）</figcaption></figure><p>キャンペーンの目的によっては、配置を自分で選べません。Metaは、目的が「リード」「アプリの宣伝」「売上」のキャンペーンでAdvantage+ 配置（配置を自動で選ぶ設定）を既定にし、広告セットで配置を選ぶ項目をなくす変更を段階的に進めています。「認知度」「トラフィック」「エンゲージメント」では引き続き配置を選べます（<a href=\"#source-meta-adv-placements\">Meta：Advantage+ 配置について</a>。英語版と照合）。</p><p>表示される場所を厳しく管理する必要がある場合は、アカウント単位の配置の制御で特定の配置を除外できますが、Advantage+ 配置の効果が制限される可能性があるとMetaは注意しています（<a href=\"#source-meta-placement-best\">Meta：配置のベストプラクティス</a>）。Metaの配信システムは配置ごとの平均単価ではなく全体の平均単価を下げるように配信するため、単価の高い配置を外すと全体の効率が下がる場合があるとも説明しています（<a href=\"#source-meta-placement-delivery\">Meta：Advantage+ 配置を使用した配信システムの仕組み</a>）。</p><p>そのため、見え方が気になる配置は、外す前に比率の合う素材への差し替えを検討します。Metaも、すべての配置を使い、配置アセットのカスタマイズで配置ごとにクリエイティブを調整することを勧めています（<a href=\"#source-meta-placement-best\">Meta：配置のベストプラクティス</a>）。画像を自動で整える機能（Advantage+ クリエイティブ）の点検は<a href=\"/blog/ad-platform-ai-features\">広告の自動生成機能の見分け方と点検の順序</a>で説明しています。</p><h2>配置ごとの差し替えは、広告の作成画面の［メディアの切り取り］で行う</h2><p>配置ごとに比率や素材を変えるには、広告マネージャの「配置ごとのアセットカスタマイズ」を使い、広告の作成画面の［メディアの切り取り］で配置ごとに切り取りや素材の変更をします。この機能では、配置ごとに切り取りの比率、編集した動画、テキスト・見出し・リンクを変えられます（<a href=\"#source-meta-asset-custom\">Meta：配置ごとのアセットカスタマイズについて</a>）。画像の場合の手順は次のとおりです（<a href=\"#source-meta-ratio-change\">Meta：配置ごとに画像のアスペクト比を変更する</a>）。</p><ol><li>広告マネージャで広告を作成し、［広告設定］まで進む</li><li>［広告を作成］を選び、フォーマットに［シングル画像または動画］を選んで［クリエイティブを設定］をクリックする</li><li>［メディアの切り取り］で、配置ごとの比率を確かめる</li><li>［メディア］の下で配置グループ（フィード、ストーリーズとリールなど）を選び、［切り取る］で比率を変えるか、［変更］で別の素材に替える</li><li>［保存］し、広告プレビューで配置ごとの見え方を確かめる</li></ol><p>この手順は、Metaが「従来の配置アセットカスタマイズ」と呼ぶ画面のものです。新しいメディアカスタマイズの画面を使っている場合は、ヘルプが案内する新しい手順に従います（<a href=\"#source-meta-custom-steps\">Meta：配置ごとにクリエイティブをカスタマイズする</a>）。</p><p>使えない場合もあります。既存の投稿から作った広告、Advantage+ カタログ広告、フレキシブル広告フォーマットでは配置ごとのアセットカスタマイズは使えず、モバイル用とデスクトップ用で素材を変えることもできません（<a href=\"#source-meta-asset-trouble\">Meta：配置ごとのアセットカスタマイズのトラブルシューティング</a>）。テキストを空欄にすると、リンク先のURLから取得した文が表示される場合があるので、メインテキストと見出しは自分で入れます（<a href=\"#source-meta-custom-steps\">Meta：配置ごとにクリエイティブをカスタマイズする</a>）。</p><h2>素材を何種類作るかは、キャンペーンの目的と配信する配置で決める</h2><p>用意する比率の数は、キャンペーンの目的で配置を選べるかどうかで決まり、「リード」「アプリの宣伝」「売上」なら4:5と9:16の両方を用意します。Advantage+ 配置が既定になり、フィードにもストーリーズ・リールにも出るからです（<a href=\"#source-meta-adv-placements\">Meta：Advantage+ 配置について</a>）。</p><figure><img src=\"/images/blog/meta-ads-creative-specs/how-many-ratios.svg\" alt=\"キャンペーンの目的がリード・アプリの宣伝・売上なら配置を選べないため4:5と9:16の両方を用意し、認知度・トラフィック・エンゲージメントなら選んだ配置の比率を用意する判断の図\" width=\"800\" height=\"640\"><figcaption>図4 素材の比率を何種類用意するかの判断基準。Meta「Advantage+ 配置について」「配置のベストプラクティス」をもとに、判断の順に並べたもの（Framework作成）</figcaption></figure><p>「認知度」「トラフィック」「エンゲージメント」で配置を絞る場合は、選んだ配置の比率だけで足ります。たとえばFacebookフィードとInstagramフィードだけなら4:5の1種類です。ただしMetaはすべての配置を使うことを勧めているので（<a href=\"#source-meta-placement-best\">Meta：配置のベストプラクティス</a>）、配置を絞る理由がなければ2種類を用意します。業態ごとに当てはめると、次のようになります。</p><table><thead><tr><th>業態</th><th>目的の例</th><th>用意する比率の例</th></tr></thead><tbody><tr><td>問い合わせ型（工務店・士業など）</td><td>「リード」（サイトのフォーム、またはインスタントフォーム）</td><td>4:5と9:16。施工写真や資料の表紙に入れる文字はセーフゾーンの内側に置く</td></tr><tr><td>予約・来店型（美容室・飲食店など）</td><td>「リード」、または「トラフィック」で予約ページへ誘導</td><td>「リード」なら4:5と9:16。「トラフィック」でストーリーズとリールだけに出すなら9:16</td></tr><tr><td>EC型（ネットショップ）</td><td>「売上」</td><td>4:5と9:16。商品カタログを使うAdvantage+ カタログ広告は別の仕様で、配置ごとのアセットカスタマイズは使えない</td></tr></tbody></table><p>表の当てはめは例です。目的の選び方は<a href=\"/blog/meta-ads-objective\">Meta広告の目的の選び方</a>、インスタントフォームとサイトのフォームの比べ方は<a href=\"/blog/meta-lead-ads-instant-form\">リード獲得広告とインスタントフォームの使い分け</a>で説明しています。Frameworkは、媒体の表示形式に合わせた広告用のバナーや動画の制作を<a href=\"/services/production\">制作の支援</a>として行っています。</p><h2>入稿前は、配置・比率・セーフゾーン・ファイル・プレビューの5点を確かめる</h2><p>入稿前に確かめるのは、配信される配置、素材の比率、セーフゾーン、ファイルの要件、配置ごとのプレビューの5点です。Meta広告ガイドとMetaの公式ヘルプの内容を、Frameworkが確かめる順に並べました。</p><ol><li><strong>配信される配置</strong>：広告セットで配置を選べるか、Advantage+ 配置かを見る。これで用意する比率の数が決まる（<a href=\"#source-meta-adv-placements\">Meta：Advantage+ 配置について</a>）</li><li><strong>素材の比率</strong>：フィード向けは4:5、ストーリーズ・リール向けは9:16の素材があるか</li><li><strong>セーフゾーン</strong>：9:16の素材の上約14%・下約35%・左右約6%に、文字・ロゴ・価格などが入っていないか</li><li><strong>ファイルの要件</strong>：画像はJPGかPNGで30MB以下・最小幅500〜600ピクセル以上、動画は4GB以下で配置ごとの長さに収まっているか</li><li><strong>配置ごとのプレビュー</strong>：停止アイコン（問題のある配置の印）がないか、自動の切り取りで要素が切れていないか、メインテキストが125文字・見出しが40文字に収まっているか</li></ol><p>配置ごとのプレビューは、保存した広告を広告マネージャで選び、［編集］で開くサイドペインで見られます。停止アイコンが出た配置は、その配置を選んで［配置を編集］から直します（<a href=\"#source-meta-preview\">Meta：配置ごとにクリエイティブをプレビューする</a>）。</p><p>プレビューで確かめられる範囲には限りがあります。Metaは、プレビューはあくまで表示例で、広告の表示は端末やフォーマットで変わることがあると注記しています。投稿から作った広告、コレクション広告、A/Bテストの広告、一括編集の場合は、配置ごとのプレビューと編集が使えません（同上）。</p><h2>配信開始後の素材の差し替えは、情報収集期間をやり直す</h2><p>配信中の広告セットで素材を差し替えたり、比率違いの広告を追加したりすると、Metaの定義では大幅な編集にあたり、広告セットは再び情報収集期間（いわゆる学習期間）に入ります。大幅な編集には、クリエイティブの変更と、広告セットへの新しい広告の追加が含まれます（<a href=\"#source-meta-edits\">Meta：大幅な編集と情報収集期間</a>）。</p><p>Metaは、情報収集期間中はパフォーマンスが安定せず、結果の単価が悪化する傾向にあると説明しています（同上）。この定義から、比率違いの素材は公開の前にそろえておくと、配信を始めた後に情報収集期間をやり直す回数を減らせます。予算と情報収集期間の関係は<a href=\"/blog/meta-ads-small-budget\">Meta広告の予算はいくらから？</a>、素材を直して審査に出し直すときの手順は<a href=\"/blog/meta-ads-review-rejected\">Meta広告の審査に落ちたときの確認と対処</a>で説明しています。</p><h2>まとめ：目的を確かめてから、2つの比率とセーフゾーンを準備する</h2><p>まず広告マネージャでキャンペーンの目的を確かめ、広告セットに配置を選ぶ項目が出るかを見ます。次に、手元の写真・動画・バナーを4:5と9:16に分けて書き出し、足りない比率を作ります。9:16の素材は上約358ピクセル・下約896ピクセル・左右各約86ピクセルを避けて文字を置き、公開前に配置ごとのプレビューで切れていないかを確かめます。最後に、入稿の直前にMeta広告ガイドの該当ページを開き、推奨の解像度と容量が変わっていないかを照らします。アカウントの準備から始める場合は<a href=\"/blog/meta-ads-how-to-start\">Meta広告の始め方</a>の手順に沿って進めます。</p>",
+  "summary": "Meta広告の推奨サイズは、Facebook・Instagramのフィードが4:5（1,440×1,800ピクセル）、ストーリーズ・リールが9:16（1,440×2,560ピクセル）です（Meta広告ガイド）。目的が「リード」「売上」などのキャンペーンでは配置を選べない場合があるので、2つの比率をそろえ、9:16は上約14%・下約35%・左右約6%に文字を置かないようにします。",
+  "takeaways": [
+    "Facebook・Instagramの配置ごとの推奨比率・解像度・容量の一覧",
+    "Meta広告ガイドで仕様を確かめる順番と、公式ページ同士で推奨が違う箇所",
+    "ストーリーズ・リールのセーフゾーンをピクセルに直した計算",
+    "1つの素材を複数の配置で使ったときの自動調整と、配置ごとに差し替える手順",
+    "素材を何種類作るかの判断基準と、入稿前に確かめる5点"
+  ],
+  "faq": [
+    {
+      "question": "1,080×1,080ピクセルの正方形の画像は、Meta広告に使えますか？",
+      "answer": "1,080×1,080ピクセルの正方形（1:1）の画像は、FacebookフィードやInstagramフィードで使えます。Metaのヘルプ「各配置でサポートされるアスペクト比」ではどちらのフィードも1:1に対応しており、Meta広告ガイドの画像の最小幅（500〜600ピクセル）も満たします。ただし推奨はFacebookフィードが4:5、ストーリーズ・リールが9:16で、比率の違う配置ではMetaが自動で調整します。"
+    },
+    {
+      "question": "Facebook広告とインスタ広告で、別々の画像を作る必要はありますか？",
+      "answer": "Facebook広告とインスタ広告は、フィードなら同じ4:5（1,440×1,800ピクセル）の画像でMeta広告ガイドの両方の推奨を満たせます。ストーリーズとリールはどちらのアプリでも9:16が推奨なので、作り分けるのはアプリごとではなく、フィード向けか全画面の縦型向けかです。Instagramフィードだけに出すなら、Metaのヘルプ「アスペクト比のベストプラクティス」が勧める1:1も選べます。"
+    },
+    {
+      "question": "Meta広告の動画は何秒まで使えますか？",
+      "answer": "Meta広告の動画の長さの上限は配置で違い、2026年12月7日時点のMeta広告ガイドでは、Facebookフィードが1秒〜241分、Instagramフィードとストーリーズが1秒〜60分、Instagramリールが0秒〜15分です。Instagramストーリーズでは、16秒以上の動画広告は複数のストーリーズカードに分けて表示されることがあります。"
+    }
+  ],
+  "cta": {
+    "lead": "手元の写真や動画から、フィード用の4:5とストーリーズ・リール用の9:16の広告素材をそろえるところから一緒に進めます。"
+  },
+  "sources": [
+    {
+      "id": "guide-top",
+      "title": "Meta広告ガイド",
+      "publisher": "Meta for Business",
+      "url": "https://www.facebook.com/business/ads-guide/update",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": "guide-fb-feed-image",
+      "title": "Facebookフィードに配信する「認知度アップ」を目的とする画像広告の仕様",
+      "publisher": "Meta広告ガイド",
+      "url": "https://www.facebook.com/business/ads-guide/update/image",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": "guide-ig-feed-image",
+      "title": "Instagramフィードに配信する「認知度アップ」を目的とする画像広告の仕様",
+      "publisher": "Meta広告ガイド",
+      "url": "https://www.facebook.com/business/ads-guide/update/image/instagram-feed",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": "guide-fb-story-image",
+      "title": "Facebookストーリーズに配信する「認知度アップ」を目的とする画像広告の仕様",
+      "publisher": "Meta広告ガイド",
+      "url": "https://www.facebook.com/business/ads-guide/update/image/facebook-story",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": "guide-ig-story-image",
+      "title": "Instagramストーリーズに配信する「認知度アップ」を目的とする画像広告の仕様",
+      "publisher": "Meta広告ガイド",
+      "url": "https://www.facebook.com/business/ads-guide/update/image/instagram-story",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": "guide-fb-feed-video",
+      "title": "Facebookフィードに配信する「認知度アップ」を目的とする動画広告の仕様",
+      "publisher": "Meta広告ガイド",
+      "url": "https://www.facebook.com/business/ads-guide/update/video/facebook-feed",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": "guide-ig-feed-video",
+      "title": "Instagramフィードに配信する「認知度アップ」を目的とする動画広告の仕様",
+      "publisher": "Meta広告ガイド",
+      "url": "https://www.facebook.com/business/ads-guide/update/video/instagram-feed",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": "guide-ig-story-video",
+      "title": "Instagramストーリーズに配信する「認知度アップ」を目的とする動画広告の仕様",
+      "publisher": "Meta広告ガイド",
+      "url": "https://www.facebook.com/business/ads-guide/update/video/instagram-story",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": "guide-ig-reels-video",
+      "title": "Instagramリールに配信する「認知度アップ」を目的とする動画広告の仕様",
+      "publisher": "Meta広告ガイド",
+      "url": "https://www.facebook.com/business/ads-guide/update/video/instagram-reels",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": "meta-ratio-support",
+      "title": "Meta広告マネージャの各配置でサポートされるアスペクト比",
+      "publisher": "Metaビジネスヘルプセンター",
+      "url": "https://www.facebook.com/business/help/682655495435254",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": "meta-ratio-best",
+      "title": "Meta広告のアスペクト比のベストプラクティス",
+      "publisher": "Metaビジネスヘルプセンター",
+      "url": "https://www.facebook.com/business/help/103816146375741",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": "meta-text-best",
+      "title": "広告内テキストのクリエイティブのベストプラクティス",
+      "publisher": "Metaビジネスヘルプセンター",
+      "url": "https://www.facebook.com/business/help/223409425500940",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": "meta-adv-placements",
+      "title": "Advantage+ 配置について",
+      "publisher": "Metaビジネスヘルプセンター",
+      "url": "https://www.facebook.com/business/help/196554084569964",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": "meta-placement-best",
+      "title": "配置のベストプラクティス",
+      "publisher": "Metaビジネスヘルプセンター",
+      "url": "https://www.facebook.com/business/help/23942209872116948",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": "meta-placement-delivery",
+      "title": "Advantage+ 配置を使用したMetaの配信システムの仕組み。",
+      "publisher": "Metaビジネスヘルプセンター",
+      "url": "https://www.facebook.com/business/help/965529646866485",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": "meta-asset-custom",
+      "title": "Meta広告マネージャでの配置ごとのアセットカスタマイズについて",
+      "publisher": "Metaビジネスヘルプセンター",
+      "url": "https://www.facebook.com/business/help/1044825198987622",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": "meta-custom-steps",
+      "title": "Meta広告マネージャで配置ごとにクリエイティブをカスタマイズする",
+      "publisher": "Metaビジネスヘルプセンター",
+      "url": "https://www.facebook.com/business/help/127128577862845",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": "meta-ratio-change",
+      "title": "Meta広告マネージャで配置ごとに画像のアスペクト比を変更する",
+      "publisher": "Metaビジネスヘルプセンター",
+      "url": "https://www.facebook.com/business/help/376859690417674",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": "meta-asset-trouble",
+      "title": "Meta広告マネージャでの配置ごとのアセットカスタマイズのトラブルシューティング",
+      "publisher": "Metaビジネスヘルプセンター",
+      "url": "https://www.facebook.com/business/help/307085233096381",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": "meta-preview",
+      "title": "Meta広告マネージャで配置ごとにクリエイティブをプレビューする方法",
+      "publisher": "Metaビジネスヘルプセンター",
+      "url": "https://www.facebook.com/business/help/369903200617591",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": "meta-edits",
+      "title": "大幅な編集と情報収集期間",
+      "publisher": "Metaビジネスヘルプセンター",
+      "url": "https://www.facebook.com/business/help/316478108955072",
+      "accessedAt": "2026-12-07"
+    }
+  ]
+}
