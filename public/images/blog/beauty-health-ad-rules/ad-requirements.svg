@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect x="0" y="0" width="800" height="560" fill="#f7f7f4"/>
+  <text x="400" y="52" text-anchor="middle" font-size="28" font-weight="bold" fill="#191c19">薬機法の「広告」に当たる3つの要件</text>
+  <rect x="40" y="88" width="720" height="84" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+  <text x="70" y="140" font-size="26" fill="#806222" font-weight="bold">①</text>
+  <text x="110" y="140" font-size="25" fill="#191c19">顧客を誘引する意図が明確である</text>
+  <rect x="40" y="188" width="720" height="84" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+  <text x="70" y="240" font-size="26" fill="#806222" font-weight="bold">②</text>
+  <text x="110" y="240" font-size="25" fill="#191c19">特定の商品名が明らかにされている</text>
+  <rect x="40" y="288" width="720" height="84" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+  <text x="70" y="340" font-size="26" fill="#806222" font-weight="bold">③</text>
+  <text x="110" y="340" font-size="25" fill="#191c19">一般人が認知できる状態である</text>
+  <text x="400" y="414" text-anchor="middle" font-size="24" fill="#41483c">3つをすべて満たす ↓</text>
+  <rect x="40" y="436" width="720" height="96" rx="10" fill="#c9a84c"/>
+  <text x="400" y="476" text-anchor="middle" font-size="26" font-weight="bold" fill="#191c19">広告に当たる（媒体を問わない）</text>
+  <text x="400" y="512" text-anchor="middle" font-size="23" fill="#191c19">サイト・SNS・チラシ・商品パッケージなど</text>
+</svg>
