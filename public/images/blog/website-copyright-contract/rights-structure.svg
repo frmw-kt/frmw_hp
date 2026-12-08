@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="600" fill="#f7f7f4"/>
+  <text x="400" y="44" text-anchor="middle" font-size="28" font-weight="bold" fill="#191c19">著作者の権利は2つに分かれる（第17条）</text>
+
+  <rect x="30" y="74" width="350" height="370" rx="12" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+  <text x="205" y="118" text-anchor="middle" font-size="26" fill="#191c19" font-weight="bold">著作者人格権</text>
+  <g font-size="22" fill="#41483c">
+    <text x="54" y="170">公表権（第18条）</text>
+    <text x="54" y="212">氏名表示権（第19条）</text>
+    <text x="54" y="254">同一性保持権（第20条）</text>
+  </g>
+  <rect x="50" y="364" width="310" height="60" rx="8" fill="#41483c"/>
+  <text x="205" y="402" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="bold">譲渡できない（第59条）</text>
+
+  <rect x="420" y="74" width="350" height="370" rx="12" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="595" y="118" text-anchor="middle" font-size="26" fill="#191c19" font-weight="bold">著作権</text>
+  <g font-size="22" fill="#41483c">
+    <text x="440" y="170">複製権（第21条）</text>
+    <text x="440" y="212">公衆送信権等（第23条）</text>
+    <text x="440" y="254">ほか第22〜26条の3</text>
+    <text x="440" y="296" fill="#806222" font-weight="bold">翻案権等（第27条）</text>
+    <text x="440" y="338" fill="#806222" font-weight="bold">二次的著作物の利用（第28条）</text>
+  </g>
+  <rect x="440" y="364" width="310" height="60" rx="8" fill="#c9a84c"/>
+  <text x="595" y="402" text-anchor="middle" font-size="22" fill="#ffffff" font-weight="bold">譲渡できる（第61条第1項）</text>
+
+  <rect x="30" y="466" width="740" height="110" rx="10" fill="#191c19"/>
+  <text x="400" y="510" text-anchor="middle" font-size="22" fill="#ffffff">第27条・第28条は、譲渡の契約に明記しないと</text>
+  <text x="400" y="546" text-anchor="middle" font-size="22" fill="#ffffff">譲渡した側に残ると推定される（第61条第2項）</text>
+</svg>

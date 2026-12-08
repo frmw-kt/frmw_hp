@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 680" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="680" fill="#f7f7f4"/>
+  <text x="400" y="44" text-anchor="middle" font-size="28" font-weight="bold" fill="#191c19">契約に定めがない場合、著作権を持つのは誰か</text>
+  <text x="220" y="84" text-anchor="middle" font-size="22" fill="#806222" font-weight="bold">制作物</text>
+  <text x="600" y="84" text-anchor="middle" font-size="22" fill="#806222" font-weight="bold">著作権を持つ人</text>
+
+  <g font-size="24">
+    <rect x="30" y="100" width="380" height="88" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <text x="50" y="136" fill="#191c19" font-weight="bold">デザイン・文章</text>
+    <text x="50" y="170" fill="#41483c" font-size="22">制作会社の社員が作成</text>
+    <text x="420" y="152" fill="#c9a84c" font-size="28">→</text>
+    <rect x="450" y="100" width="320" height="88" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+    <text x="470" y="136" fill="#191c19" font-weight="bold">制作会社</text>
+    <text x="470" y="170" fill="#41483c" font-size="22">第15条第1項の条件つき</text>
+
+    <rect x="30" y="200" width="380" height="88" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <text x="50" y="236" fill="#191c19" font-weight="bold">プログラム（コード）</text>
+    <text x="50" y="270" fill="#41483c" font-size="22">制作会社の社員が作成</text>
+    <text x="420" y="252" fill="#c9a84c" font-size="28">→</text>
+    <rect x="450" y="200" width="320" height="88" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+    <text x="470" y="236" fill="#191c19" font-weight="bold">制作会社</text>
+    <text x="470" y="270" fill="#41483c" font-size="22">第15条第2項</text>
+
+    <rect x="30" y="300" width="380" height="88" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <text x="50" y="336" fill="#191c19" font-weight="bold">外注先が作った部分</text>
+    <text x="50" y="370" fill="#41483c" font-size="22">フリーランス・別の会社</text>
+    <text x="420" y="352" fill="#c9a84c" font-size="28">→</text>
+    <rect x="450" y="300" width="320" height="88" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+    <text x="470" y="336" fill="#191c19" font-weight="bold">作った外注先</text>
+    <text x="470" y="370" fill="#41483c" font-size="22">制作会社への譲渡がなければ</text>
+
+    <rect x="30" y="400" width="380" height="88" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <text x="50" y="436" fill="#191c19" font-weight="bold">写真素材・フォント</text>
+    <text x="50" y="470" fill="#41483c" font-size="22">素材サイト・フォント会社</text>
+    <text x="420" y="452" fill="#c9a84c" font-size="28">→</text>
+    <rect x="450" y="400" width="320" height="88" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+    <text x="470" y="436" fill="#191c19" font-weight="bold">素材の権利者</text>
+    <text x="470" y="470" fill="#41483c" font-size="22">制作会社は許諾を受けた側</text>
+
+    <rect x="30" y="500" width="380" height="88" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <text x="50" y="536" fill="#191c19" font-weight="bold">自社が用意した原稿・写真</text>
+    <text x="50" y="570" fill="#41483c" font-size="22">自社で作成・撮影</text>
+    <text x="420" y="552" fill="#c9a84c" font-size="28">→</text>
+    <rect x="450" y="500" width="320" height="88" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+    <text x="470" y="536" fill="#191c19" font-weight="bold">自社（または撮影者）</text>
+    <text x="470" y="570" fill="#41483c" font-size="22">第15条の条件による</text>
+  </g>
+
+  <rect x="30" y="606" width="740" height="56" rx="10" fill="#191c19"/>
+  <text x="400" y="642" text-anchor="middle" font-size="22" fill="#ffffff">代金を払って納品を受けても、著作権は原則として移らない（文化庁）</text>
+</svg>
