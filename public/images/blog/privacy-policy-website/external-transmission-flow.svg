@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <defs>
+    <marker id="a" markerWidth="12" markerHeight="12" refX="6" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#806222"/></marker>
+  </defs>
+  <rect width="800" height="760" fill="#f7f7f4"/>
+  <text x="400" y="46" text-anchor="middle" font-size="28" font-weight="bold" fill="#191c19">外部送信規律の対象かを見分ける</text>
+
+  <rect x="40" y="76" width="720" height="110" rx="12" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="400" y="120" text-anchor="middle" font-size="25" font-weight="bold" fill="#191c19">サイトの目的は、自社の紹介や</text>
+  <text x="400" y="156" text-anchor="middle" font-size="25" font-weight="bold" fill="#191c19">自社商品の販売か？</text>
+
+  <line x1="220" y1="186" x2="220" y2="236" stroke="#806222" stroke-width="3" marker-end="url(#a)"/>
+  <text x="236" y="220" font-size="24" fill="#806222">はい</text>
+  <rect x="40" y="246" width="360" height="200" rx="12" fill="#ffffff" stroke="#e3e2dc" stroke-width="3"/>
+  <text x="60" y="290" font-size="24" font-weight="bold" fill="#191c19">電気通信事業に</text>
+  <text x="60" y="324" font-size="24" font-weight="bold" fill="#191c19">当たらず対象外</text>
+  <text x="60" y="368" font-size="22" fill="#41483c">個人情報保護法と</text>
+  <text x="60" y="400" font-size="22" fill="#41483c">ツールの規約は</text>
+  <text x="60" y="432" font-size="22" fill="#41483c">別に確かめる</text>
+
+  <line x1="580" y1="186" x2="580" y2="236" stroke="#806222" stroke-width="3" marker-end="url(#a)"/>
+  <text x="596" y="220" font-size="24" fill="#806222">いいえ</text>
+  <rect x="420" y="246" width="340" height="200" rx="12" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="440" y="288" font-size="22" fill="#41483c">SNS・掲示板・検索・</text>
+  <text x="440" y="320" font-size="22" fill="#41483c">メッセージ・ニュース</text>
+  <text x="440" y="352" font-size="22" fill="#41483c">配信などの情報提供・</text>
+  <text x="440" y="384" font-size="22" fill="#41483c">ショッピングモール</text>
+  <text x="440" y="424" font-size="24" font-weight="bold" fill="#806222">→ 対象になりうる</text>
+
+  <line x1="590" y1="446" x2="590" y2="496" stroke="#806222" stroke-width="3" marker-end="url(#a)"/>
+  <rect x="40" y="506" width="720" height="220" rx="12" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="64" y="548" font-size="24" font-weight="bold" fill="#191c19">外部に送信させるタグ等があれば、次のいずれか</text>
+  <text x="64" y="590" font-size="24" fill="#41483c">通知／公表（容易に知り得る状態）／</text>
+  <text x="64" y="624" font-size="24" fill="#41483c">同意の取得／オプトアウト措置</text>
+  <text x="64" y="666" font-size="24" fill="#41483c">公表する事項：送信される情報の内容、</text>
+  <text x="64" y="700" font-size="24" fill="#41483c">取り扱う者の名称、利用目的</text>
+</svg>

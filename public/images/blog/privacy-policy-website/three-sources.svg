@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="640" fill="#f7f7f4"/>
+  <text x="400" y="48" text-anchor="middle" font-size="28" font-weight="bold" fill="#191c19">プライバシーポリシーに書く内容の出どころ</text>
+
+  <rect x="30" y="80" width="740" height="160" rx="12" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="54" y="122" font-size="26" font-weight="bold" fill="#806222">① 個人情報保護法（件数にかかわらず）</text>
+  <text x="54" y="162" font-size="24" fill="#41483c">利用目的、事業者の名称・住所・代表者、</text>
+  <text x="54" y="194" font-size="24" fill="#41483c">開示等の請求の手続、安全管理措置、</text>
+  <text x="54" y="226" font-size="24" fill="#41483c">苦情の申出先</text>
+
+  <rect x="30" y="260" width="740" height="160" rx="12" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="54" y="302" font-size="26" font-weight="bold" fill="#806222">② 解析・広告ツールの規約（入れたとき）</text>
+  <text x="54" y="342" font-size="24" fill="#41483c">Googleアナリティクス：Cookie等の使用と</text>
+  <text x="54" y="374" font-size="24" fill="#41483c">データの収集の仕組み。Metaピクセル：</text>
+  <text x="54" y="406" font-size="24" fill="#41483c">情報の取得・利用と、拒否する方法</text>
+
+  <rect x="30" y="440" width="740" height="170" rx="12" fill="#ffffff" stroke="#e3e2dc" stroke-width="3" stroke-dasharray="10 6"/>
+  <text x="54" y="482" font-size="26" font-weight="bold" fill="#41483c">③ 外部送信規律（電気通信事業法）</text>
+  <text x="54" y="522" font-size="24" fill="#41483c">SNS・検索・ニュース配信などが対象。</text>
+  <text x="54" y="554" font-size="24" fill="#41483c">企業のホームページや自社商品の</text>
+  <text x="54" y="586" font-size="24" fill="#41483c">販売サイトは対象外（総務省）</text>
+</svg>

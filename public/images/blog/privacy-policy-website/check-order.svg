@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="700" fill="#f7f7f4"/>
+  <text x="400" y="46" text-anchor="middle" font-size="28" font-weight="bold" fill="#191c19">プライバシーポリシーを点検する順番</text>
+
+  <g font-size="24">
+    <rect x="40" y="76" width="720" height="86" rx="12" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+    <circle cx="86" cy="119" r="24" fill="#c9a84c"/><text x="86" y="128" text-anchor="middle" fill="#ffffff" font-weight="bold">1</text>
+    <text x="130" y="112" fill="#191c19" font-weight="bold">フォームで受け取る項目と使い道</text>
+    <text x="130" y="146" fill="#41483c" font-size="22">メール配信・外部ツールへの登録も含める</text>
+
+    <rect x="40" y="176" width="720" height="86" rx="12" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+    <circle cx="86" cy="219" r="24" fill="#c9a84c"/><text x="86" y="228" text-anchor="middle" fill="#ffffff" font-weight="bold">2</text>
+    <text x="130" y="212" fill="#191c19" font-weight="bold">サイトに入っているタグの一覧</text>
+    <text x="130" y="246" fill="#41483c" font-size="22">解析・広告・チャット・予約の埋め込みなど</text>
+
+    <rect x="40" y="276" width="720" height="86" rx="12" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+    <circle cx="86" cy="319" r="24" fill="#c9a84c"/><text x="86" y="328" text-anchor="middle" fill="#ffffff" font-weight="bold">3</text>
+    <text x="130" y="312" fill="#191c19" font-weight="bold">外部送信規律の対象かどうか</text>
+    <text x="130" y="346" fill="#41483c" font-size="22">自社の紹介・自社商品の販売なら対象外</text>
+
+    <rect x="40" y="376" width="720" height="86" rx="12" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+    <circle cx="86" cy="419" r="24" fill="#c9a84c"/><text x="86" y="428" text-anchor="middle" fill="#ffffff" font-weight="bold">4</text>
+    <text x="130" y="412" fill="#191c19" font-weight="bold">法律の5項目とツールの通知があるか</text>
+    <text x="130" y="446" fill="#41483c" font-size="22">1と2の一覧と、ポリシーの文を照らし合わせる</text>
+
+    <rect x="40" y="476" width="720" height="86" rx="12" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+    <circle cx="86" cy="519" r="24" fill="#c9a84c"/><text x="86" y="528" text-anchor="middle" fill="#ffffff" font-weight="bold">5</text>
+    <text x="130" y="512" fill="#191c19" font-weight="bold">置き場所</text>
+    <text x="130" y="546" fill="#41483c" font-size="22">トップから1回程度の操作・送信ボタンの前</text>
+
+    <rect x="40" y="576" width="720" height="86" rx="12" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+    <circle cx="86" cy="619" r="24" fill="#c9a84c"/><text x="86" y="628" text-anchor="middle" fill="#ffffff" font-weight="bold">6</text>
+    <text x="130" y="612" fill="#191c19" font-weight="bold">タグや使い道を変えたら改定する</text>
+    <text x="130" y="646" fill="#41483c" font-size="22">利用目的を変えたら通知か公表（第21条第3項）</text>
+  </g>
+</svg>
