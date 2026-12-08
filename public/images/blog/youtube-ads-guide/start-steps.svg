@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 660" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="660" fill="#f7f7f4"/>
+  <text x="400" y="48" text-anchor="middle" font-size="28" font-weight="bold" fill="#191c19">YouTube広告を始める5つの手順</text>
+  <rect x="60" y="76" width="680" height="96" rx="12" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="90" y="116" font-size="26" font-weight="bold" fill="#806222">① チャンネルを用意してリンク</text>
+  <text x="90" y="152" font-size="24" fill="#41483c">Google広告の管理者権限でリンクする</text>
+  <rect x="60" y="188" width="680" height="96" rx="12" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="90" y="228" font-size="26" font-weight="bold" fill="#806222">② コンバージョン測定を設定</text>
+  <text x="90" y="264" font-size="24" fill="#41483c">問い合わせ・購入を目的にする場合</text>
+  <rect x="60" y="300" width="680" height="96" rx="12" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="90" y="340" font-size="26" font-weight="bold" fill="#806222">③ キャンペーンを作る</text>
+  <text x="90" y="376" font-size="24" fill="#41483c">目標・予算・入札戦略・地域を決める</text>
+  <rect x="60" y="412" width="680" height="96" rx="12" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="90" y="452" font-size="26" font-weight="bold" fill="#806222">④ 動画を選んで広告を作る</text>
+  <text x="90" y="488" font-size="24" fill="#41483c">最終ページURL・ボタンの文言・見出し</text>
+  <rect x="60" y="524" width="680" height="110" rx="12" fill="#191c19"/>
+  <text x="90" y="566" font-size="26" font-weight="bold" fill="#ffffff">⑤ 審査と配信を確かめる</text>
+  <text x="90" y="604" font-size="24" fill="#e3e2dc">承認は通常1日以内、掲載開始まで数日のことも</text>
+</svg>
