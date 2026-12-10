@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <title>テスト送信の後、数字に出るまでの時間の目安</title>
+  <desc>GA4のリアルタイムは通常は数分、Metaはデータの表示まで30分以上かかる場合がある、Google広告のコンバージョン トラッキングのデータはラストクリックで3時間・それ以外のモデルで15時間、GA4のデータ処理は24〜48時間かかることがある、Google広告の「コンバージョンを待機中」は作成から48時間以内のことが多い。</desc>
+  <rect width="800" height="600" fill="#f7f7f4"/>
+  <text x="32" y="48" font-size="28" font-weight="700" fill="#191c19">テスト送信の後、数字に出るまで</text>
+  <line x1="80" y1="96" x2="80" y2="548" stroke="#c9a84c" stroke-width="4"/>
+
+  <circle cx="80" cy="110" r="12" fill="#c9a84c"/>
+  <text x="112" y="104" font-size="24" font-weight="700" fill="#806222">通常は数分</text>
+  <text x="112" y="138" font-size="24" fill="#191c19">GA4のリアルタイム レポート</text>
+
+  <circle cx="80" cy="200" r="12" fill="#c9a84c"/>
+  <text x="112" y="194" font-size="24" font-weight="700" fill="#806222">30分以上かかる場合がある</text>
+  <text x="112" y="228" font-size="24" fill="#191c19">Metaのデータの表示（先にテストで確認）</text>
+
+  <circle cx="80" cy="290" r="12" fill="#c9a84c"/>
+  <text x="112" y="284" font-size="24" font-weight="700" fill="#806222">3時間／15時間</text>
+  <text x="112" y="318" font-size="24" fill="#191c19">Google広告のコンバージョンのデータ</text>
+  <text x="112" y="350" font-size="22" fill="#41483c">（ラストクリック／それ以外のモデル）</text>
+
+  <circle cx="80" cy="410" r="12" fill="#c9a84c"/>
+  <text x="112" y="404" font-size="24" font-weight="700" fill="#806222">24〜48時間かかることがある</text>
+  <text x="112" y="438" font-size="24" fill="#191c19">GA4のデータ処理（その間は数字が変わる）</text>
+
+  <circle cx="80" cy="500" r="12" fill="#806222"/>
+  <text x="112" y="494" font-size="24" font-weight="700" fill="#806222">作成から48時間以内</text>
+  <text x="112" y="528" font-size="24" fill="#191c19">Google広告「コンバージョンを待機中」に多い</text>
+  <text x="112" y="574" font-size="22" fill="#41483c">※どれも公式ヘルプの目安で、保証ではない</text>
+</svg>

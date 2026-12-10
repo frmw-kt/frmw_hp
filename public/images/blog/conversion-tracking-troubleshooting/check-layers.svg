@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <title>コンバージョンが計測されないときに確かめる4つの段階</title>
+  <desc>手前から順に、1 サイトで完了ページや送信の操作が起きるか（自分でテスト送信）、2 タグが発火するか（Tag Assistant、Meta広告データヘルプツール）、3 媒体にデータが届くか（Google広告のステータス、GA4のDebugView、Metaのイベントのテスト）、4 レポートの見方が合っているか（反映を待つ時間、列、期間）を確かめる。</desc>
+  <rect width="800" height="640" fill="#f7f7f4"/>
+  <text x="32" y="48" font-size="28" font-weight="700" fill="#191c19">手前の段階から順に確かめる</text>
+
+  <rect x="32" y="76" width="736" height="112" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="56" y="118" font-size="26" font-weight="700" fill="#806222">1 サイト：完了の画面が出るか</text>
+  <text x="56" y="160" font-size="24" fill="#41483c">自分でテスト送信して、完了ページを見る</text>
+  <path d="M400 192 L400 212" stroke="#c9a84c" stroke-width="4"/>
+  <path d="M388 206 L400 222 L412 206" fill="#c9a84c"/>
+
+  <rect x="32" y="224" width="736" height="112" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="56" y="266" font-size="26" font-weight="700" fill="#806222">2 タグ：完了の時点で発火するか</text>
+  <text x="56" y="308" font-size="24" fill="#41483c">Tag Assistant／Meta広告データヘルプツール</text>
+  <path d="M400 340 L400 360" stroke="#c9a84c" stroke-width="4"/>
+  <path d="M388 354 L400 370 L412 354" fill="#c9a84c"/>
+
+  <rect x="32" y="372" width="736" height="112" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="56" y="414" font-size="26" font-weight="700" fill="#806222">3 媒体：データが届いているか</text>
+  <text x="56" y="456" font-size="24" fill="#41483c">ステータス列／DebugView／イベントのテスト</text>
+  <path d="M400 488 L400 508" stroke="#c9a84c" stroke-width="4"/>
+  <path d="M388 502 L400 518 L412 502" fill="#c9a84c"/>
+
+  <rect x="32" y="520" width="736" height="104" rx="10" fill="#ffffff" stroke="#806222" stroke-width="3"/>
+  <text x="56" y="560" font-size="26" font-weight="700" fill="#806222">4 レポート：見方が合っているか</text>
+  <text x="56" y="600" font-size="24" fill="#41483c">反映を待つ時間・見ている列・期間</text>
+</svg>

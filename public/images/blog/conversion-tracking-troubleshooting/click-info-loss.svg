@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" width="800" height="620" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <title>広告のクリック情報が完了ページまで届かない2つの箇所</title>
+  <desc>広告をクリックすると、ランディングページのURLにクリック情報（GCLIDなど）が付く。サイト内のリダイレクトでその情報が渡されないと失われる。外部の予約・カートなど別のドメインに移るときは、クロスドメインの設定がないと別のユーザーとして数えられ、URLに _gl が付かない。両方を通過して初めて完了ページでの成果が広告に結びつく。</desc>
+  <rect width="800" height="620" fill="#f7f7f4"/>
+  <text x="32" y="48" font-size="28" font-weight="700" fill="#191c19">クリック情報が途中で消える2つの箇所</text>
+
+  <rect x="32" y="76" width="736" height="88" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="56" y="114" font-size="26" font-weight="700" fill="#191c19">広告のクリック</text>
+  <text x="56" y="148" font-size="24" fill="#41483c">URLにクリック情報（GCLIDなど）が付く</text>
+  <path d="M400 168 L400 186" stroke="#c9a84c" stroke-width="4"/>
+  <path d="M388 180 L400 196 L412 180" fill="#c9a84c"/>
+
+  <rect x="32" y="198" width="736" height="112" rx="10" fill="#ffffff" stroke="#806222" stroke-width="3" stroke-dasharray="10 6"/>
+  <text x="56" y="238" font-size="26" font-weight="700" fill="#806222">消える箇所1：サイト内のリダイレクト</text>
+  <text x="56" y="276" font-size="24" fill="#41483c">転送先にクリック情報や _gl が渡らない</text>
+  <path d="M400 314 L400 332" stroke="#c9a84c" stroke-width="4"/>
+  <path d="M388 326 L400 342 L412 326" fill="#c9a84c"/>
+
+  <rect x="32" y="344" width="736" height="140" rx="10" fill="#ffffff" stroke="#806222" stroke-width="3" stroke-dasharray="10 6"/>
+  <text x="56" y="384" font-size="26" font-weight="700" fill="#806222">消える箇所2：別ドメインへの移動</text>
+  <text x="56" y="422" font-size="24" fill="#41483c">外部の予約・カート・フォームに移ると、</text>
+  <text x="56" y="458" font-size="24" fill="#41483c">設定がなければ別のユーザーとして数える</text>
+  <path d="M400 488 L400 506" stroke="#c9a84c" stroke-width="4"/>
+  <path d="M388 500 L400 516 L412 500" fill="#c9a84c"/>
+
+  <rect x="32" y="518" width="736" height="84" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="56" y="556" font-size="26" font-weight="700" fill="#191c19">完了ページ</text>
+  <text x="56" y="588" font-size="24" fill="#41483c">ここで成果が広告のクリックに結びつく</text>
+</svg>
