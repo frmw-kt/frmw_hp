@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="800" fill="#f7f7f4"/>
+  <text x="400" y="48" text-anchor="middle" font-size="28" font-weight="bold" fill="#191c19">よくある質問を3つに振り分ける</text>
+  <rect x="40" y="80" width="720" height="100" rx="10" fill="#ffffff" stroke="#191c19" stroke-width="3"/>
+  <text x="400" y="122" text-anchor="middle" font-size="26" font-weight="bold" fill="#191c19">問い1 答えが公開済みの資料で</text>
+  <text x="400" y="158" text-anchor="middle" font-size="26" font-weight="bold" fill="#191c19">1つに決まるか</text>
+  <line x1="160" y1="180" x2="160" y2="250" stroke="#41483c" stroke-width="3"/>
+  <text x="176" y="226" font-size="24" fill="#41483c">いいえ</text>
+  <line x1="560" y1="180" x2="560" y2="250" stroke="#41483c" stroke-width="3"/>
+  <text x="576" y="226" font-size="24" fill="#41483c">はい</text>
+  <rect x="40" y="250" width="300" height="220" rx="10" fill="#ffffff" stroke="#806222" stroke-width="3"/>
+  <text x="190" y="300" text-anchor="middle" font-size="26" font-weight="bold" fill="#806222">A 最初から</text>
+  <text x="190" y="336" text-anchor="middle" font-size="26" font-weight="bold" fill="#806222">人が受ける</text>
+  <text x="190" y="392" text-anchor="middle" font-size="24" fill="#41483c">例：見積もり、</text>
+  <text x="190" y="428" text-anchor="middle" font-size="24" fill="#41483c">個別の事情の相談</text>
+  <rect x="380" y="250" width="380" height="140" rx="10" fill="#ffffff" stroke="#191c19" stroke-width="3"/>
+  <text x="570" y="296" text-anchor="middle" font-size="26" font-weight="bold" fill="#191c19">問い2 誤答の影響が</text>
+  <text x="570" y="332" text-anchor="middle" font-size="26" font-weight="bold" fill="#191c19">大きいか</text>
+  <text x="570" y="370" text-anchor="middle" font-size="22" fill="#41483c">料金・契約・返金・健康</text>
+  <line x1="470" y1="390" x2="470" y2="500" stroke="#41483c" stroke-width="3"/>
+  <text x="486" y="452" font-size="24" fill="#41483c">はい</text>
+  <line x1="670" y1="390" x2="670" y2="500" stroke="#41483c" stroke-width="3"/>
+  <text x="686" y="452" font-size="24" fill="#41483c">いいえ</text>
+  <rect x="380" y="500" width="180" height="270" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="470" y="548" text-anchor="middle" font-size="26" font-weight="bold" fill="#806222">B 資料を</text>
+  <text x="470" y="584" text-anchor="middle" font-size="26" font-weight="bold" fill="#806222">示し、</text>
+  <text x="470" y="620" text-anchor="middle" font-size="26" font-weight="bold" fill="#806222">人が確認</text>
+  <text x="470" y="676" text-anchor="middle" font-size="24" fill="#41483c">例：料金表</text>
+  <text x="470" y="712" text-anchor="middle" font-size="24" fill="#41483c">返品条件</text>
+  <rect x="580" y="500" width="180" height="270" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="670" y="548" text-anchor="middle" font-size="26" font-weight="bold" fill="#806222">C 自動で</text>
+  <text x="670" y="584" text-anchor="middle" font-size="26" font-weight="bold" fill="#806222">答える</text>
+  <text x="670" y="640" text-anchor="middle" font-size="24" fill="#41483c">例：営業</text>
+  <text x="670" y="676" text-anchor="middle" font-size="24" fill="#41483c">時間、予約</text>
+  <text x="670" y="712" text-anchor="middle" font-size="24" fill="#41483c">の方法</text>
+</svg>

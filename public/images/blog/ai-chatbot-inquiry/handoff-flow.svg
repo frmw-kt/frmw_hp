@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="700" fill="#f7f7f4"/>
+  <text x="400" y="48" text-anchor="middle" font-size="28" font-weight="bold" fill="#191c19">人に引き継ぐときの流れ</text>
+  <rect x="40" y="80" width="720" height="110" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="3"/>
+  <text x="70" y="125" font-size="28" font-weight="bold" fill="#191c19">1 引き継ぎ条件に当たる質問</text>
+  <text x="70" y="166" font-size="24" fill="#41483c">資料にない、料金・契約・健康、本人が人を希望</text>
+  <text x="400" y="216" text-anchor="middle" font-size="26" fill="#806222">▼</text>
+  <rect x="40" y="226" width="720" height="110" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="70" y="271" font-size="28" font-weight="bold" fill="#806222">2 推測で答えず、行き先を伝える</text>
+  <text x="70" y="312" font-size="24" fill="#41483c">担当者が返答すること、返答の目安、別の窓口</text>
+  <text x="400" y="362" text-anchor="middle" font-size="26" fill="#806222">▼</text>
+  <rect x="40" y="372" width="720" height="110" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="3"/>
+  <text x="70" y="417" font-size="28" font-weight="bold" fill="#191c19">3 担当者に会話の全文が届く</text>
+  <text x="70" y="458" font-size="24" fill="#41483c">同じ質問を本人に繰り返させない</text>
+  <text x="400" y="508" text-anchor="middle" font-size="26" fill="#806222">▼</text>
+  <rect x="40" y="518" width="720" height="150" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="70" y="563" font-size="28" font-weight="bold" fill="#806222">4 担当者が答え、Q&amp;Aに足すか決める</text>
+  <text x="70" y="604" font-size="24" fill="#41483c">答えが資料で1つに決まり、影響が小さければ</text>
+  <text x="70" y="640" font-size="24" fill="#41483c">Q&amp;Aに追加して次から自動で答える</text>
+</svg>
