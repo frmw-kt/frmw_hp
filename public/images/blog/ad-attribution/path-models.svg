@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="540" fill="#f7f7f4"/>
+  <g font-size="24" text-anchor="middle">
+    <rect x="20" y="24" width="175" height="80" rx="8" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <text x="107" y="58" fill="#191c19" font-weight="bold">Meta広告</text>
+    <text x="107" y="90" fill="#41483c" font-size="22">クリック</text>
+    <rect x="215" y="24" width="175" height="80" rx="8" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <text x="302" y="58" fill="#191c19" font-weight="bold">Google広告</text>
+    <text x="302" y="90" fill="#41483c" font-size="22">クリック</text>
+    <rect x="410" y="24" width="175" height="80" rx="8" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <text x="497" y="58" fill="#191c19" font-weight="bold">自然検索</text>
+    <text x="497" y="90" fill="#41483c" font-size="22">クリック</text>
+    <rect x="605" y="24" width="175" height="80" rx="8" fill="#191c19"/>
+    <text x="692" y="58" fill="#ffffff" font-weight="bold">問い合わせ</text>
+    <text x="692" y="90" fill="#c9a84c" font-size="22">成果 1件</text>
+  </g>
+  <g font-size="24" fill="#191c19">
+    <text x="20" y="160" font-weight="bold">有料およびオーガニックのラストクリック（GA4）</text>
+    <text x="20" y="290" font-weight="bold">Googleの有料チャネル（ラストクリック）</text>
+    <text x="20" y="420" font-weight="bold">データドリブン（割合は仮定の例）</text>
+  </g>
+  <g font-size="26" text-anchor="middle" font-weight="bold">
+    <rect x="20" y="176" width="175" height="60" rx="6" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <text x="107" y="216" fill="#41483c">0</text>
+    <rect x="215" y="176" width="175" height="60" rx="6" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <text x="302" y="216" fill="#41483c">0</text>
+    <rect x="410" y="176" width="175" height="60" rx="6" fill="#c9a84c"/>
+    <text x="497" y="216" fill="#191c19">1.0</text>
+    <text x="692" y="216" fill="#806222">合計 1.0</text>
+
+    <rect x="20" y="306" width="175" height="60" rx="6" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <text x="107" y="346" fill="#41483c">0</text>
+    <rect x="215" y="306" width="175" height="60" rx="6" fill="#c9a84c"/>
+    <text x="302" y="346" fill="#191c19">1.0</text>
+    <rect x="410" y="306" width="175" height="60" rx="6" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+    <text x="497" y="346" fill="#41483c">0</text>
+    <text x="692" y="346" fill="#806222">合計 1.0</text>
+
+    <rect x="20" y="436" width="175" height="60" rx="6" fill="#ead9a8"/>
+    <text x="107" y="476" fill="#191c19">0.2</text>
+    <rect x="215" y="436" width="175" height="60" rx="6" fill="#c9a84c"/>
+    <text x="302" y="476" fill="#191c19">0.5</text>
+    <rect x="410" y="436" width="175" height="60" rx="6" fill="#ead9a8"/>
+    <text x="497" y="476" fill="#191c19">0.3</text>
+    <text x="692" y="476" fill="#806222">合計 1.0</text>
+  </g>
+  <text x="20" y="528" font-size="22" fill="#41483c">データドリブンの割合はアカウントのデータで決まる（図の値は仮定）</text>
+</svg>
