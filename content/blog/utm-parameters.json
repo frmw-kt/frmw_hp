@@ -1,0 +1,104 @@
+{
+  "slug": "utm-parameters",
+  "title": "UTMパラメータの付け方：流入元を正しく分ける管理ルール",
+  "description": "メール・SNS・広告の流入元をGA4で分けたい事業者向けに、UTMパラメータの付け方を公式ヘルプで整理。常に付ける3つの項目、utm_mediumとGA4のチャネルの対応、命名ルール表の例、Google広告（自動タグ設定）やサイト内リンクに付けない理由、Meta広告で値を公開前に決める理由を示します。",
+  "date": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "category": "計測と改善",
+  "readTime": "16分",
+  "keywords": {
+    "primary": "UTMパラメータ 付け方",
+    "variants": [
+      "utm_source",
+      "utm_medium",
+      "キャンペーンURL",
+      "URL 生成ツール",
+      "命名ルール",
+      "自動タグ設定"
+    ]
+  },
+  "summary": "UTMパラメータは、URLの後ろに参照元（utm_source）、メディア（utm_medium）、キャンペーン（utm_campaign）の3つの値を付けて流入元を記録する仕組みです。値は大文字と小文字が区別され、GA4のチャネルは主にutm_mediumの値で決まるため、小文字の値を命名表から選びます。自動タグ設定のあるGoogle広告とサイト内のリンクには付けません。",
+  "takeaways": [
+    "UTMパラメータの書き方と、常に付ける3つの項目",
+    "utm_mediumの値とGA4のチャネルの対応、unassignedになる値",
+    "小文字・区切り記号・値の一覧で作る命名ルール表の例",
+    "Google広告・サイト内のリンクに付けない理由と、Meta広告での入れ方",
+    "公開前のチェックリストと、公開後の症状から原因を探す表"
+  ],
+  "faq": [
+    {
+      "question": "UTMパラメータの utm_id は付ける必要がありますか？",
+      "answer": "utm_id はキャンペーンを識別するIDで、GA4にキャンペーンのデータをアップロードするときは、アップロードと同じIDを使います（アナリティクス ヘルプ「URL 生成ツール: カスタム URL でキャンペーン データを収集する」）。同じヘルプは、UTMを1つでも付けるなら関連する項目をすべて付けるよう強く勧め、特に utm_source・utm_medium・utm_campaign・utm_id・utm_source_platform を挙げています。付けなかった項目は、レポートで「(not set)」と表示されます。"
+    },
+    {
+      "question": "既存のFacebook投稿を広告にしたとき、投稿を自然に見た人のクリックにもURLパラメーターは付きますか？",
+      "answer": "Meta広告マネージャで既存のFacebook投稿の広告にURLパラメーターを追加した場合、パラメーターは広告のURLクリックにだけ適用され、投稿をオーガニックに見た人のクリックには適用されません（Metaビジネスヘルプセンター「Meta広告マネージャで広告にURLパラメーターを追加する方法」）。投稿を自然に見た人の訪問も分けたいときは、投稿のリンク自体に広告とは別の値のUTMを付けておきます。"
+    },
+    {
+      "question": "キャンペーン URL 生成ツールではキャンペーン名が必須になっていませんが、付けなくてもよいですか？",
+      "answer": "Googleのキャンペーン URL 生成ツールは、キャンペーン名とキャンペーンIDのどちらか一方の入力を求める作りですが、アナリティクス ヘルプは、URLにパラメータを付けるときは utm_source・utm_medium・utm_campaign を常に使うよう案内しています（「URL 生成ツール: カスタム URL でキャンペーン データを収集する」）。キャンペーン名がなければ施策ごとの行に分けられないため、ヘルプに合わせて3つとも付けます。"
+    }
+  ],
+  "cta": {
+    "lead": "メール・SNS・広告のリンクに付けるUTMの命名表づくりと、GA4で流入元ごとの問い合わせを比べられる状態に整えるところから一緒に確かめます。"
+  },
+  "content": "<p>UTMパラメータ（流入元を記録するためにURLに付ける文字列）の付け方は、リンク先のURLの末尾に「?utm_source=参照元&utm_medium=メディア&utm_campaign=キャンペーン名」の形で3つの値を付けることです。Googleアナリティクス4（GA4）のヘルプは、この3つを常に使うよう案内しており、値は大文字と小文字が区別されるため、小文字を標準にすることを勧めています（<a href=\"#source-ga-utm\">アナリティクス ヘルプ：URL 生成ツール: カスタム URL でキャンペーン データを収集する</a>）。</p><p>流入元を正しく分けるうえで要になるのは、値の決め方です。GA4は utm_medium などの値で流入の種類（チャネル）を自動で分類するため（<a href=\"#source-ga-channel\">アナリティクス ヘルプ：デフォルト チャネル グループ</a>）、値は担当者がその都度考えず、使ってよい値を一覧にした命名表から選びます。Google広告のように自動タグ設定がある広告と、自社サイト内のリンクには付けません。</p><p>この記事は、2026年12月13日時点の公式情報に基づきます（アナリティクス ヘルプ、Google 広告ヘルプ、Metaビジネスヘルプセンター）。何を成果として数えるかの設計は<a href=\"/blog/conversion-tracking-design\">コンバージョン計測の設計</a>で扱い、ここでは流入元を分けるためのURLの付け方と管理ルールに絞ります。</p><h2>UTMパラメータは「?」の後に3つの値を付けて流入元を記録する</h2><p>UTMパラメータは、リンク先のURLに付ける「utm_」で始まる文字列で、そのリンクから人がサイトに来ると値がGA4に送られ、［トラフィック獲得］レポートに表示されます（<a href=\"#source-ga-utm\">アナリティクス：URL 生成ツール</a>）。URLとパラメータの間は「?」、パラメータと値は「=」、パラメータ同士は「&」でつなぎ、並び順は自由です。</p><figure><img src=\"/images/blog/utm-parameters/url-anatomy.svg\" alt=\"リンク先のURLの後ろに、最初は疑問符、2つ目以降はアンパサンドでutm_source、utm_medium、utm_campaignの3つをつなぎ、元のURLに疑問符があるときはアンパサンドからつなぐことを示した図\" width=\"800\" height=\"520\"><figcaption>図1 UTMパラメータ付きURLの組み立て。アナリティクス ヘルプ「URL 生成ツール: カスタム URL でキャンペーン データを収集する」をもとに作成（Framework作成）</figcaption></figure><p>付けられるパラメータのうち、3つは常に付け、残りは必要なときだけ足します。ヘルプは、UTMパラメータを1つでも付けるなら関連する項目をすべて付けるよう強く勧めており、足りない項目はレポートで「(not set)」と表示されます（<a href=\"#source-ga-utm\">アナリティクス：URL 生成ツール</a>）。</p><table><thead><tr><th>パラメータ</th><th>意味</th><th>付けるか</th><th>値の例</th></tr></thead><tbody><tr><td>utm_source</td><td>参照元（どこから）</td><td>常に付ける</td><td>newsletter、instagram</td></tr><tr><td>utm_medium</td><td>メディア（どんな手段で）</td><td>常に付ける</td><td>email、social、paid_social</td></tr><tr><td>utm_campaign</td><td>キャンペーン（何の施策で）</td><td>常に付ける</td><td>202612_winter_sale</td></tr><tr><td>utm_content</td><td>同じ施策の中のリンク・広告の違い</td><td>必要なとき</td><td>header_button、banner_a</td></tr><tr><td>utm_term</td><td>検索広告のキーワード</td><td>必要なとき</td><td>—</td></tr><tr><td>utm_id</td><td>キャンペーンID</td><td>データをアップロードするとき</td><td>—</td></tr></tbody></table><p>ヘルプには utm_source_platform（予算や配信を管理するプラットフォーム）、utm_creative_format、utm_marketing_tactic も載っていますが、後ろの2つは現在GA4のレポートに含まれないとされています（<a href=\"#source-ga-utm\">アナリティクス：URL 生成ツール</a>）。UTM付きのURL（キャンペーンURL）は、手で組み立てる代わりに、Googleの<a href=\"#source-url-builder\">キャンペーン URL 生成ツール（Campaign URL Builder）</a>に値を入れて作れます。</p><h2>utm_mediumの値で、GA4のどのチャネルに入るかが決まる</h2><p>GA4は、手動で付けたUTMの utm_medium と utm_source の値を決まったルールに照らし、「メール」「オーガニック ソーシャル」などのデフォルト チャネル グループに自動で振り分けます（<a href=\"#source-ga-channel\">アナリティクス：デフォルト チャネル グループ</a>）。このルールは編集できないため、チャネル別の表で施策を比べたいなら、ルールに当たる値を utm_medium に選ぶ必要があります。</p><figure><img src=\"/images/blog/utm-parameters/medium-channel.svg\" alt=\"utm_mediumがcpcやpaidで始まる値なら参照元が一覧に一致するかで有料のチャネルかその他（有料）に、emailはメール、socialはオーガニック ソーシャル、referralは参照、displayはディスプレイに入り、どれにも当たらない値はunassignedになることを示した図\" width=\"800\" height=\"640\"><figcaption>図2 utm_mediumの値と入るチャネルの主な対応。アナリティクス ヘルプ「デフォルト チャネル グループ」の手動トラフィックの定義から、主な値を抜き出したもの（Framework作成）</figcaption></figure><p>有料のチャネル（有料検索・有料ソーシャル・有料動画など）に入るのは、utm_medium が cpc・ppc・retargeting や「cp」を含む値、「paid」で始まる値で、かつ utm_source が検索・ソーシャル・動画などのサイトの一覧に一致するときです（<a href=\"#source-ga-channel\">アナリティクス：デフォルト チャネル グループ</a>）。参照元が一覧に一致しなければ、定義上「その他（有料）」に入ります。一覧はヘルプからダウンロードできる資料にまとめられています。</p><p>どのルールにも当たらない値は「unassigned」になります（<a href=\"#source-ga-channel\">アナリティクス：デフォルト チャネル グループ</a>）。たとえばチラシのQRコードに utm_medium=qr と付けると、qr は既定のどのルールにも当たらない値なので、参照元もソーシャルなどの一覧に当たらなければ unassigned に入ります。既定のチャネルにはオフラインの区分がないため、qr のまま参照元・メディアの行で見るか、カスタム チャネル グループで独自の区分を作ります。</p><p>チャネルの定義は大文字と小文字を区別しない一方、値そのものは区別されます（<a href=\"#source-ga-channel\">アナリティクス：デフォルト チャネル グループ</a>、<a href=\"#source-ga-utm\">アナリティクス：URL 生成ツール</a>）。Email と email はどちらもメールのチャネルに入りますが、参照元・メディアの表では別の行に分かれます。</p><p>キャンペーン名にも注意があります。ヘルプの定義では、キャンペーン名が「cross-network」を含むとクロスネットワークに入り、「shop」「shopping」を含む名前はショッピングのチャネルの条件に使われています。キャンペーン名を shop_open のように付けると意図しないチャネルの条件に当たる場合があるため、これらの語を使うときはレポートで分類を確かめます。</p><h2>命名ルールは、小文字・区切り記号・値の一覧を先に決める</h2><p>UTMの命名ルールで先に決めるのは、①すべて小文字にする、②単語の区切りはハイフンかアンダースコアのどちらか1つにする、③使ってよい値を一覧にする、の3点です。ヘルプは、小文字を標準にすること、プラットフォームごとに1つの utm_source、チャネルごとに1つの utm_medium を使うこと、「SpringSale」と「Spring_Sale」は別の値になることを挙げています（<a href=\"#source-ga-utm\">アナリティクス：URL 生成ツール</a>）。</p><p>値に空白も入れません。Metaのヘルプの例では、空白を含むキャンペーン名がURLの中で「%20」と表示されています（<a href=\"#source-meta-dynamic\">Metaビジネスヘルプセンター：ダイナミックURLパラメーターの仕様</a>）。同じ施策が表記の違いで別の行に分かれないよう、値は半角の英小文字・数字と区切り記号だけにする、というのがこの記事の判断基準です。</p><p>命名表では、utm_medium をGA4のチャネルの定義に当たる値に固定し、utm_source と utm_campaign だけを施策ごとに変えます（値はこの記事の例です）。</p><table><thead><tr><th>施策</th><th>utm_source</th><th>utm_medium</th><th>utm_campaign（例）</th><th>入るチャネル</th></tr></thead><tbody><tr><td>メールマガジン</td><td>newsletter</td><td>email</td><td>202612_winter_sale</td><td>メール</td></tr><tr><td>SNSのプロフィール・投稿のリンク</td><td>instagram、x など</td><td>social</td><td>profile</td><td>オーガニック ソーシャル</td></tr><tr><td>LINE公式アカウントのメッセージ</td><td>line</td><td>social</td><td>202612_coupon</td><td>オーガニック ソーシャル</td></tr><tr><td>Meta広告</td><td>{{site_source_name}}</td><td>paid_social</td><td>{{campaign.name}}</td><td>有料ソーシャル（参照元が一覧に一致する場合）</td></tr><tr><td>取引先・紹介サイトのリンク</td><td>相手のサイト名</td><td>referral</td><td>partner</td><td>参照</td></tr><tr><td>チラシ・名刺のQRコード</td><td>flyer、meishi</td><td>qr</td><td>202612_flyer</td><td>unassigned</td></tr><tr><td>Google広告</td><td>付けない</td><td>付けない</td><td>付けない（自動タグ設定に任せる）</td><td>有料検索など</td></tr></tbody></table><p>根拠：<a href=\"#source-ga-channel\">アナリティクス：デフォルト チャネル グループ</a>、<a href=\"#source-meta-dynamic\">Meta：ダイナミックURLパラメーターの仕様</a>。utm_medium=social はどの参照元でもオーガニック ソーシャルに入る定義なので、LINEのメッセージを他のSNSと分けて見たいときは参照元の行で見ます。</p><p>utm_campaign は、ヘルプが勧めるとおり広告の管理画面のキャンペーン名と完全に一致させ（<a href=\"#source-ga-utm\">アナリティクス：URL 生成ツール</a>）、広告以外では「年月_施策名」のように順番を決めます。命名表は1か所に置き、新しい値は表に足してから使います。発行したURLを、発行日・リンクを置いた場所と一緒に同じ表に記録しておけば、レポートの行と施策を照らし合わせられます。</p><h2>UTMを付けるかは、リンクの種類で4つに分かれる</h2><p>UTMを付けるかどうかは、自社サイト内のリンクか、自動タグ設定のあるGoogle広告か、Meta広告か、それ以外か、の4つで決まります。前の2つには付けず、Meta広告は広告の設定画面で入れ、メール・SNS・LINE・QRコード・紹介先のリンクには命名表の値で付けます。</p><figure><img src=\"/images/blog/utm-parameters/tag-or-not.svg\" alt=\"自社サイト内のリンクなら付けない、自動タグ設定が有効なGoogle広告なら付けない、Meta広告ならURLパラメーター欄に入れて公開前に決める、それ以外のメールやSNSのリンクやQRコードは命名表の値で付ける、という判断の図\" width=\"800\" height=\"600\"><figcaption>図3 UTMを付けるリンクと付けないリンク。アナリティクス ヘルプ「トラフィック ソースのディメンション、手動タグ設定、自動タグ設定」「キャンペーンとトラフィック ソース」、Metaビジネスヘルプセンター「ダイナミックURLパラメーターの仕様」をもとに、判断の順に並べたもの（Framework作成）</figcaption></figure><h3>Google広告は自動タグ設定に任せ、utm_sourceとutm_mediumを付けない</h3><p>Google広告で自動タグ設定が有効なら、UTMの utm_source・utm_medium は付けません。GA4は手動のタグと自動タグを同時に使うと、参照元やメディアなどの分類に自動タグの値を使います（<a href=\"#source-ga-tagging\">アナリティクス ヘルプ：トラフィック ソースのディメンション、手動タグ設定、自動タグ設定</a>）。Google 広告ヘルプも、GA4にはオーバーライドの機能がなく、手動のタグより自動タグ設定が優先されると説明しています（<a href=\"#source-ads-autotag\">Google 広告ヘルプ：自動タグ設定について</a>）。</p><figure><img src=\"/images/blog/utm-parameters/auto-vs-manual.svg\" alt=\"同じURLに自動タグとUTMがあると、参照元やメディアには自動タグの値が使われ、utm_contentとutm_termは手動の値が手動広告コンテンツと手動キーワードに入ることを示した図\" width=\"800\" height=\"420\"><figcaption>図4 自動タグ設定と手動のUTMを同じURLで使ったときにGA4が使う値。アナリティクス ヘルプ「トラフィック ソースのディメンション、手動タグ設定、自動タグ設定」をもとに作成（Framework作成）</figcaption></figure><p>自動タグ設定は、広告のURLにGCLID（Google クリック ID）を付ける機能で、新しく作ったアカウントでは初期設定で有効です。状態は、Google広告の［管理］アイコンから［アカウント設定］の［自動タグ設定］を開いて確かめられます（<a href=\"#source-ads-autotag\">Google 広告ヘルプ：自動タグ設定について</a>）。</p><p>utm_content と utm_term は手動で足すことができ、手動広告コンテンツ・手動キーワードのディメンションに入ります（<a href=\"#source-ga-tagging\">アナリティクス：手動タグ設定、自動タグ設定</a>）。コンバージョンの設定とあわせた確認は<a href=\"/blog/google-ads-conversion-setup\">Google広告のコンバージョン設定の手順</a>で扱っています。</p><h3>自社サイト内のリンクに付けると、成果の流入元がずれる可能性がある</h3><p>自社サイト内のバナーやボタンには、UTMを付けません。GA4のヘルプによると、セッションの途中で新しいキャンペーンの値が届いても新しいセッションは始まらず、その値は進行中のセッションには結び付きませんが、値を受け取ったイベントには結び付き、イベント単位のアトリビューションに使われます（<a href=\"#source-ga-campaign\">アナリティクス ヘルプ：キャンペーンとトラフィック ソース</a>）。</p><p>この定義からすると、サイト内のリンクにUTMを付けた場合、セッションの流入元は元の広告や検索のままでも、その後の問い合わせなどの成果の貢献が、社内のリンクの値に割り当てられる可能性があります。サイト内のどのボタンが押されたかはイベントで計測し、成果にあたる行動は<a href=\"/blog/ga4-key-events\">GA4のキーイベント設定</a>の手順で数えます。</p><h2>Meta広告は［URLパラメーター］欄に入れ、値を公開前に決める</h2><p>Meta広告にUTMを付けるときは、広告の作成画面の［トラッキング］にある［URLパラメーター］欄に入れ、値は広告を公開する前に決めます。公開後にURLパラメーターを変えると、広告セットが再び情報収集期間（いわゆる学習期間）に入る可能性があるとMetaは説明しています（<a href=\"#source-meta-dynamic\">Metaビジネスヘルプセンター：ダイナミックURLパラメーターの仕様</a>）。</p><p>［URLパラメーター］欄の値は、［ウェブサイトURL］欄の同じパラメーターより優先され、Instagramの既定のURLパラメーターなど他の場所で設定したパラメーターも上書きします（<a href=\"#source-meta-url\">Metaビジネスヘルプセンター：Meta広告マネージャで広告にURLパラメーターを追加する方法</a>）。</p><p>同じヘルプは、広告のトラフィックに参照元「Facebook」または「Instagram」、メディア「paid」などのパラメーターが自動で追加されている可能性があるとしているため、自社の命名表の値で統一したいときは［URLパラメーター］欄に入れます。</p><p>ダイナミックURLパラメーターを使うと、値が自動で入ります。utm_source={{site_source_name}} には配信先に応じて fb・ig・msg・an・th が、utm_campaign={{campaign.name}}・utm_content={{ad.name}} にはキャンペーン名・広告名が入ります（<a href=\"#source-meta-dynamic\">Meta：ダイナミックURLパラメーターの仕様</a>）。名前を使うパラメーターには広告を初めて公開したときの名前が入り、後で名前を変えても変わらないため、キャンペーン名は命名表に合わせてから公開します。</p><p>参照元が fb や ig のときに有料ソーシャルに入るかは、ソーシャルのサイトの一覧と一致するかで決まります（<a href=\"#source-ga-channel\">アナリティクス：デフォルト チャネル グループ</a>）。公開後に［トラフィック獲得］レポートで確かめ、「その他（有料）」に入っていれば、次に作る広告から utm_source を固定の値にすることを検討します。広告の作成手順そのものは<a href=\"/blog/meta-ads-how-to-start\">Meta広告の始め方</a>で扱っています。</p><h2>業態ごとに、UTMを付ける主なリンクと見る成果が変わる</h2><p>業態で変わるのは、UTMを付ける主なリンクと、流入元ごとに見る成果です。命名表の作り方は同じで、表に載せる施策の行が変わります。</p><ul><li><strong>問い合わせ型（工務店・士業・BtoBサービスなど）</strong>：メールマガジン、セミナーの案内、取引先・紹介サイトのリンク、展示会で配る資料のQRコードに付け、流入元ごとの問い合わせフォームの送信を見ます。</li><li><strong>予約・来店型（美容室・クリニック・飲食店など）</strong>：Instagramのプロフィールのリンク、LINE公式アカウントのメッセージ、店頭やチラシのQRコードに付け、予約ページへの訪問と予約の完了を見ます。自社のGA4のタグがない外部の予約ページに直接リンクすると、値は自社のGA4に届かないため、予約の完了を自社で数えられるかを先に確かめます。</li><li><strong>EC型（ネットショップ）</strong>：メールマガジン・SNS・Meta広告のリンクに付け、流入元ごとの購入と売上を見ます。同じメールに商品へのリンクが複数あるときは utm_content で分けると、どのリンクが効果的か比べられます（<a href=\"#source-ga-utm\">アナリティクス：URL 生成ツール</a>）。</li></ul><p>Instagramのプロフィールのリンクに付けたUTMとインサイトの数字を並べる方法は<a href=\"/blog/instagram-professional-insights\">インスタのインサイトの見方</a>で、LINE公式アカウントの配信の設計は<a href=\"/blog/line-official-account-guide\">LINE公式アカウントの始め方</a>で扱っています。</p><h2>公開前の4項目と公開後の症状で、付け方を確かめる</h2><p>UTM付きのURLは、公開前に次の4項目を確かめ、公開後はGA4の［集客］の［トラフィック獲得］レポートで、セッションの参照元・メディア・キャンペーンの行を見て確かめます（<a href=\"#source-ga-utm\">アナリティクス：URL 生成ツール</a>）。チェック項目は、ここまでの公式の定義を Framework が確かめる順に並べたものです。</p><ol><li>utm_source・utm_medium・utm_campaign の3つが入っているか</li><li>値がすべて命名表にあり、小文字になっているか</li><li>元のURLにすでに「?」があるのに、もう一度「?」を付けていないか</li><li>自分でURLを開き、ページが正しく表示されるか</li></ol><p>公開後のレポートでおかしな行が出たときは、症状からUTMの付け方のどこを直すかが分かります。</p><table><thead><tr><th>症状</th><th>考えられる原因</th><th>確かめる箇所</th></tr></thead><tbody><tr><td>「(not set)」の行がある</td><td>UTMの一部が足りない</td><td>発行したURLに3つがそろっているか</td></tr><tr><td>「unassigned」に入る</td><td>utm_medium がチャネルのどのルールにも当たらない</td><td>命名表の utm_medium</td></tr><tr><td>同じ施策が2行に分かれる</td><td>大文字・小文字や区切り記号の違い</td><td>発行したURLの値の綴り</td></tr><tr><td>Google広告の行に手動の値が出ない</td><td>自動タグの値が優先されている</td><td>正常な動き。utm_content は手動広告コンテンツで見る</td></tr><tr><td>Meta広告が「その他（有料）」に入る</td><td>参照元がソーシャルのサイトの一覧に一致しない</td><td>utm_source の値</td></tr></tbody></table><p>根拠：<a href=\"#source-ga-utm\">アナリティクス：URL 生成ツール</a>、<a href=\"#source-ga-channel\">アナリティクス：デフォルト チャネル グループ</a>、<a href=\"#source-ga-tagging\">アナリティクス：手動タグ設定、自動タグ設定</a>。なお「ランディング ページ + クエリ文字列」のディメンションではUTMの部分が省かれ、ページ ロケーションのディメンションに入ります（<a href=\"#source-ga-utm\">アナリティクス：URL 生成ツール</a>）。</p><p>流入元は分かれているのに問い合わせが記録されないときは<a href=\"/blog/conversion-tracking-troubleshooting\">コンバージョンが計測されないときの確認手順</a>を、UTMで分けた媒体の貢献を比べる方法は<a href=\"/blog/ad-attribution\">アトリビューションの解説</a>を参照してください。流入元・広告・問い合わせの数字を比べられる状態に整える作業は、<a href=\"/services/consulting/analysis\">効果検証・分析の支援内容</a>に含まれます。</p><h2>まとめ：今のレポートの行を書き出し、命名表に置き換える</h2><p>まず、GA4の［トラフィック獲得］レポートで直近1か月のセッションの参照元とメディアの行を開き、「unassigned」「(not set)」、大文字と小文字だけが違う行を書き出してください。それぞれがどのリンクから来ているかを突き止め、命名表の値に置き換えます。</p><p>次に、Google広告の［自動タグ設定］が有効かを確かめ、広告のURLに手動の utm_source・utm_medium が残っていれば外します。Meta広告は、次に作る広告から［URLパラメーター］欄に命名表の値を入れ、メール・SNS・QRコードのリンクも、次に発行する分から命名表に沿って付けます。</p>",
+  "sources": [
+    {
+      "id": "ga-utm",
+      "title": "URL 生成ツール: カスタム URL でキャンペーン データを収集する",
+      "publisher": "アナリティクス ヘルプ",
+      "url": "https://support.google.com/analytics/answer/10917952?hl=ja",
+      "accessedAt": "2026-12-13"
+    },
+    {
+      "id": "ga-channel",
+      "title": "デフォルト チャネル グループ",
+      "publisher": "アナリティクス ヘルプ",
+      "url": "https://support.google.com/analytics/answer/9756891?hl=ja",
+      "accessedAt": "2026-12-13"
+    },
+    {
+      "id": "ga-tagging",
+      "title": "トラフィック ソースのディメンション、手動タグ設定、自動タグ設定",
+      "publisher": "アナリティクス ヘルプ",
+      "url": "https://support.google.com/analytics/answer/11242870?hl=ja",
+      "accessedAt": "2026-12-13"
+    },
+    {
+      "id": "ga-campaign",
+      "title": "[GA4] キャンペーンとトラフィック ソース",
+      "publisher": "アナリティクス ヘルプ",
+      "url": "https://support.google.com/analytics/answer/11242841?hl=ja",
+      "accessedAt": "2026-12-13"
+    },
+    {
+      "id": "ads-autotag",
+      "title": "自動タグ設定について",
+      "publisher": "Google 広告ヘルプ",
+      "url": "https://support.google.com/google-ads/answer/3095550?hl=ja",
+      "accessedAt": "2026-12-13"
+    },
+    {
+      "id": "meta-url",
+      "title": "Meta広告マネージャで広告にURLパラメーターを追加する方法",
+      "publisher": "Metaビジネスヘルプセンター",
+      "url": "https://www.facebook.com/business/help/1016122818401732",
+      "accessedAt": "2026-12-13"
+    },
+    {
+      "id": "meta-dynamic",
+      "title": "Meta広告マネージャのダイナミックURLパラメーターの仕様",
+      "publisher": "Metaビジネスヘルプセンター",
+      "url": "https://www.facebook.com/business/help/2360940870872492",
+      "accessedAt": "2026-12-13"
+    },
+    {
+      "id": "url-builder",
+      "title": "Campaign URL Builder",
+      "publisher": "Google Analytics Demos & Tools",
+      "url": "https://ga-dev-tools.google/campaign-url-builder/",
+      "accessedAt": "2026-12-13"
+    }
+  ]
+}

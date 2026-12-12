@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <title>UTMパラメータを付けるリンク、付けないリンク</title>
+  <desc>自社サイト内のリンクなら付けずにイベントで計測する。自動タグ設定が有効なGoogle広告なら付けない（自動タグの値が使われる）。Meta広告なら広告の［URLパラメーター］欄に入れ、公開前に値を決める。それ以外のメール・SNSのリンク・LINE・QRコード・紹介先のリンクは命名表の値で付ける。</desc>
+  <rect width="800" height="600" fill="#f7f7f4"/>
+  <text x="32" y="48" font-size="28" font-weight="700" fill="#191c19">そのリンクにUTMを付けるか</text>
+
+  <rect x="32" y="72" width="380" height="96" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="3"/>
+  <text x="52" y="112" font-size="24" font-weight="700" fill="#191c19">自社サイト内の</text>
+  <text x="52" y="146" font-size="24" font-weight="700" fill="#191c19">バナー・ボタン？</text>
+  <text x="424" y="128" font-size="22" fill="#806222">はい▶</text>
+  <rect x="488" y="72" width="280" height="96" rx="10" fill="#ffffff" stroke="#806222" stroke-width="3"/>
+  <text x="504" y="112" font-size="24" font-weight="700" fill="#806222">付けない</text>
+  <text x="504" y="146" font-size="22" fill="#41483c">クリックはイベントで</text>
+
+  <text x="40" y="200" font-size="22" fill="#41483c">▼ いいえ</text>
+
+  <rect x="32" y="212" width="380" height="96" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="3"/>
+  <text x="52" y="252" font-size="24" font-weight="700" fill="#191c19">Google広告で</text>
+  <text x="52" y="286" font-size="24" font-weight="700" fill="#191c19">自動タグ設定が有効？</text>
+  <text x="424" y="268" font-size="22" fill="#806222">はい▶</text>
+  <rect x="488" y="212" width="280" height="96" rx="10" fill="#ffffff" stroke="#806222" stroke-width="3"/>
+  <text x="504" y="252" font-size="24" font-weight="700" fill="#806222">付けない</text>
+  <text x="504" y="286" font-size="22" fill="#41483c">自動タグの値を使う</text>
+
+  <text x="40" y="340" font-size="22" fill="#41483c">▼ いいえ</text>
+
+  <rect x="32" y="352" width="380" height="96" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="3"/>
+  <text x="52" y="392" font-size="24" font-weight="700" fill="#191c19">Meta広告？</text>
+  <text x="52" y="426" font-size="22" fill="#41483c">（Facebook・Instagram）</text>
+  <text x="424" y="408" font-size="22" fill="#806222">はい▶</text>
+  <rect x="488" y="352" width="280" height="96" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="504" y="388" font-size="22" font-weight="700" fill="#806222">［URLパラメーター］</text>
+  <text x="504" y="416" font-size="22" font-weight="700" fill="#806222">欄に入れる</text>
+  <text x="504" y="440" font-size="22" fill="#41483c">公開前に決める</text>
+
+  <text x="40" y="480" font-size="22" fill="#41483c">▼ いいえ</text>
+
+  <rect x="32" y="492" width="736" height="92" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="52" y="530" font-size="24" font-weight="700" fill="#806222">命名表の値で付ける</text>
+  <text x="52" y="564" font-size="22" fill="#41483c">メール・SNSのリンク・LINE・QRコード・紹介先のリンク</text>
+</svg>

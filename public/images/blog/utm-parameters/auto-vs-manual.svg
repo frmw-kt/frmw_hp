@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <title>自動タグ設定とUTMを同時に使ったときにGA4が使う値</title>
+  <desc>Google広告の自動タグ設定（GCLID）と手動のUTMが同じURLにある場合、参照元・メディアなどの分類には自動タグの値が使われ、手動で付けたutm_sourceやutm_mediumは使われない。utm_contentとutm_termは手動広告コンテンツ・手動キーワードとして手動の値が使われる。</desc>
+  <rect width="800" height="420" fill="#f7f7f4"/>
+  <text x="32" y="48" font-size="28" font-weight="700" fill="#191c19">自動タグとUTMが同じURLにあるとき</text>
+
+  <rect x="32" y="76" width="356" height="196" rx="10" fill="#ffffff" stroke="#806222" stroke-width="3"/>
+  <text x="52" y="116" font-size="24" font-weight="700" fill="#806222">参照元・メディアなど</text>
+  <text x="52" y="160" font-size="24" fill="#191c19">自動タグ（GCLID）の</text>
+  <text x="52" y="194" font-size="24" fill="#191c19">値が使われる</text>
+  <text x="52" y="244" font-size="22" fill="#41483c">手動のsource等は使われない</text>
+
+  <rect x="412" y="76" width="356" height="196" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="432" y="116" font-size="24" font-weight="700" fill="#806222">utm_content・utm_term</text>
+  <text x="432" y="160" font-size="24" fill="#191c19">手動の値が使われる</text>
+  <text x="432" y="212" font-size="22" fill="#41483c">手動広告コンテンツ・</text>
+  <text x="432" y="244" font-size="22" fill="#41483c">手動キーワードに入る</text>
+
+  <rect x="32" y="296" width="736" height="104" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="3"/>
+  <text x="52" y="338" font-size="24" fill="#191c19">Google広告は自動タグ設定に任せ、</text>
+  <text x="52" y="376" font-size="24" fill="#191c19">utm_source・utm_medium は付けない</text>
+</svg>
