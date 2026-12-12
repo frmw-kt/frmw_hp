@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" width="800" height="620" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="620" fill="#f7f7f4"/>
+  <text x="40" y="44" font-size="26" fill="#191c19" font-weight="bold">ページに表示している内容（人が読む）</text>
+  <rect x="40" y="62" width="720" height="176" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="3"/>
+  <text x="70" y="108" font-size="24" fill="#41483c">会社名：<tspan fill="#806222" font-weight="bold">株式会社サンプル</tspan>（例）</text>
+  <text x="70" y="152" font-size="24" fill="#41483c">住所：<tspan fill="#806222" font-weight="bold">東京都〇〇区…</tspan></text>
+  <text x="70" y="196" font-size="24" fill="#41483c">電話：<tspan fill="#806222" font-weight="bold">03-0000-0000</tspan></text>
+  <polygon points="400,286 380,256 420,256" fill="#806222"/>
+  <text x="440" y="280" font-size="22" fill="#41483c">同じ内容を書き添える</text>
+  <text x="40" y="330" font-size="26" fill="#191c19" font-weight="bold">構造化データ（JSON-LD。簡略化した例）</text>
+  <rect x="40" y="348" width="720" height="212" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="70" y="390" font-size="24" fill="#41483c">"@type": "<tspan fill="#806222" font-weight="bold">Organization</tspan>"　← 種類</text>
+  <text x="70" y="434" font-size="24" fill="#41483c">"name": "<tspan fill="#806222" font-weight="bold">株式会社サンプル</tspan>"</text>
+  <text x="70" y="478" font-size="24" fill="#41483c">"address": "<tspan fill="#806222" font-weight="bold">東京都〇〇区…</tspan>"</text>
+  <text x="70" y="522" font-size="24" fill="#41483c">"telephone": "<tspan fill="#806222" font-weight="bold">+81-3-0000-0000</tspan>"</text>
+  <text x="400" y="600" font-size="22" fill="#41483c" text-anchor="middle">語彙はschema.org、書き方はJSON-LDがGoogleの推奨</text>
+</svg>

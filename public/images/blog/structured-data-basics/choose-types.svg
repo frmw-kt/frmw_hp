@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" width="800" height="760" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="760" fill="#f7f7f4"/>
+  <rect x="30" y="20" width="740" height="150" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="56" y="60" font-size="24" fill="#806222" font-weight="bold">どのサイトでも検討する</text>
+  <text x="56" y="100" font-size="24" fill="#191c19">ホームページ：Organization・WebSite</text>
+  <text x="56" y="140" font-size="24" fill="#191c19">記事：Article　階層があれば：BreadcrumbList</text>
+  <polygon points="400,196 386,176 414,176" fill="#806222"/>
+  <rect x="30" y="204" width="430" height="120" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="3"/>
+  <text x="56" y="252" font-size="24" fill="#191c19">問1 住所を公開した店舗・</text>
+  <text x="56" y="290" font-size="24" fill="#191c19">事務所で接客している？</text>
+  <text x="474" y="258" font-size="22" fill="#806222" font-weight="bold">はい →</text>
+  <rect x="560" y="214" width="210" height="100" rx="10" fill="#806222"/>
+  <text x="665" y="260" font-size="22" fill="#ffffff" text-anchor="middle">LocalBusiness</text>
+  <text x="665" y="292" font-size="22" fill="#ffffff" text-anchor="middle">（拠点のページ）</text>
+  <text x="56" y="356" font-size="22" fill="#41483c">いいえ・はいでも続けて ↓</text>
+  <rect x="30" y="372" width="430" height="120" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="3"/>
+  <text x="56" y="420" font-size="24" fill="#191c19">問2 商品の価格を載せた</text>
+  <text x="56" y="458" font-size="24" fill="#191c19">ページがある？</text>
+  <text x="474" y="426" font-size="22" fill="#806222" font-weight="bold">はい →</text>
+  <rect x="560" y="382" width="210" height="100" rx="10" fill="#806222"/>
+  <text x="665" y="428" font-size="22" fill="#ffffff" text-anchor="middle">Product</text>
+  <text x="665" y="460" font-size="22" fill="#ffffff" text-anchor="middle">（商品ページ）</text>
+  <text x="56" y="524" font-size="22" fill="#41483c">いいえ・はいでも続けて ↓</text>
+  <rect x="30" y="540" width="430" height="120" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="3"/>
+  <text x="56" y="588" font-size="24" fill="#191c19">問3 自社サイトに求人票の</text>
+  <text x="56" y="626" font-size="24" fill="#191c19">ページがある？</text>
+  <text x="474" y="594" font-size="22" fill="#806222" font-weight="bold">はい →</text>
+  <rect x="560" y="550" width="210" height="100" rx="10" fill="#806222"/>
+  <text x="665" y="596" font-size="22" fill="#ffffff" text-anchor="middle">JobPosting</text>
+  <text x="665" y="628" font-size="22" fill="#ffffff" text-anchor="middle">（求人ごと）</text>
+  <text x="400" y="706" font-size="22" fill="#41483c" text-anchor="middle">どれも、ページに書いてある情報がある場合だけ使う</text>
+  <text x="400" y="740" font-size="22" fill="#41483c" text-anchor="middle">FAQ・HowToはGoogle検索に表示されなくなった</text>
+</svg>

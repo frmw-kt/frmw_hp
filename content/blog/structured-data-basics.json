@@ -1,0 +1,172 @@
+{
+  "slug": "structured-data-basics",
+  "title": "構造化データとは：中小企業のサイトで使う主な種類と選び方",
+  "description": "自社サイトに構造化データを入れるか検討中の中小企業向けに、構造化データとは何か、Googleが表示に使う種類、FAQとHowToの表示終了、業態別に入れる種類、リッチリザルト テストでの確かめ方をGoogle公式資料で整理します。",
+  "date": "2026-12-12",
+  "updatedAt": "2026-12-12",
+  "category": "SEO・コンテンツ",
+  "readTime": "15分",
+  "keywords": {
+    "primary": "構造化データ とは",
+    "variants": [
+      "schema.org",
+      "リッチリザルト",
+      "JSON-LD",
+      "スキーママークアップ"
+    ]
+  },
+  "summary": "構造化データは、ページに載せた会社名・住所・価格などを、schema.orgの語彙とJSON-LDなどの形式で検索エンジンに伝える記述です。目的はリッチリザルトの対象になることで、表示も順位も保証されません。中小企業はホームページの組織情報・サイト名、パンくずリスト、記事を土台にし、拠点・商品・求人票のページがある場合だけ対応する種類を加えます。",
+  "takeaways": [
+    "構造化データの仕組みと、schema.org・JSON-LDの役割",
+    "構造化データで得られる効果と、保証されないこと",
+    "Googleが表示に使う種類の確かめ方と、FAQ・HowToの扱い",
+    "サイトの情報と業態から、入れる種類を選ぶ3つの問い",
+    "公開前の7つの確認点と、テスト・レポート・前後比較での確かめ方"
+  ],
+  "content": "<p>構造化データとは、会社名・住所・商品の価格など、ページに書いてある情報を、検索エンジンが読み取れる決まった形式で書き添えたデータです。Googleは、構造化データを使うとページの内容をより正確に理解できると説明し、語彙には主にschema.orgを使い、書き方はJSON-LDを推奨しています（<a href=\"#source-g-intro\">Google：構造化データ マークアップとは</a>）。</p><p>目的は、画像や評価などを添えて検索結果を拡張した表示（リッチリザルト）の対象になることで、正しく書いても表示は保証されません（<a href=\"#source-g-policies\">Google：構造化データに関する一般的なガイドライン</a>）。中小企業のサイトでまず当てはまるのは、ホームページの組織（Organization）とサイト名（WebSite）、記事（Article）、パンくずリスト（BreadcrumbList）で、店舗・商品・求人の情報があればそれに合う種類を足します。</p><p>この記事は、2026年12月12日時点の公式情報（Google 検索セントラル）に基づきます。SEO（検索エンジン最適化）全体の進め方は<a href=\"/blog/seo-basics-for-smb\">SEO対策のやり方の基本</a>で扱っています。</p><h2>構造化データは、ページの内容に種類と項目名のラベルを付けた記述</h2><p>構造化データは、ページに表示している内容に「これは組織で、これがその名前」のように種類と項目名のラベルを付けて、検索エンジンに伝える記述です。Googleは、ページに関する情報をさまざまなサイトで活用できるように標準化したデータ形式と説明しています（<a href=\"#source-g-intro\">Google：構造化データ マークアップとは</a>）。</p><p>種類と項目名の語彙は主にschema.orgのもので、そのためスキーママークアップとも呼ばれます。ただしGoogleは、Google検索での動作はschema.orgの資料ではなくGoogle 検索セントラルの資料で確かめるよう求めており、schema.orgにはGoogle検索では使わない種類や項目も含まれます。</p><p>書き方はJSON-LD・microdata・RDFaの3つで、Googleは実装と管理が最も容易なJSON-LDを推奨しています。JSON-LDはページのscriptタグの中に書くため、表示している文章の中にマークアップを挟まずに済みます。JSON-LDでは、ページに表示している会社名・住所と同じ内容を、種類（@type）と項目名を付けて書き添えます。</p><figure><img src=\"/images/blog/structured-data-basics/page-and-jsonld.svg\" alt=\"ページに表示している会社名・住所・電話番号と同じ内容を、JSON-LDで種類Organizationと項目名name・address・telephoneを付けて書き添える対応を示した図\" width=\"800\" height=\"620\"><figcaption>図1 ページの表示と構造化データ（JSON-LD）の対応。Google 検索セントラル「構造化データ マークアップとは」「組織（Organization）の構造化データ」をもとに、項目を減らして示した例（Framework作成）</figcaption></figure><p>「構造化データ」は、データベースの表のように形式の決まったデータを指す言葉としても使われます。この記事で扱うのは、Webページに書き添えて検索エンジンに伝えるものです。</p><h2>構造化データで得られるのはリッチリザルトの対象になることで、表示の保証はない</h2><p>構造化データを入れて得られるのは、リッチリザルトとして表示される対象になることで、表示そのものは保証されません。Googleは、リッチリザルト テストに沿って正しくマークアップしても表示されない場合があるとし、検索履歴・位置情報・デバイスの種類などに応じて、通常の文字の検索結果が最適と判断することもあると説明しています（<a href=\"#source-g-policies\">Google：一般的なガイドライン</a>）。</p><p>Googleの資料は導入例として、構造化データを10万ページに追加し、構造化データを含むページのクリック率（検索結果の表示回数のうちクリックされた割合）が含まないページより25%高くなった事例などを紹介しています（<a href=\"#source-g-intro\">Google：構造化データ マークアップとは</a>）。どれも大規模なサイトが自社のページ同士を比べた結果で、同じ伸びを見込める根拠にはなりません。</p><p>順位との関係では、確認したGoogleの資料に、構造化データで掲載順位が上がるという記述はありません。構造化データの問題で手動による対策を受けた場合も、リッチリザルトに表示されなくなるだけで、ウェブ検索での掲載順位には影響しないとされています（<a href=\"#source-g-policies\">Google：一般的なガイドライン</a>）。</p><p>生成AIの検索機能については、Googleは構造化データは必要なく、追加すべき特別なschema.orgのマークアップもないとしたうえで、リッチリザルトの対象になる助けとして引き続き使うことを勧めています（<a href=\"#source-g-ai-guide\">Google：生成 AI 機能に向けた最適化のためのガイド</a>）。AIによる概要に向けた考え方は<a href=\"/blog/ai-overviews-seo\">AI Overviews（AIによる概要）のSEO</a>で扱っています。</p><h2>Googleが使う種類は検索ギャラリーで確かめ、FAQとHowToは対象外</h2><p>Google検索が表示に使う構造化データの種類は、Google 検索セントラルの「Google 検索がサポートする構造化データ マークアップ」（検索ギャラリー）に載っているものです。2026年12月12日時点の一覧には、記事・パンくずリスト・イベント・求人情報・ローカル ビジネス・組織・商品・クチコミ抜粋・動画などがあり、よくある質問（FAQ）とHowTo（手順）はありません（<a href=\"#source-g-gallery\">Google：検索がサポートする構造化データ マークアップ</a>）。</p><p>よくある質問のリッチリザルトは2026年5月7日以降Google検索に表示されなくなり、説明のドキュメントも2026年6月に削除されました（<a href=\"#source-g-updates\">Google 検索セントラル：ドキュメントの更新履歴</a>）。HowToのリッチリザルトは2023年9月13日にパソコンでも表示されなくなり、サポートが終わっています（<a href=\"#source-g-howto-faq\">Google：HowTo とよくある質問のリッチリザルトにおける変更</a>）。</p><p>一覧に載っていても、提供される地域や端末が限られる種類があります。イベントの検索機能を利用できる地域の一覧に日本は挙がっておらず（<a href=\"#source-g-event\">Google：イベント（Event）の構造化データ</a>）、パンくずリストはパソコン版に対応した機能とされています（<a href=\"#source-g-breadcrumb\">Google：パンくずリスト（BreadcrumbList）の構造化データ</a>）。</p><p>解説記事の中には、FAQやHowToの構造化データを今も勧めるものがあります。Google検索の表示に使われないので、新しく作業を予定する対象からは外す、というのがこの記事の判断基準です。種類を選ぶ前に、検索ギャラリーと各機能のガイドで提供地域を確かめます。</p><h2>中小企業のサイトで使う主な種類は、載せている情報で決まる</h2><p>中小企業のサイトで使う構造化データの種類は、サイトに載せている情報で決まり、どのサイトでも検討するのはOrganization・WebSite・BreadcrumbList・Articleの4つ、拠点・商品・求人の情報があればLocalBusiness・Product・JobPostingを加える、というのがこの記事の判断基準です。Googleは、特に指定がなければ構造化データはその内容を記述するページに置くとしているためです（<a href=\"#source-g-policies\">Google：一般的なガイドライン</a>）。</p><p>必須の項目（プロパティ）がない種類もあり、置くページと必須項目は種類ごとに次のように違います。</p><table><thead><tr><th>種類</th><th>置くページ</th><th>Googleの必須項目</th><th>検索結果での使われ方</th></tr></thead><tbody><tr><td>Organization（組織）</td><td>ホームページ</td><td>なし（関連する項目をできるだけ多く）</td><td>ロゴ・名称などをナレッジパネルなどに表示</td></tr><tr><td>WebSite（サイト名）</td><td>ホームページだけ</td><td>name・url</td><td>検索結果に出るサイト名の希望を伝える</td></tr><tr><td>BreadcrumbList（パンくずリスト）</td><td>階層の下にある各ページ</td><td>各階層のposition・name・item（最後の階層のitemは省略可）</td><td>サイトの階層の中の位置（パソコン版）</td></tr><tr><td>Article（記事）</td><td>コラム・お知らせの各記事</td><td>なし（authorなどは推奨）</td><td>記事のタイトル・画像・日付の表示</td></tr><tr><td>LocalBusiness（ローカル ビジネス）</td><td>拠点のページ</td><td>name・address</td><td>営業時間などのビジネスの詳細</td></tr><tr><td>Product（商品）</td><td>商品ページ</td><td>商品スニペットはnameと、review・aggregateRating・offersのどれか</td><td>価格・在庫状況・評価など</td></tr><tr><td>JobPosting（求人情報）</td><td>求人ごとのページ</td><td>datePosted・description・hiringOrganizationなど</td><td>Googleの求人検索（日本も対象地域）</td></tr></tbody></table><p>表の必須項目と使われ方は、Googleの各機能のガイドによります（<a href=\"#source-g-org\">組織</a>、<a href=\"#source-g-site-names\">サイト名</a>、<a href=\"#source-g-breadcrumb\">パンくずリスト</a>、<a href=\"#source-g-article\">記事</a>、<a href=\"#source-g-local\">ローカル ビジネス</a>、<a href=\"#source-g-product-snippet\">商品スニペット</a>、<a href=\"#source-g-job\">求人情報</a>）。サイト名はWebSiteの構造化データのほか、title要素や見出しなどホームページの内容も考慮して自動で決まります。</p><p>どのサイトも4種類を土台にし、拠点・商品の価格・求人票のページがあるかの3つの問いで、加える種類が決まります。</p><figure><img src=\"/images/blog/structured-data-basics/choose-types.svg\" alt=\"どのサイトでもホームページにOrganizationとWebSite、記事にArticle、階層があればBreadcrumbListを検討し、問1で住所を公開した店舗や事務所で接客していればLocalBusiness、問2で商品の価格を載せたページがあればProduct、問3で自社サイトに求人票のページがあればJobPostingを加え、FAQとHowToはGoogle検索に表示されなくなったことを示した図\" width=\"800\" height=\"760\"><figcaption>図2 載せている情報から構造化データの種類を選ぶ順番。Google 検索セントラル「Google 検索がサポートする構造化データ マークアップ」と各機能のガイドをもとに、選ぶ順に並べたもの（Framework作成）</figcaption></figure><p>商品のページは、その場で購入できるなら販売者リスティング、購入できないなら商品スニペットの要件に合わせます。Googleは、販売者リスティングの必須項目を入れた商品ページは一般に商品スニペットの対象にもなるとしています（<a href=\"#source-g-product\">Google：Product の構造化データについて</a>）。</p><p>LocalBusinessの書き方と拠点ページの作り方は<a href=\"/blog/local-seo-website\">ローカルSEOの基本：地域名で検索される自社サイトの作り方</a>、サイト名とタイトルリンクの関係は<a href=\"/blog/title-meta-description\">タイトルの付け方とメタディスクリプションの書き方</a>で扱っています。</p><h2>問い合わせ型は組織と記事、予約・来店型は拠点、EC型は商品から整える</h2><p>先に整える構造化データは業態で変わり、問い合わせ型はOrganizationとArticle、予約・来店型はLocalBusiness、EC型はProductから、というのがこの記事の判断基準です。図2の問いを業態ごとに当てはめると、どの業態でも土台はOrganizationで、違いは拠点・商品・求人のどのページを持つかに出ます。</p><table><thead><tr><th>業態</th><th>先に整える</th><th>あわせて検討</th><th>注意すること</th></tr></thead><tbody><tr><td>問い合わせ型（工務店・士業・BtoBサービス）</td><td>ホームページのOrganization・WebSite、コラムのArticle</td><td>住所を公開した事務所・ショールームのページにLocalBusiness</td><td>お客様の声や事例に星の評価の構造化データを付けない</td></tr><tr><td>予約・来店型（美容室・クリニック・飲食店）</td><td>拠点のページのLocalBusiness（できるだけ具体的なサブタイプ）</td><td>ホームページのOrganization</td><td>自社に集まった口コミでは星は出ない。セミナーなどのイベントは日本が対象地域外</td></tr><tr><td>EC型（ネットショップ）</td><td>商品ページのProduct</td><td>返品に関するポリシーをOrganizationに含める</td><td>価格・在庫はページの表示と同じ値にする</td></tr><tr><td>採用中の企業（業態を問わない）</td><td>求人ごとのページのJobPosting</td><td>—</td><td>締め切った求人の情報を残さない</td></tr></tbody></table><p>自社の口コミの扱いは、レビューの対象である事業者が自分についてのレビューを管理している場合、LocalBusinessやOrganizationの構造化データを使うページは星評価の対象外とするGoogleの定めによります（<a href=\"#source-g-review\">Google：クチコミ抜粋（Review、AggregateRating）の構造化データ</a>）。返品に関するポリシーをOrganizationに含める方法は、Googleが商品の構造化データとあわせて勧めているものです（<a href=\"#source-g-product\">Google：Product の構造化データについて</a>）。</p><p>表の業態の例は公式資料を当てはめたもので、実在の事例ではありません。サイトの構成から見直して拠点・商品・求人のページを作り直す場合の支援内容は<a href=\"/services/production/web\">Webサイト制作の支援内容</a>にまとめています。</p><h2>書くときは、ページに見えている情報だけを最も具体的な種類で書く</h2><p>構造化データには、ページの読者に見えている情報だけを、schema.orgで最も具体的な種類と項目名を選んで書きます。Googleの一般的なガイドラインは、見えない内容や誤解を招く内容をマークアップしないよう求め、違反すると構文が正しくてもリッチリザルトに表示されなかったり、スパムとして扱われたりすることがあるとしています（<a href=\"#source-g-policies\">Google：一般的なガイドライン</a>）。</p><p>Googleのガイドラインと「構造化データ マークアップとは」の内容を、Frameworkが公開前に確かめやすい順に並べると次の7点です。</p><ol><li><strong>見えない情報</strong>：ページに表示していない住所・料金・評価などを、構造化データにだけ書いていないか</li><li><strong>空のページ</strong>：構造化データを置くためだけのページを作っていないか（<a href=\"#source-g-intro\">Google：構造化データ マークアップとは</a>）</li><li><strong>必須項目</strong>：使う種類の必須項目をすべて入れたか。不完全・不正確な推奨項目を多く入れるより、少なくても完全で正確な項目を優先する</li><li><strong>種類の具体性</strong>：LocalBusinessならRestaurantのように、当てはまる最も具体的な種類を選んだか</li><li><strong>自社の口コミ</strong>：自社が集めた口コミ・評価に、星の評価の構造化データを付けていないか</li><li><strong>アクセス</strong>：ページがrobots.txtやnoindexでブロックされていないか。構造化データで指定した画像のURLをGoogleがクロールできるか</li><li><strong>情報の鮮度</strong>：日付が過ぎたイベントや締め切った求人など、古くなった情報が残っていないか</li></ol><p>CMS（ホームページを更新する管理システム）を使っている場合は、HTMLを直接編集できなくても、CMSの検索エンジンの設定ページやプラグインで構造化データを指定できる場合があるとGoogleは案内しています（<a href=\"#source-g-intro\">Google：構造化データ マークアップとは</a>）。</p><p>CMSやテーマがすでに出力している構造化データもあるので、追加する前に次の節のリッチリザルト テストで現状を確かめます。Googleは、サイト名を指定するときにWebSiteの構造化データがすでにあれば、別のブロックを足さずに同じ記述へ加えるよう求めています（<a href=\"#source-g-site-names\">Google：Google 検索でのサイト名</a>）。</p><h2>追加したら、リッチリザルト テストとSearch Consoleのレポートで確かめる</h2><p>構造化データを追加したら、公開前にリッチリザルト テストで重大なエラーを直し、公開後はURL 検査ツールとSearch Consoleのリッチリザルト レポートで確かめる、というのがGoogleの示す流れです（<a href=\"#source-g-intro\">Google：構造化データ マークアップとは</a>）。Googleは、テンプレートや配信の仕方が原因で公開後にページの正常性が損なわれることがあるとして、公開後もレポートで確かめるよう勧めています。</p><figure><img src=\"/images/blog/structured-data-basics/check-steps.svg\" alt=\"1 公開前にリッチリザルト テストで重大なエラーを直す、2 数ページだけ公開しURL 検査ツールでGoogleからの見え方を確かめる、3 残りのページに広げサイトマップを送信する、4 公開後にSearch Consoleの拡張機能のレポートで無効なアイテムを見る、の4段階と、テストに通っても表示は保証されないことを示した図\" width=\"800\" height=\"600\"><figcaption>図3 構造化データを追加してから確かめるまでの流れ。Google 検索セントラル「構造化データ マークアップとは」「組織（Organization）の構造化データ」の手順をもとに作成（Framework作成）</figcaption></figure><p>リッチリザルト テストはGoogleのリッチリザルトの要件を確かめるツールで、schema.orgの種類全般の書き方はスキーマ マークアップ検証ツールで確かめられます（<a href=\"#source-g-test\">Google：構造化データ マークアップをテストする</a>）。後者はGoogle固有の検証を行わないとされているので、そちらで問題がなくても、Googleの必須項目を満たしているかはリッチリザルト テストで別に確かめます。</p><p>公開後は、数ページで試してからURL 検査ツールでGoogleからの見え方を確かめ、サイトマップを送信します。公開したページをGoogleが検出してクロールするまで数日かかる場合があります（<a href=\"#source-g-org\">Google：組織（Organization）の構造化データ</a>）。</p><p>Search Consoleのリッチリザルト レポートは［拡張機能］（商品スニペットと販売者のリスティングは［ショッピング］）にあり、Googleが有効なマークアップを検出した種類だけが表示されます（<a href=\"#source-sc-rich\">Search Console ヘルプ：リッチリザルト レポートの概要</a>）。数値はページ数ではなく項目数で、検出したすべてではなくサンプルなので、個別のページはURL 検査ツールで確かめます。</p><p>Search Consoleの登録と基本の画面は<a href=\"/blog/search-console-guide\">Search Consoleの使い方</a>で説明しています。</p><h2>効果は、入れたページの検索の数字を前後数か月で比べる</h2><p>構造化データの効果は、構造化データを入れる前と後のそれぞれ数か月分の数字を、Search Consoleの検索パフォーマンス レポートでページのURLに絞り込んで比べて確かめる、というのがGoogleの勧める方法です（<a href=\"#source-g-intro\">Google：構造化データ マークアップとは</a>）。</p><figure><img src=\"/images/blog/structured-data-basics/before-after.svg\" alt=\"1 入れる前に季節の影響が少なく一定の閲覧があるページの数字を数か月集める、2 追加してマークアップが有効でURL 検査ツールで検出されたことを確かめ変更日を記録する、3 入れた後の数か月を検索パフォーマンス レポートでURLに絞り込んで前後を比べる、という時系列の図\" width=\"800\" height=\"520\"><figcaption>図4 構造化データの効果を前後の期間で比べる手順。Google 検索セントラル「構造化データ マークアップとは」の比較方法をもとに作成（Framework作成）</figcaption></figure><p>Googleは、比べるページには季節や公開時期の影響を受けにくく、一定以上閲覧されているページを選ぶよう勧め、ページビューはさまざまな要因でページごとに違うため判断に注意が必要だとしています。</p><p>比べる期間にタイトルや本文も変えていると、差を構造化データだけの影響とは読めません。構造化データを追加した日と、ほかの変更をした日を分けて記録しておきます。</p><h2>まとめ：自社サイトの構造化データを確かめる5つの手順</h2><p>構造化データは、リッチリザルトの対象になるための記述で、ページに載せている情報に合う種類だけを使います。次の順に進めます。</p><ol><li>リッチリザルト テストにホームページと主要なページのURLを入れ、いま出力されている構造化データとエラーを確かめる</li><li>図2の3つの問いで、加える種類と置くページを決める</li><li>FAQやHowToの構造化データのために予定している作業があれば、優先度を見直す</li><li>数ページで試し、URL 検査ツールで確かめてから全体に広げる</li><li>追加した日を記録し、数か月後に検索パフォーマンス レポートで前後を比べる</li></ol>",
+  "faq": [
+    {
+      "question": "FAQPageの構造化データは、サイトから削除したほうがよいですか？",
+      "answer": "FAQPageの構造化データは、残しておいても検索で問題は起きないとGoogleは説明しています。Googleは2023年8月の「HowTo とよくある質問のリッチリザルトにおける変更」で、削除してもよいが削除する必要はなく、使われていない構造化データで検索に問題が生じることはないとしていました。よくある質問のリッチリザルトは2026年5月7日以降表示されていないため、新しく追加・保守する作業の優先度は下げられます。"
+    },
+    {
+      "question": "AIによる概要に引用されるために、構造化データは必要ですか？",
+      "answer": "Googleは、生成AIの検索機能のために構造化データは必要ないとしています。「Google 検索における生成 AI 機能に向けた最適化のための Google ガイド」は、追加すべき特別なschema.orgのマークアップもないとしつつ、リッチリザルトの対象になる助けとしてSEO全体の一部で使い続けることを勧めています。FAQなどの構造化データをAI向けに勧める解説もありますが、確認したGoogleの資料に、引用されやすくなるという記述はありません。"
+    },
+    {
+      "question": "構造化データを入れてから、検索結果に反映されるまでどれくらいかかりますか？",
+      "answer": "構造化データが反映されるまでの日数は、Googleの資料に決まった値として示されていません。「組織（Organization）の構造化データ」のページは、ページを公開してからGoogleに見つけられ、クロールされるまでに数日かかることがあるとしています。リッチリザルトとして表示するかはGoogleが判断するので、効果は「構造化データ マークアップとは」が勧めるように、数か月分の検索パフォーマンスの前後比較で確かめます。"
+    }
+  ],
+  "cta": {
+    "lead": "自社サイトのどのページにどの構造化データが当てはまるか、載せている情報と照らして一緒に整理します。"
+  },
+  "sources": [
+    {
+      "id": "g-intro",
+      "title": "Google 検索における構造化データのマークアップの概要（構造化データ マークアップとは）",
+      "publisher": "Google 検索セントラル",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data?hl=ja",
+      "accessedAt": "2026-12-12"
+    },
+    {
+      "id": "g-policies",
+      "title": "構造化データに関する一般的なガイドライン",
+      "publisher": "Google 検索セントラル",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies?hl=ja",
+      "accessedAt": "2026-12-12"
+    },
+    {
+      "id": "g-gallery",
+      "title": "Google 検索がサポートする構造化データ マークアップ",
+      "publisher": "Google 検索セントラル",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/search-gallery?hl=ja",
+      "accessedAt": "2026-12-12"
+    },
+    {
+      "id": "g-updates",
+      "title": "Google 検索セントラル ドキュメントの更新履歴・最新情報一覧",
+      "publisher": "Google 検索セントラル",
+      "url": "https://developers.google.com/search/updates?hl=ja",
+      "accessedAt": "2026-12-12"
+    },
+    {
+      "id": "g-howto-faq",
+      "title": "HowTo とよくある質問のリッチリザルトにおける変更",
+      "publisher": "Google 検索セントラル ブログ",
+      "url": "https://developers.google.com/search/blog/2023/08/howto-faq-changes?hl=ja",
+      "accessedAt": "2026-12-12"
+    },
+    {
+      "id": "g-ai-guide",
+      "title": "Google 検索における生成 AI 機能に向けた最適化のための Google ガイド",
+      "publisher": "Google 検索セントラル",
+      "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=ja",
+      "accessedAt": "2026-12-12"
+    },
+    {
+      "id": "g-org",
+      "title": "組織（Organization）の構造化データ",
+      "publisher": "Google 検索セントラル",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/organization?hl=ja",
+      "accessedAt": "2026-12-12"
+    },
+    {
+      "id": "g-site-names",
+      "title": "Google 検索でのサイト名",
+      "publisher": "Google 検索セントラル",
+      "url": "https://developers.google.com/search/docs/appearance/site-names?hl=ja",
+      "accessedAt": "2026-12-12"
+    },
+    {
+      "id": "g-breadcrumb",
+      "title": "パンくずリスト（BreadcrumbList）の構造化データ",
+      "publisher": "Google 検索セントラル",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/breadcrumb?hl=ja",
+      "accessedAt": "2026-12-12"
+    },
+    {
+      "id": "g-article",
+      "title": "記事（Article、NewsArticle、BlogPosting）の構造化データ",
+      "publisher": "Google 検索セントラル",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/article?hl=ja",
+      "accessedAt": "2026-12-12"
+    },
+    {
+      "id": "g-local",
+      "title": "ローカル ビジネス（LocalBusiness）の構造化データ",
+      "publisher": "Google 検索セントラル",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/local-business?hl=ja",
+      "accessedAt": "2026-12-12"
+    },
+    {
+      "id": "g-product",
+      "title": "Product の構造化データについて",
+      "publisher": "Google 検索セントラル",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/product?hl=ja",
+      "accessedAt": "2026-12-12"
+    },
+    {
+      "id": "g-product-snippet",
+      "title": "商品スニペット（Product Snippet）の構造化データの追加方法",
+      "publisher": "Google 検索セントラル",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/product-snippet?hl=ja",
+      "accessedAt": "2026-12-12"
+    },
+    {
+      "id": "g-job",
+      "title": "求人情報（JobPosting）の構造化データ",
+      "publisher": "Google 検索セントラル",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/job-posting?hl=ja",
+      "accessedAt": "2026-12-12"
+    },
+    {
+      "id": "g-event",
+      "title": "イベント（Event）の構造化データ",
+      "publisher": "Google 検索セントラル",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/event?hl=ja",
+      "accessedAt": "2026-12-12"
+    },
+    {
+      "id": "g-review",
+      "title": "クチコミ抜粋（Review、AggregateRating）の構造化データ",
+      "publisher": "Google 検索セントラル",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/review-snippet?hl=ja",
+      "accessedAt": "2026-12-12"
+    },
+    {
+      "id": "g-test",
+      "title": "構造化データ マークアップをテストする",
+      "publisher": "Google 検索セントラル",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data?hl=ja",
+      "accessedAt": "2026-12-12"
+    },
+    {
+      "id": "sc-rich",
+      "title": "リッチリザルト レポートの概要",
+      "publisher": "Search Console ヘルプ",
+      "url": "https://support.google.com/webmasters/answer/7552505?hl=ja",
+      "accessedAt": "2026-12-12"
+    }
+  ]
+}

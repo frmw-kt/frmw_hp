@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="600" fill="#f7f7f4"/>
+  <g>
+    <rect x="40" y="20" width="720" height="112" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+    <circle cx="92" cy="76" r="28" fill="#806222"/>
+    <text x="92" y="86" font-size="28" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+    <text x="140" y="66" font-size="24" fill="#191c19">公開前：リッチリザルト テストで</text>
+    <text x="140" y="104" font-size="24" fill="#191c19">重大なエラーを直す</text>
+  </g>
+  <polygon points="400,156 388,136 412,136" fill="#806222"/>
+  <g>
+    <rect x="40" y="160" width="720" height="112" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+    <circle cx="92" cy="216" r="28" fill="#806222"/>
+    <text x="92" y="226" font-size="28" fill="#ffffff" text-anchor="middle" font-weight="bold">2</text>
+    <text x="140" y="206" font-size="24" fill="#191c19">数ページだけ公開し、URL 検査ツール</text>
+    <text x="140" y="244" font-size="24" fill="#191c19">でGoogleからの見え方を確かめる</text>
+  </g>
+  <polygon points="400,296 388,276 412,276" fill="#806222"/>
+  <g>
+    <rect x="40" y="300" width="720" height="112" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+    <circle cx="92" cy="356" r="28" fill="#806222"/>
+    <text x="92" y="366" font-size="28" fill="#ffffff" text-anchor="middle" font-weight="bold">3</text>
+    <text x="140" y="346" font-size="24" fill="#191c19">残りのページに広げ、</text>
+    <text x="140" y="384" font-size="24" fill="#191c19">サイトマップを送信する</text>
+  </g>
+  <polygon points="400,436 388,416 412,416" fill="#806222"/>
+  <g>
+    <rect x="40" y="440" width="720" height="112" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+    <circle cx="92" cy="496" r="28" fill="#806222"/>
+    <text x="92" y="506" font-size="28" fill="#ffffff" text-anchor="middle" font-weight="bold">4</text>
+    <text x="140" y="486" font-size="24" fill="#191c19">公開後：Search Consoleの［拡張機能］</text>
+    <text x="140" y="524" font-size="24" fill="#191c19">のレポートで無効なアイテムを見る</text>
+  </g>
+  <text x="400" y="588" font-size="22" fill="#41483c" text-anchor="middle">テストに通っても表示は保証されない（Google 検索セントラル）</text>
+</svg>
