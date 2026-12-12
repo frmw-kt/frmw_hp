@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="700" fill="#f7f7f4"/>
+  <text x="400" y="44" text-anchor="middle" font-size="28" font-weight="bold" fill="#191c19">生成AIの社内ルール：最小限の7項目</text>
+
+  <!-- group 1 -->
+  <rect x="30" y="72" width="740" height="176" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+  <text x="54" y="108" font-size="24" font-weight="bold" fill="#806222">使う前に決める</text>
+  <rect x="54" y="124" width="692" height="50" rx="8" fill="#f7f7f4" stroke="#c9a84c" stroke-width="2"/>
+  <text x="74" y="157" font-size="24" fill="#191c19">1 使ってよいサービスと契約の種類</text>
+  <rect x="54" y="184" width="692" height="50" rx="8" fill="#f7f7f4" stroke="#c9a84c" stroke-width="2"/>
+  <text x="74" y="217" font-size="24" fill="#191c19">2 入力しない情報</text>
+
+  <!-- group 2 -->
+  <rect x="30" y="266" width="740" height="236" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+  <text x="54" y="302" font-size="24" font-weight="bold" fill="#806222">出力を使うときに決める</text>
+  <rect x="54" y="318" width="692" height="50" rx="8" fill="#f7f7f4" stroke="#c9a84c" stroke-width="2"/>
+  <text x="74" y="351" font-size="24" fill="#191c19">3 出力の確認と、承認する人</text>
+  <rect x="54" y="378" width="692" height="50" rx="8" fill="#f7f7f4" stroke="#c9a84c" stroke-width="2"/>
+  <text x="74" y="411" font-size="24" fill="#191c19">4 表示（景品表示法）と権利の確認</text>
+  <rect x="54" y="438" width="692" height="50" rx="8" fill="#f7f7f4" stroke="#c9a84c" stroke-width="2"/>
+  <text x="74" y="471" font-size="24" fill="#191c19">5 記録（何で作り、何を根拠にしたか）</text>
+
+  <!-- group 3 -->
+  <rect x="30" y="520" width="740" height="176" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+  <text x="54" y="556" font-size="24" font-weight="bold" fill="#806222">続けるために決める</text>
+  <rect x="54" y="572" width="692" height="50" rx="8" fill="#f7f7f4" stroke="#c9a84c" stroke-width="2"/>
+  <text x="74" y="605" font-size="24" fill="#191c19">6 相談・報告の窓口</text>
+  <rect x="54" y="632" width="692" height="50" rx="8" fill="#f7f7f4" stroke="#c9a84c" stroke-width="2"/>
+  <text x="74" y="665" font-size="24" fill="#191c19">7 次に見直す日と、見直すきっかけ</text>
+</svg>

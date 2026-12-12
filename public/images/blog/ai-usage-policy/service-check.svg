@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="640" fill="#f7f7f4"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#41483c"/></marker>
+  </defs>
+  <rect x="140" y="24" width="520" height="84" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="400" y="60" text-anchor="middle" font-size="24" font-weight="bold" fill="#191c19">業務の情報（顧客・取引先・</text>
+  <text x="400" y="92" text-anchor="middle" font-size="24" font-weight="bold" fill="#191c19">未公開の数値）を入力するか</text>
+
+  <line x1="260" y1="108" x2="180" y2="170" stroke="#41483c" stroke-width="2" marker-end="url(#a)"/>
+  <text x="170" y="146" font-size="24" fill="#806222" font-weight="bold">しない</text>
+  <line x1="540" y1="108" x2="600" y2="170" stroke="#41483c" stroke-width="2" marker-end="url(#a)"/>
+  <text x="590" y="146" font-size="24" fill="#806222" font-weight="bold">する</text>
+
+  <rect x="30" y="176" width="320" height="160" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+  <text x="190" y="216" text-anchor="middle" font-size="24" fill="#191c19">案出し・言い換え</text>
+  <text x="190" y="250" text-anchor="middle" font-size="24" fill="#191c19">など、入力しない</text>
+  <text x="190" y="284" text-anchor="middle" font-size="24" fill="#191c19">情報のルールを</text>
+  <text x="190" y="318" text-anchor="middle" font-size="24" fill="#191c19">守って使う</text>
+
+  <rect x="400" y="176" width="370" height="160" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="585" y="216" text-anchor="middle" font-size="24" font-weight="bold" fill="#191c19">法人向けの契約で、</text>
+  <text x="585" y="250" text-anchor="middle" font-size="24" font-weight="bold" fill="#191c19">入力が学習に使われない</text>
+  <text x="585" y="284" text-anchor="middle" font-size="24" font-weight="bold" fill="#191c19">ことを公式の記述や</text>
+  <text x="585" y="318" text-anchor="middle" font-size="24" font-weight="bold" fill="#191c19">規約で確かめたか</text>
+
+  <line x1="500" y1="336" x2="420" y2="410" stroke="#41483c" stroke-width="2" marker-end="url(#a)"/>
+  <text x="400" y="384" font-size="24" fill="#806222" font-weight="bold">はい</text>
+  <line x1="680" y1="336" x2="700" y2="410" stroke="#41483c" stroke-width="2" marker-end="url(#a)"/>
+  <text x="706" y="384" font-size="24" fill="#806222" font-weight="bold">いいえ</text>
+
+  <rect x="200" y="416" width="330" height="200" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="2"/>
+  <text x="365" y="456" text-anchor="middle" font-size="24" fill="#191c19">「使ってよいサービス」</text>
+  <text x="365" y="490" text-anchor="middle" font-size="24" fill="#191c19">に登録。それでも</text>
+  <text x="365" y="524" text-anchor="middle" font-size="24" fill="#191c19">個人情報の扱いは</text>
+  <text x="365" y="558" text-anchor="middle" font-size="24" fill="#191c19">社内で決めてから</text>
+
+  <rect x="550" y="416" width="220" height="200" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="2"/>
+  <text x="660" y="456" text-anchor="middle" font-size="24" fill="#191c19">業務の情報は</text>
+  <text x="660" y="490" text-anchor="middle" font-size="24" fill="#191c19">入れない。</text>
+  <text x="660" y="524" text-anchor="middle" font-size="24" fill="#191c19">契約や設定を</text>
+  <text x="660" y="558" text-anchor="middle" font-size="24" fill="#191c19">見直す</text>
+</svg>
