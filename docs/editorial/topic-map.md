@@ -126,7 +126,7 @@
 | 89 | ai-usage-policy | 社内の生成AI利用ルールの作り方：公的ガイドラインから | 生成AI 社内ルール | AI 利用規程 | I | マーケティング戦略 | L | 子 | AI事業者ガイドライン、個人情報保護委員会、文化庁 | 最小限のルール | #37の子 | 完了（自動 2026-12-12） |
 | 90 | structured-data-basics | 構造化データの基本：中小企業のサイトで使う主な種類 | 構造化データ とは | schema.org／リッチリザルト | I | 制作・クリエイティブ | F | 子 | Google検索セントラル（構造化データ） | 公式の条件から種類を絞る | #65 | 完了（自動 2026-12-12） |
 | 91 | utm-parameters | UTMパラメータの付け方：流入元を正しく分ける管理ルール | UTMパラメータ 付け方 | utm_source／キャンペーンURL | I | Web集客 | D | 子 | アナリティクスヘルプ | 命名ルール表 | #59から被リンク | 完了（自動 2026-12-13） |
-| 92 | google-tag-manager-basics | Googleタグマネージャーの基本：タグ管理の始め方 | タグマネージャー 使い方 | GTM 設定 | I | Web集客 | D | 子 | タグマネージャーヘルプ | 権限を分けて運用するときの注意 | #11の子 | 未着手 |
+| 92 | google-tag-manager-basics | Googleタグマネージャーの基本：タグ管理の始め方 | タグマネージャー 使い方 | GTM 設定 | I | Web集客 | D | 子 | タグマネージャーヘルプ | 権限を分けて運用するときの注意 | #11の子 | 完了（自動 2026-12-13） |
 | 93 | meta-advantage-plus-sales | Advantage+ セールスキャンペーンとは：EC・販売での使いどころ | Advantage+ セールスキャンペーン | Advantage+ ショッピング（旧称） | I | 広告運用 | B | 子 | Metaヘルプ | 計測とカタログの準備で判断（名称は公式で要確認） | #5の子 | 未着手 |
 | 94 | google-shopping-merchant-center | Googleショッピング広告の始め方：Merchant Centerの準備 | Googleショッピング広告 始め方 | Merchant Center 登録／商品フィード | I | 広告運用 | C | 子 | Merchant Centerヘルプ、Google広告ヘルプ | EC事業者の準備とポリシー確認 | #34・#64 | 未着手 |
 | 95 | tiktok-ads-business | TikTok広告の始め方：企業アカウントと広告の基本 | TikTok広告 始め方 | TikTok 企業アカウント | I | SNSマーケティング | H | 子 | TikTokビジネスヘルプ | 縦型動画素材の準備と少額での始め方 | sns記事の子 | 未着手 |

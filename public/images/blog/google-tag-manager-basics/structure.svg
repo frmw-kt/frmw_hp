@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <title>Google タグ マネージャーの構成</title>
+  <desc>アカウントは会社に1つ、その中にサイトごとのコンテナを作る。コンテナの中のワークスペースでタグ・トリガー・変数を編集し、公開するとバージョンとして記録される。</desc>
+  <rect width="800" height="600" fill="#f7f7f4"/>
+  <text x="32" y="48" font-size="28" font-weight="700" fill="#191c19">GTMの入れ物と中身</text>
+
+  <rect x="32" y="72" width="736" height="504" rx="12" fill="#ffffff" stroke="#e3e2dc" stroke-width="3"/>
+  <text x="52" y="112" font-size="24" font-weight="700" fill="#191c19">アカウント</text>
+  <text x="200" y="112" font-size="22" fill="#41483c">通常は会社に1つ</text>
+
+  <rect x="52" y="132" width="696" height="424" rx="10" fill="#f7f7f4" stroke="#c9a84c" stroke-width="3"/>
+  <text x="72" y="172" font-size="24" font-weight="700" fill="#806222">コンテナ</text>
+  <text x="196" y="172" font-size="22" fill="#41483c">サイトごとに1つ（ID は GTM-）</text>
+
+  <rect x="72" y="192" width="420" height="344" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="3"/>
+  <text x="92" y="230" font-size="24" font-weight="700" fill="#191c19">ワークスペース</text>
+  <text x="92" y="262" font-size="22" fill="#41483c">編集する場所（無料版は3つまで）</text>
+
+  <rect x="92" y="282" width="380" height="72" rx="8" fill="#f7f7f4" stroke="#e3e2dc" stroke-width="2"/>
+  <text x="108" y="316" font-size="24" font-weight="700" fill="#191c19">タグ</text>
+  <text x="196" y="316" font-size="22" fill="#41483c">何を送るか</text>
+  <text x="196" y="342" font-size="22" fill="#41483c">（Google タグなど）</text>
+
+  <rect x="92" y="366" width="380" height="72" rx="8" fill="#f7f7f4" stroke="#e3e2dc" stroke-width="2"/>
+  <text x="108" y="400" font-size="24" font-weight="700" fill="#191c19">トリガー</text>
+  <text x="228" y="400" font-size="22" fill="#41483c">いつ動かすか</text>
+  <text x="228" y="426" font-size="22" fill="#41483c">（ページ表示など）</text>
+
+  <rect x="92" y="450" width="380" height="72" rx="8" fill="#f7f7f4" stroke="#e3e2dc" stroke-width="2"/>
+  <text x="108" y="484" font-size="24" font-weight="700" fill="#191c19">変数</text>
+  <text x="196" y="484" font-size="22" fill="#41483c">条件や値</text>
+  <text x="196" y="510" font-size="22" fill="#41483c">（Page URL など）</text>
+
+  <text x="504" y="372" font-size="24" fill="#806222">公開▶</text>
+  <rect x="580" y="282" width="152" height="240" rx="10" fill="#ffffff" stroke="#806222" stroke-width="3"/>
+  <text x="596" y="322" font-size="24" font-weight="700" fill="#806222">バージョン</text>
+  <text x="596" y="360" font-size="22" fill="#41483c">公開のたび</text>
+  <text x="596" y="388" font-size="22" fill="#41483c">に記録</text>
+  <text x="596" y="430" font-size="22" fill="#41483c">前の状態に</text>
+  <text x="596" y="458" font-size="22" fill="#41483c">戻せる</text>
+</svg>

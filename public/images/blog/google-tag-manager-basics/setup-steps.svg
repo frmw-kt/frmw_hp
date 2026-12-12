@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <title>GTMの始め方の5段階</title>
+  <desc>1アカウントとコンテナを作る、2コンテナのコードをサイトの全ページに入れる、3Google タグを初期化 - すべてのページのトリガーで追加する、4プレビューでTag Assistantにつなぎ動作を確かめる、5送信からバージョンの公開と作成で公開する。</desc>
+  <rect width="800" height="640" fill="#f7f7f4"/>
+  <text x="32" y="48" font-size="28" font-weight="700" fill="#191c19">始め方の5段階（公開するまで反映されない）</text>
+
+  <rect x="32" y="72" width="736" height="96" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="3"/>
+  <text x="52" y="112" font-size="26" font-weight="700" fill="#806222">1</text>
+  <text x="92" y="112" font-size="24" font-weight="700" fill="#191c19">アカウントとコンテナを作る</text>
+  <text x="92" y="146" font-size="22" fill="#41483c">コンテナ名はサイトの最上位のURL、種類は「ウェブ」</text>
+
+  <rect x="32" y="182" width="736" height="96" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="3"/>
+  <text x="52" y="222" font-size="26" font-weight="700" fill="#806222">2</text>
+  <text x="92" y="222" font-size="24" font-weight="700" fill="#191c19">コンテナのコードを全ページに入れる</text>
+  <text x="92" y="256" font-size="22" fill="#41483c">&lt;head&gt; のできるだけ上。CMSは連携機能も</text>
+
+  <rect x="32" y="292" width="736" height="96" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="3"/>
+  <text x="52" y="332" font-size="26" font-weight="700" fill="#806222">3</text>
+  <text x="92" y="332" font-size="24" font-weight="700" fill="#191c19">Google タグを追加する</text>
+  <text x="92" y="366" font-size="22" fill="#41483c">タグ ID を入れ、トリガーは「初期化 - すべてのページ」</text>
+
+  <rect x="32" y="402" width="736" height="96" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="3"/>
+  <text x="52" y="442" font-size="26" font-weight="700" fill="#806222">4</text>
+  <text x="92" y="442" font-size="24" font-weight="700" fill="#191c19">プレビューで動作を確かめる</text>
+  <text x="92" y="476" font-size="22" fill="#41483c">Tag Assistant にサイトのURLを入れて接続</text>
+
+  <rect x="32" y="512" width="736" height="104" rx="10" fill="#ffffff" stroke="#806222" stroke-width="3"/>
+  <text x="52" y="552" font-size="26" font-weight="700" fill="#806222">5</text>
+  <text x="92" y="552" font-size="24" font-weight="700" fill="#806222">送信して公開する</text>
+  <text x="92" y="588" font-size="22" fill="#41483c">バージョン名と説明を書いてから［公開］</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" width="800" height="620" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <title>GTMの権限と割り当ての例</title>
+  <desc>アカウントの管理者はユーザーの追加と権限の変更ができ、社内に2人以上置く。コンテナの権限は読み取り、編集、承認、公開の順にできることが増え、公開まで進めるのは公開権限だけ。外注先に渡す権限は公開まで任せるかで編集か公開を選ぶ。</desc>
+  <rect width="800" height="620" fill="#f7f7f4"/>
+  <text x="32" y="48" font-size="28" font-weight="700" fill="#191c19">GTMの権限と割り当ての例</text>
+
+  <rect x="32" y="72" width="736" height="100" rx="10" fill="#ffffff" stroke="#806222" stroke-width="3"/>
+  <text x="52" y="112" font-size="24" font-weight="700" fill="#806222">アカウントの管理者</text>
+  <text x="300" y="112" font-size="22" fill="#41483c">ユーザーの追加・権限の変更</text>
+  <text x="52" y="150" font-size="22" font-weight="700" fill="#191c19">→ 社内に2人以上（外部の代理店にしない）</text>
+
+  <text x="32" y="212" font-size="24" font-weight="700" fill="#191c19">コンテナの権限（下ほどできることが多い）</text>
+
+  <rect x="32" y="228" width="736" height="72" rx="8" fill="#ffffff" stroke="#e3e2dc" stroke-width="3"/>
+  <text x="52" y="272" font-size="24" font-weight="700" fill="#191c19">読み取り</text>
+  <text x="220" y="272" font-size="22" fill="#41483c">見るだけ　→ 確認だけしたい人</text>
+
+  <rect x="32" y="312" width="736" height="72" rx="8" fill="#ffffff" stroke="#e3e2dc" stroke-width="3"/>
+  <text x="52" y="356" font-size="24" font-weight="700" fill="#191c19">編集</text>
+  <text x="220" y="356" font-size="22" fill="#41483c">ワークスペースで編集　→ 公開は自社がする外注先</text>
+
+  <rect x="32" y="396" width="736" height="72" rx="8" fill="#ffffff" stroke="#e3e2dc" stroke-width="3"/>
+  <text x="52" y="440" font-size="24" font-weight="700" fill="#191c19">承認</text>
+  <text x="220" y="440" font-size="22" fill="#41483c">＋バージョンの作成（公開はできない）</text>
+
+  <rect x="32" y="480" width="736" height="72" rx="8" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="52" y="524" font-size="24" font-weight="700" fill="#806222">公開</text>
+  <text x="220" y="524" font-size="22" fill="#41483c">＋サイトに反映　→ 少人数に絞る</text>
+
+  <text x="32" y="592" font-size="22" fill="#41483c">無料版には承認の申請の機能がない（タグ マネージャー 360 のみ）</text>
+</svg>

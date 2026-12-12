@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <title>GTMを使うか、Google タグを直接入れるか</title>
+  <desc>Meta広告やLINEヤフー広告などGoogle以外のタグも入れるならGTM。GA4とGoogle広告の標準の計測だけならGoogle タグを直接かサイト作成ツールの連携で入れる。すでにサイトにタグが直接入っているならGTMに移すときに古いタグを外して公開する。</desc>
+  <rect width="800" height="600" fill="#f7f7f4"/>
+  <text x="32" y="48" font-size="28" font-weight="700" fill="#191c19">GTMを使うかの判断</text>
+
+  <rect x="32" y="72" width="380" height="96" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="3"/>
+  <text x="52" y="112" font-size="24" font-weight="700" fill="#191c19">Meta・LINEヤフーなど</text>
+  <text x="52" y="146" font-size="24" font-weight="700" fill="#191c19">Google以外のタグも？</text>
+  <text x="424" y="128" font-size="22" fill="#806222">はい▶</text>
+  <rect x="488" y="72" width="280" height="96" rx="10" fill="#ffffff" stroke="#806222" stroke-width="3"/>
+  <text x="504" y="112" font-size="24" font-weight="700" fill="#806222">GTMで管理</text>
+  <text x="504" y="146" font-size="22" fill="#41483c">タグを1か所に</text>
+
+  <text x="40" y="200" font-size="22" fill="#41483c">▼ いいえ</text>
+
+  <rect x="32" y="212" width="380" height="96" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="3"/>
+  <text x="52" y="252" font-size="24" font-weight="700" fill="#191c19">クリック・フォームなど</text>
+  <text x="52" y="286" font-size="24" font-weight="700" fill="#191c19">条件の細かい計測も？</text>
+  <text x="424" y="268" font-size="22" fill="#806222">はい▶</text>
+  <rect x="488" y="212" width="280" height="96" rx="10" fill="#ffffff" stroke="#806222" stroke-width="3"/>
+  <text x="504" y="252" font-size="24" font-weight="700" fill="#806222">GTMで管理</text>
+  <text x="504" y="286" font-size="22" fill="#41483c">トリガーで条件指定</text>
+
+  <text x="40" y="340" font-size="22" fill="#41483c">▼ いいえ（GA4・Google広告の標準のみ）</text>
+
+  <rect x="32" y="352" width="736" height="92" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="52" y="390" font-size="24" font-weight="700" fill="#806222">Google タグを直接、またはサイト作成ツールの連携で</text>
+  <text x="52" y="424" font-size="22" fill="#41483c">必要になったら、あとからGTMに移せる</text>
+
+  <rect x="32" y="468" width="736" height="108" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="3"/>
+  <text x="52" y="506" font-size="24" font-weight="700" fill="#191c19">すでにタグが直接入っているサイトでGTMにする</text>
+  <text x="52" y="542" font-size="22" fill="#41483c">GTMに同じタグを用意 → 古いタグを外す → すぐ公開</text>
+  <text x="52" y="566" font-size="22" fill="#41483c">（重ねたままにしない）</text>
+</svg>
