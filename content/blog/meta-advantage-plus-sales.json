@@ -1,0 +1,165 @@
+{
+  "slug": "meta-advantage-plus-sales",
+  "title": "Advantage+ セールスキャンペーンとは：EC・販売での使いどころ",
+  "description": "Advantage+ セールスキャンペーン（旧Advantage+ ショッピングキャンペーン）は、Meta広告の「売上」の目的で予算・オーディエンス・配置をAIに任せる設定です。ネットショップなど販売で使うか迷う事業者向けに、オンになる条件と、購入の計測・週約50件・商品カタログで判断する順序を整理します。",
+  "date": "2026-12-14",
+  "category": "Meta広告",
+  "readTime": "17分",
+  "keywords": {
+    "primary": "Advantage+ セールスキャンペーン",
+    "variants": [
+      "Advantage+ ショッピングキャンペーン",
+      "ASC",
+      "Facebook広告",
+      "インスタ広告",
+      "商品カタログ"
+    ]
+  },
+  "content": "<p>Advantage+ セールスキャンペーンとは、Meta広告（Facebook広告・インスタ広告）の「売上」の目的で、Advantage+ のオーディエンス・配置・予算を使い、キャンペーン全体の最適化をAIに任せる設定です。Metaは、売上の目的でオンラインの売上を伸ばすための最も効率的な方法と位置づけています（<a href=\"#source-meta-sales\">Meta：Advantage+ セールスキャンペーンについて</a>）。旧称は「Advantage+ ショッピングキャンペーン」です（<a href=\"#source-meta-advantage-page\">Meta for Business：Meta Advantage+</a>）。</p><p>現在は専用のメニューを選ぶのではなく、売上の目的でキャンペーンを作ると最初から［Advantage+］がオンの状態で始まり、予算・オーディエンス・配置を絞りすぎるとオフになります（<a href=\"#source-meta-create\">Meta：Advantage+ キャンペーン機能でキャンペーンを作成する</a>）。使うかどうかは、購入が自社サイトで起きてMetaに記録されているか、購入の件数が足りるか、商品カタログを用意できるかの順で判断できます。</p><p>この記事は、2026年12月14日時点の公式情報（Metaビジネスヘルプセンター）に基づきます。Metaはこの作り方を一部の広告主から順に広げると告知していたため（<a href=\"#source-meta-dev-blog\">Meta for Developers：Advantage+ Campaign Experience for Sales and App</a>）、作成時は広告マネージャの表示も確かめてください。Meta広告を始める全体の手順は<a href=\"/blog/meta-ads-how-to-start\">Meta広告の始め方（出稿前の準備から配信開始まで）</a>で解説しています。</p><h2>Advantage+ セールスキャンペーンは、売上の目的で3つの自動化を使う設定</h2><p>Advantage+ セールスキャンペーンは、「売上」の目的のキャンペーンで、予算をキャンペーン予算に、オーディエンスをAdvantage+ オーディエンスに、配置をAdvantage+ 配置にした状態のことで、3つがそろうとMetaの最も高度なAIによる最適化が有効になります（<a href=\"#source-meta-sales\">Meta：Advantage+ セールスキャンペーンについて</a>）。</p><p>Meta Advantage+ は、AIでキャンペーンをリアルタイムに最適化する製品群で、キャンペーン全体に適用する「エンドツーエンド」と、個々の機能を選ぶ「シングルステップ」に分かれます。エンドツーエンドは売上・アプリの宣伝・リードの目的で使え、そのうち売上の目的のものがAdvantage+ セールスキャンペーンです（<a href=\"#source-meta-features\">Meta：Meta Advantage+の機能</a>）。売上の目的を選び、3つの設定を絞らずに残せば、Advantage+ セールスキャンペーンになります。</p><figure><img src=\"/images/blog/meta-advantage-plus-sales/structure.svg\" alt=\"売上の目的を選び、予算はキャンペーン予算、オーディエンスはAdvantage+ オーディエンス、配置はAdvantage+ 配置の3つがオンならAdvantage+ セールスキャンペーンになることを示した構成図\" width=\"800\" height=\"540\"><figcaption>図1 Advantage+ セールスキャンペーンになる条件。Meta「Advantage+ セールスキャンペーンについて」「どのような場合に『Advantage+ オン』または『Advantage+ オフ』になるか」をもとに作成（Framework作成）</figcaption></figure><p>3つの機能は、それぞれ単独でも使えます。キャンペーン予算（Advantage+ キャンペーン予算）は複数の広告セットに予算を自動で配分し、Advantage+ オーディエンスはAIでキャンペーンのオーディエンスを見つけ、Advantage+ 配置は配置全体から費用対効果の高い機会を探します（<a href=\"#source-meta-features\">Meta：Meta Advantage+の機能</a>、<a href=\"#source-meta-cbo\">Meta：Advantage+ キャンペーン予算について</a>）。</p><p>Metaの製品紹介ページは、この3つにAdvantage+ リンク先を加えた4つを挙げていますが（<a href=\"#source-meta-sales-page\">Meta for Business：Meta Advantage+ セールスキャンペーン</a>）、ヘルプで広告マネージャのオン・オフの条件になっているのは予算・オーディエンス・配置の3つです（<a href=\"#source-meta-onoff\">Meta：どのような場合に「Advantage+ オン」または「Advantage+ オフ」になるか</a>）。</p><h2>旧称はAdvantage+ ショッピングキャンペーンで、今は売上の既定の設定</h2><p>Advantage+ セールスキャンペーンは、以前のAdvantage+ ショッピングキャンペーン（ASC。Metaの開発者向け資料での略称）を更新して合理化したもので、現在は売上の目的を選ぶと右上の［Advantage+］が「オン」と表示された状態で作成が始まります（<a href=\"#source-meta-dev-campaigns\">Meta for Developers：Advantage+ Campaign Experience for Sales, App, and Leads</a>、<a href=\"#source-meta-create\">Meta：Advantage+ キャンペーン機能でキャンペーンを作成する</a>）。</p><p>Metaの開発者向けブログ（2025年6月3日）は、以前はASCと手動のキャンペーンのどちらかを選ぶ必要があったのに対し、新しい作り方ではAdvantage+ の性能とすべての広告機能を1つの流れで使えると説明しています（<a href=\"#source-meta-dev-blog\">Meta for Developers：Advantage+ Campaign Experience for Sales and App</a>）。ヘルプでも、手動キャンペーンの機能はすべて引き続き使えるとされています（<a href=\"#source-meta-experience\">Meta：Advantage+ キャンペーン機能について</a>）。</p><p>以前との違いとして公式で確認できたのは、作り方・既存顧客の予算上限・カタログを使う広告の呼び方の3点です。</p><table><thead><tr><th>項目</th><th>以前（ASC）</th><th>現在</th></tr></thead><tbody><tr><td>作り方</td><td>ASCか手動のキャンペーンかを選ぶ</td><td>売上の目的を選ぶと、既定でAdvantage+ オン</td></tr><tr><td>既存顧客の予算上限</td><td>既存顧客に予算を使うかを選べた</td><td>利用できない。広告セットを2つに分けて手動で再現する</td></tr><tr><td>カタログを使う広告</td><td>Advantage+ カタログ広告</td><td>商品メディアを表示する広告（旧称：Advantage+ カタログ広告）</td></tr></tbody></table><p>表は<a href=\"#source-meta-dev-blog\">Meta for Developers：Advantage+ Campaign Experience for Sales and App</a>、<a href=\"#source-meta-existing\">Meta：既存顧客の予算上限を複製する方法</a>、<a href=\"#source-meta-product-media\">Meta：商品メディアを表示する広告について</a>に基づきます。</p><h2>予算・オーディエンス・配置を絞りすぎるとAdvantage+ オフになる</h2><p>Advantage+ セールスキャンペーンのままにするには、［予算］［オーディエンス］［配置］の3つのセクションで［Advantage+ オン］を保つ必要があり、どれかを絞りすぎるとそのセクションに［Advantage+ オフ］と表示され、AIによる最適化のメリットをすべては受けられなくなります（<a href=\"#source-meta-onoff\">Meta：どのような場合に「Advantage+ オン」または「Advantage+ オフ」になるか</a>）。</p><p>オフになるのは、広告セットが複数あるのにキャンペーン予算を使わない場合、オーディエンスの提案のチェックを外した場合、配置を除外した場合の3つです。</p><table><thead><tr><th>セクション</th><th>オンのまま</th><th>オフになる</th></tr></thead><tbody><tr><td>予算</td><td>キャンペーン予算を選ぶ（広告セットが1つでも複数でも）。上限予算を設定する</td><td>広告セットが複数あり、キャンペーン予算を使わない</td></tr><tr><td>オーディエンス</td><td>選んだオーディエンス設定を提案として使う</td><td>［広告のリーチをさらに制限］で設定し、［提案として使用する］のチェックを外す</td></tr><tr><td>配置</td><td>Advantage+ 配置を使う</td><td>広告セットで配置を除外する。［モバイル］か［デスクトップ］をオフにする</td></tr></tbody></table><p>表は<a href=\"#source-meta-onoff\">Meta：どのような場合に「Advantage+ オン」または「Advantage+ オフ」になるか</a>と<a href=\"#source-meta-budget-strategy\">Meta：Advantage+ キャンペーンの予算戦略を選択する</a>に基づきます（英語版と照合）。広告セットが1つだけなら、キャンペーン予算は広告セットの予算と同じように働きます（<a href=\"#source-meta-budget-strategy\">同上</a>）。</p><p>広告アカウントのアカウント制御は、キャンペーンのAdvantage+ の状態に影響しません。Metaは、特定の年齢未満の人に広告を表示できない、一部の国に商品を配送できないといった、アカウント全体の制約に使う例を挙げています（<a href=\"#source-meta-onoff\">Meta：「Advantage+ オン」または「Advantage+ オフ」</a>）。アカウント全体で守る条件はキャンペーンではなくアカウント制御に置けば、キャンペーンはオンのまま作れるという定義です。</p><p>社会問題・選挙・政治のキャンペーンと医薬品のキャンペーンでは、Advantage+ の機能の一部を使えない場合があります（<a href=\"#source-meta-experience\">Meta：Advantage+ キャンペーン機能について</a>）。</p><h2>使うかは、購入の場所・計測・週の件数の順で決める</h2><p>Advantage+ セールスキャンペーンを使うかどうかは、①購入が自社サイトなどオンラインで起きるか、②その購入がMetaに記録されているか、③購入が週約50件に届くか、④商品カタログを用意できるかの順に確かめると判断できます。Metaのヘルプの内容を、Frameworkが確かめやすい順に並べたものです。</p><figure><img src=\"/images/blog/meta-advantage-plus-sales/decision-flow.svg\" alt=\"購入はサイトで起きるか、購入がMetaに記録されるか、購入が週約50件に届くかを順に確かめ、売上の目的でAdvantage+ オンのまま作り、商品カタログがあれば商品データを使う判断の流れ図\" width=\"800\" height=\"800\"><figcaption>図2 Advantage+ セールスキャンペーンを使うかの判断の順序。Meta「Advantage+ セールスキャンペーンについて」「Meta Advantage+の機能」「『情報収集が不十分』について」「商品メディアを表示する広告について」をもとに、確かめる順に並べたもの（Framework作成）</figcaption></figure><h3>①購入がサイトで起きないなら、リードの目的が候補</h3><p>Advantage+ セールスキャンペーンは、売上の目的でオンラインの売上を伸ばすための仕組みです（<a href=\"#source-meta-sales\">Meta：Advantage+ セールスキャンペーンについて</a>）。成果が問い合わせや予約で、購入がサイトで起きない場合は、同じエンドツーエンドの仕組みがリードの目的にもあるため（Advantage+ リード獲得キャンペーン）、そちらが候補になります（<a href=\"#source-meta-features\">Meta：Meta Advantage+の機能</a>）。目的ごとの違いは<a href=\"/blog/meta-ads-objective\">Meta広告の目的の選び方</a>で整理しています。</p><h3>②購入がMetaに記録されていなければ、計測を先に整える</h3><p>Metaは、ファーストパーティのマーケティングデータを配信システムに接続することをベストプラクティスの最初に挙げ、関連資料としてコンバージョンAPIとMetaピクセルを示しています（<a href=\"#source-meta-sales\">Meta：Advantage+ セールスキャンペーンについて</a>）。購入の完了ページで「購入」のイベントが記録されているかの確かめ方は、<a href=\"/blog/meta-pixel-conversions-api\">MetaピクセルとコンバージョンAPIの設定手順</a>で解説しています。</p><h3>③週約50件に届かないなら、最適化イベントを手前にする</h3><p>情報収集期間（いわゆる学習期間）は、通常、広告セットに最後に大幅な編集を加えてから1週間以内に約50件の結果を得た後に終わります（<a href=\"#source-meta-learning\">Meta：情報収集期間について</a>）。届かない見込みの広告セットは「情報収集が不十分」と表示され、Metaは改善策の1つに「購入」から「カートに追加」のような、より頻繁に起きる最適化イベントへの変更を挙げています（<a href=\"#source-meta-limited\">Meta：「情報収集が不十分」について</a>）。</p><p>月30万円の予算で購入を週50件集めるには、購入1件の単価が約1,395円以下である必要があります。</p><table><thead><tr><th>月の広告予算（仮定）</th><th>週50件に届く購入1件の単価の上限</th></tr></thead><tbody><tr><td>10万円</td><td>約465円</td></tr><tr><td>30万円</td><td>約1,395円</td></tr><tr><td>50万円</td><td>約2,326円</td></tr><tr><td>100万円</td><td>約4,651円</td></tr></tbody></table><p>表は、月を約4.3週として「月の予算÷（50件×4.3週）＝月の予算÷215」で計算した試算で、広告費以外の費用は含みません。単価が上限を上回る見込みなら、目的は売上のまま最適化イベントを手前の段階にする判断になります。</p><p>オン・オフの条件に最適化イベントは挙がっていないので（<a href=\"#source-meta-onoff\">Meta：「Advantage+ オン」または「Advantage+ オフ」</a>）、最適化イベントを変えるだけでは表示は変わらないと読めますが、作成時に画面で確かめてください。月10万円前後での予算の決め方は<a href=\"/blog/meta-ads-small-budget\">Meta広告の少額予算の決め方</a>で解説しています。</p><h2>商品カタログは必須ではないが、あると商品データを広告に使える</h2><p>Advantage+ セールスキャンペーンは商品カタログがなくても作れますが、カタログがあると売上キャンペーンでは［商品データ］が既定でオンになり、カタログの商品データをキャンペーン全体で使えます（<a href=\"#source-meta-product-media\">Meta：商品メディアを表示する広告について</a>）。作成の手順でも、広告クリエイティブは通常どおりに作り、Advantage+ カタログ広告などは必要に応じて追加できる機能とされています（<a href=\"#source-meta-create\">Meta：Advantage+ キャンペーン機能でキャンペーンを作成する</a>）。</p><p>［商品データ］がオンでも、広告ごとに［商品メディア］と手動でアップロードした画像・動画のどちらを使うかを選べます。商品メディアを表示する広告（旧称：Advantage+ カタログ広告）は、利用者の興味・関心や意向、オンラインでの行動に応じて、カタログの中から関連性の高い商品を表示します（<a href=\"#source-meta-product-media\">同上</a>）。</p><p>商品メディアを表示する広告を出すには、次の4つの準備が必要です（<a href=\"#source-meta-product-media-req\">Meta：商品メディアを表示する広告を掲載するための要件</a>）。</p><ol><li>コマースマネージャでカタログを作り、宣伝したい商品を追加する。カタログはビジネスポートフォリオに含める</li><li>サイトにMetaピクセルを設置し、必要なイベントとパラメーターを設定する</li><li>アプリで販売する場合は、アプリにMeta SDKを入れて必要なアプリイベントを設定する</li><li>ピクセル（またはSDK）をカタログにリンクする</li></ol><p>必要なピクセルのイベントは、ViewContent（商品の閲覧）・AddToCart（カートに追加）・Purchase（購入）の3つです。サイトの商品とカタログの商品をMetaが照合できるよう、イベントにはcontent_idsかcontentsのパラメーターでカタログの商品IDを含めます（<a href=\"#source-meta-catalog-events\">Meta：商品メディアを表示する広告に必要なMetaピクセルイベントとパラメーター</a>）。カタログを置くビジネスポートフォリオの作り方と代理店への渡し方は、<a href=\"/blog/meta-business-portfolio\">Metaビジネスポートフォリオの作り方と代理店への権限付与</a>で解説しています。</p><h2>既存顧客への配信を抑えるなら、広告セットを2つに分ける</h2><p>以前のASCにあった既存顧客の予算上限は使えなくなったため、既存顧客への予算を抑えたい場合は、キャンペーン予算の下に既存顧客向けと新規向けの2つの広告セットを作り、同じ設定を手動で再現します（<a href=\"#source-meta-existing\">Meta：既存顧客の予算上限を複製する方法</a>）。</p><p>既存顧客に予算をまったく使わないなら、広告セットは1つでよく、［オーディエンス］のコントロールで［カスタムオーディエンスの除外］を追加し、既存顧客のカスタムオーディエンスを除外します（<a href=\"#source-meta-existing\">同上</a>）。カスタムオーディエンスの除外は、Advantage+ をオフにしません（<a href=\"#source-meta-onoff\">Meta：「Advantage+ オン」または「Advantage+ オフ」</a>）。</p><p>既存顧客に上限を付けて予算を分ける手順は4つです（<a href=\"#source-meta-existing\">Meta：既存顧客の予算上限を複製する方法</a>）。</p><ol><li>キャンペーンの予算戦略で［キャンペーン予算］を選び、1日の予算か通算予算を設定する</li><li>広告セット1で［広告セットの上限予算］を選んで1日上限か通算上限を設定し、［広告のリーチをさらに制限］から既存顧客のカスタムオーディエンスを含め、［提案として使用する］のチェックを外す</li><li>広告セットを複製し、広告セット2では既存顧客のカスタムオーディエンスを［カスタムオーディエンスの除外］に入れる</li><li>2つの広告セットで同じクリエイティブを使って公開する</li></ol><figure><img src=\"/images/blog/meta-advantage-plus-sales/existing-customers.svg\" alt=\"売上の目的のキャンペーン予算の下に、既存顧客のカスタムオーディエンスを含めて上限予算を付ける広告セット1と、既存顧客を除外して残りの予算を新規に使う広告セット2を置く構成図\" width=\"800\" height=\"520\"><figcaption>図3 既存顧客と新規顧客に予算を分ける2つの広告セットの構成。Meta「既存顧客の予算上限を複製する方法」をもとに作成（Framework作成）</figcaption></figure><p>広告セット1は［提案として使用する］を外すので、その広告セットのオーディエンスは［Advantage+ オフ］の条件に当たります（<a href=\"#source-meta-onoff\">Meta：「Advantage+ オン」または「Advantage+ オフ」</a>）。</p><p>Metaの開発者向けの説明では、Advantage+ オーディエンスは少なくとも1つの広告セットで使えばよいとされていますが（<a href=\"#source-meta-dev-blog\">Meta for Developers：Advantage+ Campaign Experience for Sales and App</a>）、キャンペーン全体の表示がどうなるかは作成時に広告マネージャで確かめてください。</p><h2>問い合わせ型、予約・来店型、EC型で使いどころが変わる</h2><p>Advantage+ セールスキャンペーンが当てはまるのは、サイトで購入が完結するEC型と、店舗でもネットで商品を売っている事業者の販売部分で、成果が問い合わせや予約の場合はリードの目的を選びます。</p><table><thead><tr><th>業態</th><th>主な成果</th><th>Advantage+ セールスキャンペーン</th><th>代わりの選択肢</th></tr></thead><tbody><tr><td>EC型（ネットショップ）</td><td>サイトでの購入</td><td>使う候補。カタログがあれば商品データも使う</td><td>—</td></tr><tr><td>予約・来店型（店舗・サロン・クリニック）</td><td>予約・来店</td><td>ネットで商品を売っている場合、その販売に使う候補</td><td>予約を増やすならリードの目的</td></tr><tr><td>問い合わせ型（工務店・士業・BtoBサービス）</td><td>問い合わせ・資料請求</td><td>成果が購入ではないので、通常は選ばない</td><td>リードの目的（Advantage+ リード獲得キャンペーン）</td></tr></tbody></table><p>表は、Metaが業種別に定めたものではなく、売上の目的の説明（<a href=\"#source-meta-sales\">Meta：Advantage+ セールスキャンペーンについて</a>）とエンドツーエンドの仕組みの説明（<a href=\"#source-meta-features\">Meta：Meta Advantage+の機能</a>）を、Frameworkが業態に当てはめた例です。予約・来店型の成果のイベントの考え方は、<a href=\"/blog/meta-ads-how-to-start\">Meta広告の始め方</a>の業態別の表と同じ対応にしています。</p><h2>公開の前後に確かめるのは、表示・計測・学習・内訳の5点</h2><p>Advantage+ セールスキャンペーンを公開する前後には、①右上の［Advantage+］の表示、②3つのセクションのオン・オフ、③購入イベントの記録、④情報収集期間の状態、⑤新規・既存のレポートの内訳の5点を、この順に確かめます。Metaのヘルプの内容を、Frameworkが確かめる順に並べたものです。</p><ol><li>作成画面の右上の［Advantage+］が「オン」と表示されているか（<a href=\"#source-meta-create\">Meta：Advantage+ キャンペーン機能でキャンペーンを作成する</a>）</li><li>［予算］［オーディエンス］［配置］のどれかに［Advantage+ オフ］が出ていないか。出ていれば、上の表の条件を見直す（<a href=\"#source-meta-onoff\">Meta：「Advantage+ オン」または「Advantage+ オフ」</a>）</li><li>購入のイベントがMetaピクセルやコンバージョンAPIで記録されているか（<a href=\"#source-meta-sales\">Meta：Advantage+ セールスキャンペーンについて</a>）</li><li>公開後、［配信］列が「情報収集中」か「情報収集が不十分」か。［前回の大きな変更］列の日付から1週間の［結果］列を見る（<a href=\"#source-meta-learning\">Meta：情報収集期間について</a>）</li><li>新規・エンゲージメントの高い・既存のオーディエンスに分けてレポートを見られるよう、オーディエンスセグメントを作っておく（<a href=\"#source-meta-sales\">Meta：Advantage+ セールスキャンペーンについて</a>）</li></ol><p>作成画面の右側に出るキャンペーンスコアは、公開前に最適化の程度を予測するものです。最適化スコアについてMetaは、高いスコアでも実際や将来の成果を示すものではなく、成果を保証しないとしています（<a href=\"#source-meta-create\">Meta：Advantage+ キャンペーン機能でキャンペーンを作成する</a>）。スコアではなく、購入の件数と単価で判断します。カタログの準備から配信後の確認までを外部に任せる場合の支援範囲は、<a href=\"/services/operations\">広告運用代行の支援内容</a>にまとめています。</p><h2>まとめ：画面の表示と週の購入数から始める</h2><p>すでに売上の目的のキャンペーンがあれば、広告マネージャで開き、右上の［Advantage+］と、［予算］［オーディエンス］［配置］のそれぞれに［Advantage+ オフ］が出ていないかを確かめます。オフの表示があれば、広告セットの予算・提案のチェック・配置の除外のどれが原因かを上の表で照らし合わせます。</p><p>次に、直近4週の購入件数を4で割り、週約50件に届いているかを見ます。届いていなければ最適化イベントを手前の段階にするかを決め、商品カタログがあるならカタログマッチレートを含めてピクセルとカタログのリンクを確かめます。既存顧客への配信を抑えたい場合は、既存顧客のカスタムオーディエンスを先に作っておきます。</p>",
+  "summary": "Meta広告の「売上」の目的で、キャンペーン予算・Advantage+ オーディエンス・Advantage+ 配置の3つを使うとオンになる自動化の設定です。以前のASC（Advantage+ ショッピングキャンペーン）にあたり、購入がサイトで起きてMetaに記録され、週約50件に届く見込みのEC型が主な使いどころです。商品カタログは任意です。",
+  "takeaways": [
+    "Advantage+ セールスキャンペーンになる3つの条件と、Meta Advantage+ の中での位置づけ",
+    "旧称のAdvantage+ ショッピングキャンペーン（ASC）から変わった点",
+    "予算・オーディエンス・配置のどの設定でAdvantage+ オフになるか",
+    "購入の場所・計測・週約50件・商品カタログで使うかを決める順序と月の予算の試算",
+    "既存顧客への予算を抑える広告セットの分け方と、業態別の使いどころ"
+  ],
+  "faq": [
+    {
+      "question": "Advantage+ セールスキャンペーンでも、年齢や性別で配信先を指定できますか？",
+      "answer": "年齢や性別は、Advantage+ セールスキャンペーンでも「提案」として追加でき、厳密に限定するために［提案として使用する］のチェックを外すと、オーディエンスはAdvantage+ オフになります。Metaのヘルプ「どのような場合に『Advantage+ オン』または『Advantage+ オフ』になるか」によると、最低年齢を25歳まで上げることは、Advantage+ をオフにせずにできます。"
+    },
+    {
+      "question": "配置を除外すると、その配置には一切配信されなくなりますか？",
+      "answer": "配置を除外しても、［除外された配置に予算を限定的に割り当てる］を選んだ場合は、成果の向上が見込めるときに除外した配置ごとに予算の5%まで使われることがあります。Metaのヘルプ「Advantage+ キャンペーン機能でキャンペーンを作成する」によると、この選択は解除もできます。なお、広告セットで配置を除外すると、配置のセクションはAdvantage+ オフになります。"
+    },
+    {
+      "question": "Advantage+ セールスキャンペーンで広告セットを複数作ってもよいですか？",
+      "answer": "広告セットは複数作れ、キャンペーン予算を使っていれば予算のセクションはAdvantage+ オンのままです（Metaのヘルプ「Advantage+ キャンペーンの予算戦略を選択する」）。一方でMetaのヘルプ「情報収集期間について」は、広告や広告セットを多く作るほど、配信システムがそれぞれについて学習できる量が減るとして、似た広告セットをまとめることを勧めています。"
+    }
+  ],
+  "cta": {
+    "lead": "購入の計測とカタログの準備から、Advantage+ セールスキャンペーンを使うかを一緒に判断します。"
+  },
+  "sources": [
+    {
+      "id": "meta-sales",
+      "title": "Advantage+ セールスキャンペーンについて",
+      "publisher": "Metaビジネスヘルプセンター",
+      "url": "https://www.facebook.com/business/help/1362234537597370",
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "id": "meta-advantage-page",
+      "title": "Meta Advantage+: AIでFacebook広告とInstagram広告を最適化",
+      "publisher": "Meta for Business",
+      "url": "https://www.facebook.com/business/ads/meta-advantage-plus",
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "id": "meta-sales-page",
+      "title": "Meta Advantage+ セールスキャンペーン: AIで自動化されたショップ広告",
+      "publisher": "Meta for Business",
+      "url": "https://www.facebook.com/business/ads/meta-advantage-plus/sales-campaigns",
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "id": "meta-features",
+      "title": "Meta Advantage+の機能",
+      "publisher": "Metaビジネスヘルプセンター",
+      "url": "https://www.facebook.com/business/help/2486309305148646",
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "id": "meta-experience",
+      "title": "Advantage+ キャンペーン機能について",
+      "publisher": "Metaビジネスヘルプセンター",
+      "url": "https://www.facebook.com/business/help/1292656978738967",
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "id": "meta-create",
+      "title": "Advantage+ キャンペーン機能でキャンペーンを作成する",
+      "publisher": "Metaビジネスヘルプセンター",
+      "url": "https://www.facebook.com/business/help/830005979993164",
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "id": "meta-onoff",
+      "title": "どのような場合に「Advantage+ オン」または「Advantage+ オフ」になるか",
+      "publisher": "Metaビジネスヘルプセンター",
+      "url": "https://www.facebook.com/business/help/906206294602874",
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "id": "meta-budget-strategy",
+      "title": "Advantage+ キャンペーンの予算戦略を選択する",
+      "publisher": "Metaビジネスヘルプセンター",
+      "url": "https://www.facebook.com/business/help/1602924913861363",
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "id": "meta-cbo",
+      "title": "Advantage+ キャンペーン予算について",
+      "publisher": "Metaビジネスヘルプセンター",
+      "url": "https://www.facebook.com/business/help/153514848493595",
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "id": "meta-existing",
+      "title": "既存顧客の予算上限を複製する方法",
+      "publisher": "Metaビジネスヘルプセンター",
+      "url": "https://www.facebook.com/business/help/1142614290190459",
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "id": "meta-product-media",
+      "title": "商品メディアを表示する広告について",
+      "publisher": "Metaビジネスヘルプセンター",
+      "url": "https://www.facebook.com/business/help/397103717129942",
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "id": "meta-product-media-req",
+      "title": "商品メディアを表示する広告を掲載するための要件",
+      "publisher": "Metaビジネスヘルプセンター",
+      "url": "https://www.facebook.com/business/help/232493917827200",
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "id": "meta-catalog-events",
+      "title": "商品メディアを表示する広告に必要なMetaピクセルイベントとパラメーター",
+      "publisher": "Metaビジネスヘルプセンター",
+      "url": "https://www.facebook.com/business/help/606577526529702",
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "id": "meta-learning",
+      "title": "情報収集期間について",
+      "publisher": "Metaビジネスヘルプセンター",
+      "url": "https://www.facebook.com/business/help/112167992830700",
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "id": "meta-limited",
+      "title": "「情報収集が不十分」について",
+      "publisher": "Metaビジネスヘルプセンター",
+      "url": "https://www.facebook.com/business/help/269269737396981",
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "id": "meta-dev-campaigns",
+      "title": "Advantage+ Campaign Experience for Sales, App, and Leads（英語）",
+      "publisher": "Meta for Developers",
+      "url": "https://developers.facebook.com/docs/marketing-api/advantage-campaigns",
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "id": "meta-dev-blog",
+      "title": "Advantage+ Campaign Experience for Sales and App（英語、2025年6月3日）",
+      "publisher": "Meta for Developers",
+      "url": "https://developers.facebook.com/blog/post/2025/06/03/advantage-plus-campaign-experience-for-sales-and-app/",
+      "accessedAt": "2026-12-14"
+    }
+  ]
+}
