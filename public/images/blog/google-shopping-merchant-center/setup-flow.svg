@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 820" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="820" fill="#f7f7f4"/>
+  <text x="400" y="52" text-anchor="middle" font-size="28" font-weight="bold" fill="#191c19">ショッピング広告を始める6つの手順</text>
+  <g font-size="24" fill="#41483c">
+    <rect x="40" y="80" width="720" height="96" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+    <circle cx="90" cy="128" r="26" fill="#c9a84c"/>
+    <text x="90" y="137" text-anchor="middle" font-size="26" font-weight="bold" fill="#ffffff">1</text>
+    <text x="135" y="120" font-weight="bold" fill="#191c19">Merchant Centerのアカウントを作る</text>
+    <text x="135" y="156">無料。国は後から変えられない</text>
+
+    <rect x="40" y="200" width="720" height="96" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+    <circle cx="90" cy="248" r="26" fill="#c9a84c"/>
+    <text x="90" y="257" text-anchor="middle" font-size="26" font-weight="bold" fill="#ffffff">2</text>
+    <text x="135" y="240" font-weight="bold" fill="#191c19">ショップのサイトの所有権を証明・申請</text>
+    <text x="135" y="276">1つのURLを申請できるのは1アカウント</text>
+
+    <rect x="40" y="320" width="720" height="96" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+    <circle cx="90" cy="368" r="26" fill="#c9a84c"/>
+    <text x="90" y="377" text-anchor="middle" font-size="26" font-weight="bold" fill="#ffffff">3</text>
+    <text x="135" y="360" font-weight="bold" fill="#191c19">送料と返品ポリシーを設定する</text>
+    <text x="135" y="396">日本に発送する場合、送料の設定は必須</text>
+
+    <rect x="40" y="440" width="720" height="96" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+    <circle cx="90" cy="488" r="26" fill="#c9a84c"/>
+    <text x="90" y="497" text-anchor="middle" font-size="26" font-weight="bold" fill="#ffffff">4</text>
+    <text x="135" y="480" font-weight="bold" fill="#191c19">商品データ（商品フィード）を登録</text>
+    <text x="135" y="516">価格・在庫は商品ページと一致させる</text>
+
+    <rect x="40" y="560" width="720" height="96" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+    <circle cx="90" cy="608" r="26" fill="#c9a84c"/>
+    <text x="90" y="617" text-anchor="middle" font-size="26" font-weight="bold" fill="#ffffff">5</text>
+    <text x="135" y="600" font-weight="bold" fill="#191c19">Google広告とリンクし、支払いを設定</text>
+    <text x="135" y="636">リンクの承認には管理者権限が必要</text>
+
+    <rect x="40" y="680" width="720" height="96" rx="10" fill="#ffffff" stroke="#806222" stroke-width="4"/>
+    <circle cx="90" cy="728" r="26" fill="#806222"/>
+    <text x="90" y="737" text-anchor="middle" font-size="26" font-weight="bold" fill="#ffffff">6</text>
+    <text x="135" y="720" font-weight="bold" fill="#191c19">ショッピング キャンペーンを作る</text>
+    <text x="135" y="756">作成後はリンク先のMerchant Centerを変更不可</text>
+  </g>
+  <g fill="#806222">
+    <polygon points="392,178 408,178 400,196"/>
+    <polygon points="392,298 408,298 400,316"/>
+    <polygon points="392,418 408,418 400,436"/>
+    <polygon points="392,538 408,538 400,556"/>
+    <polygon points="392,658 408,658 400,676"/>
+  </g>
+  <text x="400" y="806" text-anchor="middle" font-size="22" fill="#41483c">手順1〜4はMerchant Center、手順6はGoogle広告で行う</text>
+</svg>

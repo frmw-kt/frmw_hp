@@ -1,0 +1,155 @@
+{
+  "slug": "google-shopping-merchant-center",
+  "title": "Googleショッピング広告の始め方：Merchant Centerの準備と手順",
+  "description": "Googleショッピング広告は、Merchant Center（無料）で商品データを登録し、Google広告とリンクしてから始めます。ネットショップで広告を検討中の事業者向けに、サイトの要件、商品フィードの必須項目、日本で必須の送料設定、不承認の確かめ方を公式ヘルプで整理します。",
+  "date": "2026-12-14",
+  "category": "Google・ヤフー広告",
+  "readTime": "16分",
+  "keywords": {
+    "primary": "Googleショッピング広告 始め方",
+    "variants": [
+      "Merchant Center 登録",
+      "商品フィード",
+      "ショッピング キャンペーン",
+      "無料リスティング",
+      "マーチャントセンター"
+    ]
+  },
+  "summary": "自社のネットショップで直接購入できる商品が対象です。無料のMerchant Centerで商品データとサイトの準備を済ませ、Google広告とつないでからショッピング キャンペーンを作ります。広告費はクリックされた分だけで、商品データは少なくとも30日おきに最新の状態で送る必要があります。",
+  "takeaways": [
+    "ショッピング広告・P-MAX・無料リスティングの表示場所と料金の違い",
+    "始める前に確かめるサイトの要件（直接購入・支払い方法・返品ポリシーなど）のチェックリスト",
+    "Merchant Centerの登録からキャンペーン作成までの6つの手順と、後から変えられない設定",
+    "商品フィードの必須項目と、商品数・更新頻度に合った登録方法の選び方",
+    "月の予算と粗利から1日の平均予算・クリック単価の上限を出す試算と、不承認のときに確かめる順番"
+  ],
+  "faq": [
+    {
+      "question": "広告費を払わなくても、Merchant Centerに登録した商品はGoogleに表示されますか？",
+      "answer": "Merchant Centerの無料リスティングを使うと、広告費なしで商品がGoogle検索やショッピング タブなどに表示される場合があります。Google Merchant Center ヘルプ「商品の無料リスティング」によると、新しいアカウントでは無料リスティングがデフォルトで有効になります。ただし、表示の権限を管理するもので、表示を保証するものではないとされています。"
+    },
+    {
+      "question": "Googleショッピング広告のクリック単価の相場はいくらですか？",
+      "answer": "Googleショッピング広告のクリック単価は、公式ヘルプでは相場の金額は示されておらず、入札の設定で決まります。Google 広告ヘルプ「ショッピング広告について」によると、ショッピング キャンペーンはクリック単価制で、広告がクリックされて商品ページなどが表示されたときにだけ料金が発生します。入札の上限は、注文1件の粗利と購入率から自社で計算できます。"
+    },
+    {
+      "question": "Merchant Centerのアカウントは1つのGoogleアカウントで複数作れますか？",
+      "answer": "Merchant Centerのアカウントは、1つのGoogleアカウントのメールアドレスにつき1つしか作れません。Google Merchant Center ヘルプ「Merchant Center の利用を開始する」によると、別のMerchant Centerアカウントで使っているメールアドレスでは新しいアカウントを作れないため、別のメールアドレスを使います。また、1つのURLを申請できるのは1つのアカウントだけです。"
+    },
+    {
+      "question": "Merchant Centerにしばらくログインしないと、アカウントはどうなりますか？",
+      "answer": "Merchant Centerのアカウントを有効な状態に保つには、少なくとも14か月に1回ログインする必要があります。Google Merchant Center ヘルプ「Merchant Center のガイドラインを遵守してアカウントの承認を維持する」に書かれた要件です。商品データの自動更新を外部に任せている場合も、担当者が定期的にログインする予定を決めておきます。"
+    }
+  ],
+  "cta": {
+    "lead": "Merchant Centerの登録・商品データの整備から、ショッピング キャンペーンの予算と入札の設計まで、一緒に確認します。"
+  },
+  "content": "<p>Googleショッピング広告を始めるには、Merchant Center（マーチャントセンター。無料）でアカウントを作り、ショップのサイトの所有権の証明、送料と返品ポリシーの設定、商品データ（商品フィード）の登録をしてから、Google広告とリンクしてショッピング キャンペーンを作ります（<a href=\"#source-mc-promote\">Google Merchant Center ヘルプ：Merchant Center を使用して商品を宣伝する</a>、<a href=\"#source-g-shopping-req\">Google 広告ヘルプ：ショッピング広告に関する要件</a>）。</p><p>前提は、宣伝する商品が自社のネットショップで直接購入できることです（<a href=\"#source-mc-guidelines\">Merchant Center のガイドラインを遵守してアカウントの承認を維持する</a>）。この記事は2026年12月14日時点の公式情報に基づきます（Google 広告ヘルプ・Google Merchant Center ヘルプ）。画面の名称は今後変わることがあります。</p><h2>ショッピング広告は、商品データから画像と価格つきで表示される広告</h2><p>Googleショッピング広告は、Merchant Centerの商品データをもとに表示する方法と場所が決まる広告で、キーワードは使わず、商品の写真・タイトル・価格・ショップ名が表示されます（<a href=\"#source-g-shopping-about\">Google 広告ヘルプ：ショッピング広告について</a>）。</p><p>Merchant Centerは無料のツールで、商品データのアップロードと管理に費用はかかりません（<a href=\"#source-mc-start\">Merchant Center の利用を開始する</a>）。商品を見せる方法は、無料リスティング、ショッピング キャンペーン、P-MAX（パフォーマンス最大化）の3つに分かれ、有料なのは後の2つです。</p><table><thead><tr><th>方法</th><th>主な表示場所</th><th>料金</th><th>入札</th></tr></thead><tbody><tr><td>無料リスティング</td><td>Google検索、ショッピング タブ、画像検索、YouTube、マップなど</td><td>無料</td><td>なし（表示は保証されない）</td></tr><tr><td>ショッピング キャンペーン</td><td>ショッピング タブ、Google検索、画像検索、検索パートナー</td><td>クリック単価（CPC）制</td><td>自動戦略と個別クリック単価</td></tr><tr><td>P-MAX</td><td>上記に加えYouTube、ディスプレイ、Gmail、マップなど</td><td>成果に対してのみ</td><td>自動戦略のみ</td></tr></tbody></table><p>表の根拠：<a href=\"#source-mc-free\">Google Merchant Center ヘルプ：商品の無料リスティング</a>、<a href=\"#source-g-shopping-about\">ショッピング広告について</a>（P-MAXキャンペーンとショッピング キャンペーンの違い）。無料リスティングは、新しいMerchant Centerアカウントではデフォルトで有効になります。</p><p>ショッピング キャンペーンでは、広告がクリックされてサイトの商品ページなどが表示されたときにだけ料金が発生します。テキストの検索広告（リスティング広告）と同じ検索で同時に表示されることもあります（<a href=\"#source-g-shopping-about\">ショッピング広告について</a>）。Google広告全体の始め方とキャンペーンの種類は、<a href=\"/blog/google-ads-how-to-start\">Google広告の始め方：キャンペーンの種類と選び方</a>で整理しています。</p><h2>始める前に、自社サイトで直接買えるかと7つの要件を確かめる</h2><p>ショッピング広告を出せるかは、商品が自社のネットショップで直接購入できるか、サイトが連絡先・支払い方法・返品ポリシーなどの要件を満たすかで決まります。ショッピング広告のポリシーはGoogle広告のポリシーとは別で、Googleは広告を始める前にビジネス、商品、プロモーション、ウェブサイトが要件を満たすか確かめるよう求めています（<a href=\"#source-g-shopping-req\">ショッピング広告に関する要件</a>。英語版と照合）。</p><p>次の7点は、Merchant Centerの公式ヘルプの内容を、Frameworkが登録前に確かめやすい順に並べたものです。</p><ol><li><strong>直接購入できる</strong>：商品が自社のネットショップで購入できる。商品へのアフィリエイト リンクやクリック課金型リンクは宣伝できない（<a href=\"#source-mc-guidelines\">ガイドラインを遵守してアカウントの承認を維持する</a>）</li><li><strong>購入手続きが最後まで進む</strong>：カートへの追加から購入手続きの完了まで問題なくできる</li><li><strong>支払い方法</strong>：クレジットカード、請求書払い、代金引換など、一般的な支払い方法が少なくとも1種類ある</li><li><strong>費用と条件の表示</strong>：購入前と購入後に負担する費用の合計と、関連する条件をサイトに明示している</li><li><strong>連絡先</strong>：問い合わせフォーム、メールアドレス、電話番号などが見つけやすい。住所は正式な事業登録と一致させ、トップページと問い合わせページでそろえる（<a href=\"#source-mc-onboarding\">Merchant Center のオンボーディングと審査に向けてビジネスとウェブサイトの準備を整える</a>）</li><li><strong>返品・払い戻しのポリシー</strong>：利用者の手続き、対象になる状況、返品可能期間、払い戻しにかかる時間を書く。返品に応じない場合もその旨を書く</li><li><strong>扱う商品</strong>：偽造品・危険性の高い商品などの禁止コンテンツでない。アルコール、医薬品・ヘルスケア関連などの制限付きコンテンツは、追加の要件や表示の制限がある（<a href=\"#source-mc-policy\">Google のショッピング広告とリスティングのポリシー</a>）</li></ol><p>ポリシーは、広告の掲載先の国で適用される法律と規制を守ることも求めています（<a href=\"#source-mc-policy\">ショッピング広告とリスティングのポリシー</a>）。日本の通信販売の表示項目は、<a href=\"/blog/ec-tokushoho-display\">特定商取引法に基づく表記の書き方</a>で確かめられます。</p><h2>手順は、Merchant Centerの登録からキャンペーン作成までの6段階</h2><p>Googleショッピング広告の手順は、①Merchant Centerのアカウント作成、②サイトの所有権の証明と申請、③送料と返品ポリシーの設定、④商品データの登録、⑤Google広告とのリンクと支払いの設定、⑥ショッピング キャンペーンの作成の6段階です（<a href=\"#source-mc-promote\">Merchant Center を使用して商品を宣伝する</a>の手順を、Frameworkが番号を付けて並べたもの）。</p><figure><img src=\"/images/blog/google-shopping-merchant-center/setup-flow.svg\" alt=\"Merchant Centerのアカウント作成、サイトの所有権の証明、送料と返品ポリシー、商品データの登録、Google広告とのリンク、ショッピング キャンペーンの作成の6つの手順を上から順に並べた図\" width=\"800\" height=\"820\"><figcaption>図1 ショッピング広告を始める6つの手順。Google Merchant Center ヘルプ「Merchant Center を使用して商品を宣伝する」「ショッピング キャンペーンを作成する」をもとに作成（Framework作成）</figcaption></figure><h3>手順1：アカウントは1つのメールアドレスに1つで、国は後から変えられない</h3><p>Merchant Centerのアカウントは、1つのGoogleアカウントのメールアドレスにつき1つしか作れず、設定時に選んだ国は後から変更できません（<a href=\"#source-mc-start\">Merchant Center の利用を開始する</a>。英語版と照合）。登録では、ビジネスの内容、販売する場所（オンライン・実店舗・両方）、店舗名などを入力します。</p><h3>手順2：サイトの所有権は、メール・HTMLタグ・Googleタグマネージャーなどで証明する</h3><p>サイトの所有権の証明には、ECプラットフォーム（ネットショップを作るサービス）、メール確認、HTMLタグまたはファイルの追加、Googleタグマネージャー、Googleアナリティクスの方法があり、ほとんどの場合は1回で済みます。1つのURLを申請できるのは1つのアカウントだけです（<a href=\"#source-mc-verify\">オンライン ショップの所有権の証明と申請を行う</a>）。</p><h3>手順3：日本に発送するなら、送料の設定は必須</h3><p>送料の設定は、日本を含む一部の国では、ショッピング広告と無料リスティングに必須です（<a href=\"#source-mc-spec\">Google Merchant Center ヘルプ：商品データ仕様</a>。英語版で対象国に日本が含まれることを確認）。返品ポリシーも商品データに追加し、サイトで見つけやすくします（<a href=\"#source-mc-guidelines\">ガイドラインを遵守してアカウントの承認を維持する</a>）。</p><h2>商品フィードは、必須項目を商品ページの表示と一致させて登録する</h2><p>商品フィード（Merchant Centerの画面では「データソース」）は、商品データ仕様の必須項目を埋め、価格・在庫状況を商品ページ・購入手続きの表示と一致させて登録します。情報が不正確・不足していると、不承認や表示の制限の原因になります（<a href=\"#source-mc-spec\">商品データ仕様</a>。価格・在庫状況の一致は英語版で確認）。</p><p>多くの商品で必須になる項目は次のとおりで、アパレルでは色・サイズ・年齢層・性別も必須です（<a href=\"#source-mc-free\">商品の無料リスティング</a>）。</p><table><thead><tr><th>項目（属性）</th><th>必要な場合</th><th>登録するときの注意</th></tr></thead><tbody><tr><td>ID</td><td>すべての商品</td><td>最大50文字。できればSKU（在庫管理の単位）を使い、更新しても変えない</td></tr><tr><td>タイトル</td><td>すべての商品</td><td>最大150文字。「送料無料」などの宣伝文を入れない</td></tr><tr><td>商品説明</td><td>すべての商品</td><td>最大5,000文字。ショップへのリンクやセール情報を入れない</td></tr><tr><td>商品リンク・商品画像リンク</td><td>すべての商品</td><td>確認済みのドメインを使う。画像に宣伝文・透かし・枠線を入れない</td></tr><tr><td>価格・在庫状況</td><td>すべての商品</td><td>商品ページ・購入手続きの表示と一致させる</td></tr><tr><td>ブランド</td><td>ブランドが明確な新品</td><td>映画・書籍・音楽録音は除く</td></tr><tr><td>GTIN／MPN</td><td>GTINがある商品はGTIN、ない商品はMPN</td><td>正しいと確信できるGTINだけを登録する</td></tr><tr><td>状態</td><td>中古品・再生品</td><td>新品は省略できる</td></tr></tbody></table><p>GTINはメーカーが商品に割り当てる国際的な商品番号、MPNはメーカーの品番です（<a href=\"#source-mc-spec\">商品データ仕様</a>）。すべての商品画像は2027年1月31日から500×500ピクセル以上が必要になるとされているので、小さい画像を使っている場合は先に差し替えます。生成AIで作った画像やタイトルには、AI生成を示す指定が求められます。</p><h3>登録方法は、商品数と更新の頻度で選ぶ</h3><p>商品データの登録方法は、ECプラットフォームとの連携、Googleスプレッドシート、ファイル、API（システム同士でデータをやり取りする仕組み）などから選び、Googleは多数の商品や頻繁な変更にはMerchant APIを勧めています（<a href=\"#source-mc-datasource\">商品データソースを作成する</a>、<a href=\"#source-mc-start\">Merchant Center の利用を開始する</a>）。</p><table><thead><tr><th>登録方法</th><th>向く場合（この記事の判断基準）</th><th>公式ヘルプの説明</th></tr></thead><tbody><tr><td>ECプラットフォームとの連携</td><td>Shopifyなどでショップを運営している</td><td>リンクすると商品が自動で同期される</td></tr><tr><td>Googleスプレッドシート</td><td>商品数が少なく、手で更新できる</td><td>テンプレートを使って登録できる</td></tr><tr><td>ファイル</td><td>受注・在庫のシステムから商品一覧を書き出せる</td><td>手動のアップロードのほか、ファイル転送やGoogle Cloud Storageで送れる</td></tr><tr><td>Merchant API</td><td>商品が多い、価格・在庫を頻繁に変える</td><td>技術的な知識が必要</td></tr></tbody></table><p>どの方法でも、最新の商品データを少なくとも30日おきに送る必要があります（<a href=\"#source-g-shopping-req\">ショッピング広告に関する要件</a>。英語版と照合）。価格・在庫状況が商品ページと一致しないと予防措置として不承認になるため（後の節で説明）、セールで価格を変える日は商品データも同じ日に直します。</p><h2>Google広告とのリンクは管理者権限で行い、リンク先は後から変えられない</h2><p>Google広告とMerchant Centerのリンクは、Merchant Centerの［設定］の［アクセスとサービス］から依頼でき、承認にはMerchant Centerの管理者権限が必要で、両方のアカウントの管理者なら自動で承認されます（<a href=\"#source-mc-link\">Google Merchant Center ヘルプ「Google 広告アカウントを Merchant Center にリンクする」</a>）。始める前に、両方のアカウントにアカウント単位のポリシー違反がないことを確かめます。</p><p>Google広告のアクセス権の種類と、代理店に任せるときに自社が管理者権限を持ち続ける方法は、<a href=\"/blog/google-ads-access-mcc\">Google広告のアクセス権5種類と、代理店のMCCとリンクする手順</a>で解説しています。</p><p>ショッピング キャンペーンはGoogle広告の管理画面で次の順に作り、作成後はリンクしたMerchant Centerのアカウントを変えられません（<a href=\"#source-g-shopping-create\">Google 広告ヘルプ：ショッピング キャンペーンを作成する</a>。英語版と照合）。</p><ol><li>プラスボタン、［新しいキャンペーン］の順に選び、目標（「販売促進」など）を選ぶ</li><li>キャンペーン タイプで［ショッピング］を選び、宣伝する商品があるMerchant Centerのアカウントを選ぶ</li><li>入札単価と1日の予算を設定する。個別クリック単価を選ぶと、広告グループの入札単価を設定できる</li><li>地域を設定する。「すべての国と地域」を選ぶと、商品を販売している国でのみ表示される</li><li>ネットワークを確かめる。初期設定ではGoogle検索ネットワークと検索パートナーに表示される</li><li>広告グループを作り、概要を確かめて［キャンペーンを公開］を選ぶ</li></ol><p>広告は、Merchant Centerの商品データから自動で作られます。購入を成果として数えるには、Google広告のコンバージョン設定も必要です。手順は<a href=\"/blog/google-ads-conversion-setup\">Google広告のコンバージョン設定</a>にまとめています。</p><h2>ショッピング キャンペーンとP-MAXは、配信先と入札を管理したいかで選ぶ</h2><p>配信先をショッピング タブ・検索・画像検索に絞りたい、または入札を手動で調整したいならショッピング キャンペーン、購入を計測できていて配信先と入札を自動に任せられるならP-MAXを選ぶ、というのがこの記事の判断基準です。P-MAXの入札は自動戦略（コンバージョン値の最大化・コンバージョン数の最大化）だけで、ショッピング キャンペーンは個別クリック単価も選べます（<a href=\"#source-g-shopping-about\">ショッピング広告について</a>）。</p><figure><img src=\"/images/blog/google-shopping-merchant-center/campaign-choice.svg\" alt=\"配信先を絞りたいならショッピング キャンペーン、絞らない場合は購入の計測ができ自動入札に任せられるならP-MAX、できないなら計測を整えてショッピング キャンペーンで始める、という分岐の図\" width=\"800\" height=\"700\"><figcaption>図2 ショッピング キャンペーンとP-MAXの選び方。Google 広告ヘルプ「ショッピング広告について」の比較表をもとに、判断の順に並べたもの（Framework作成）</figcaption></figure><p>P-MAXの自動戦略はコンバージョンの数や値を最大化するものなので、購入が計測されていなければ最適化の手がかりがない、というのが定義からの帰結です。なお、Merchant Centerの［マーケティング］の［広告キャンペーン］から作るキャンペーンは、すべてP-MAXになります（<a href=\"#source-mc-promote\">Merchant Center を使用して商品を宣伝する</a>）。ショッピング キャンペーンを使いたい場合は、Google広告の管理画面から作ります。</p><h2>費用はクリック分だけで、月の予算は1日の平均予算×30.4で考える</h2><p>ショッピング キャンペーンの費用はクリック単価制の広告費で、Google広告では1か月の費用の上限がほとんどのキャンペーンで1日の平均予算の30.4倍になるため、月の予算÷30.4を1日の平均予算に入れます（<a href=\"#source-g-shopping-about\">ショッピング広告について</a>、<a href=\"#source-g-budget-cap\">Google 広告ヘルプ：費用の上限について</a>）。</p><p>月の予算が5万円なら1日の平均予算は約1,645円（50,000÷30.4）、10万円なら約3,289円、30万円なら約9,868円です（1円未満は四捨五入）。</p><p>1クリックにかけられる上限は、注文1件の粗利×購入率で出せます。この記事では、購入率を「広告のクリックのうち購入に至った割合」、粗利を「売上から商品の原価を引いた額」とし、この式の値を、広告費と粗利が同じになるクリック単価（損益分岐のクリック単価）と呼びます。たとえば、次の仮定では48円と67.5円になります。</p><table><thead><tr><th>前提（仮定）</th><th>注文1件の粗利</th><th>購入率</th><th>損益分岐のクリック単価</th></tr></thead><tbody><tr><td>客単価6,000円・粗利率40%</td><td>2,400円</td><td>2%</td><td>48円</td></tr><tr><td>客単価15,000円・粗利率30%</td><td>4,500円</td><td>1.5%</td><td>67.5円</td></tr></tbody></table><p>試算は広告費以外の費用（送料の負担、決済手数料、人件費）を含みません。個別クリック単価を使う場合は、この値を入札単価の上限の目安にします。広告費に対する売上の割合で目標を立てる考え方は、<a href=\"/blog/cpa-roas-ltv\">業態別の広告の成果指標の選び方</a>で解説しています。</p><p>費用の構成は、Merchant Center（無料）、広告費（クリック分）、商品データの整備と運用の作業の3つです。作業を外部に任せる場合の支援内容は、<a href=\"/services/operations\">広告運用代行の支援内容</a>にまとめています。</p><h2>表示されないときは、バナー、［注意が必要］タブ、商品ページの順に確かめる</h2><p>商品が表示されないときは、すべての商品に影響するアカウント単位の問題（画面上部のバナー）、商品ごとの問題（［注意が必要］タブ）、価格・在庫の一致、商品ページへのアクセスの順に確かめるのが、この記事の診断の順序です（<a href=\"#source-mc-issues\">Google Merchant Center ヘルプ：Merchant Center に関する問題</a>）。</p><figure><img src=\"/images/blog/google-shopping-merchant-center/disapproval-check.svg\" alt=\"画面上部のバナー、注意が必要タブ、価格と在庫の一致、商品ページへのアクセス、修正と再アップロードの順に確かめる5段階の図\" width=\"800\" height=\"700\"><figcaption>図3 商品が表示されないときに確かめる順番。Google Merchant Center ヘルプ「Merchant Center に関する問題」の内容を、影響の大きい順に並べたもの（Framework作成）</figcaption></figure><ol><li><strong>バナー（設定とポリシーの問題）</strong>：警告期間中に直さないとアカウントが停止され、Google全体で商品が表示されなくなる。重大な問題では警告なしで停止されることもある</li><li><strong>［注意が必要］タブ</strong>：警告の商品は表示されるが成果が制限されることがあり、不承認の商品は表示されない</li><li><strong>価格・在庫の一致</strong>：商品データと商品ページで価格・在庫状況が一致しないと、予防措置として不承認になる。［商品］の［自動化］タブで自動更新を有効にできる</li><li><strong>商品ページへのアクセス</strong>：リンク切れ、robots.txtによるGooglebotのブロック、商品ページから一般的なページへの転送、サーバーエラーがないか</li><li><strong>修正と審査</strong>：商品データを直して再アップロードする。必要に応じて審査をリクエストする</li></ol><p>アカウントを有効に保つため、少なくとも14か月に1回はMerchant Centerにログインします（<a href=\"#source-mc-guidelines\">ガイドラインを遵守してアカウントの承認を維持する</a>。英語版と照合）。</p><h2>ショッピング広告が向くのはEC型で、問い合わせ型は検索広告から始める</h2><p>ショッピング広告が当てはまるのは、価格を決めて商品をネットで販売するEC型で、価格の登録と購入手続きの完了が要件なので、見積もりが必要な問い合わせ型やサービスの予約は、検索広告から始めるのがこの記事の判断基準です（<a href=\"#source-mc-spec\">商品データ仕様</a>、<a href=\"#source-mc-guidelines\">ガイドラインを遵守してアカウントの承認を維持する</a>）。</p><table><thead><tr><th>業態</th><th>ショッピング広告の使いどころ</th><th>先に確かめること</th></tr></thead><tbody><tr><td>EC型（ネットショップ・通販）</td><td>商品名・型番・カテゴリで探される商品</td><td>購入の計測、送料・返品ポリシーの表示、価格の更新の運用</td></tr><tr><td>予約・来店型（店舗・美容室・クリニック）</td><td>店舗やネットで物販をしている商品だけ。施術や来店の予約は対象にしない</td><td>商品をネットで購入できるか。クリニックが扱う医薬品・ヘルスケア関連は制限付きコンテンツ</td></tr><tr><td>問い合わせ型（工務店・士業・BtoBサービス）</td><td>価格が決まっていてネットで注文できる商品があれば検討</td><td>見積もりが必要なものは価格を登録できないため、検索広告を使う</td></tr></tbody></table><p>表は媒体が業種別に定めたものではなく、ショッピング広告が小売業の在庫を宣伝する仕組みであることを当てはめた例です（<a href=\"#source-g-shopping-about\">ショッピング広告について</a>）。Meta広告で商品カタログを使って販売する方法は、<a href=\"/blog/meta-advantage-plus-sales\">Advantage+ セールスキャンペーンとは</a>で扱っています。</p><h2>まとめ</h2><p>まず、7つの要件のチェックリストで自社のネットショップを確かめ、送料と返品ポリシーのページを用意してください。次に、Merchant Centerでアカウントを作り、商品数と更新の頻度に合わせて商品データの登録方法を選びます。</p><p>広告を出す前に、月の予算を30.4で割って1日の平均予算を決め、注文1件の粗利×購入率で損益分岐のクリック単価を計算しておきます。公開後は、商品が表示されなければMerchant Centerの画面上部のバナーと［注意が必要］タブから順に確かめます。</p>",
+  "sources": [
+    {
+      "id": "mc-promote",
+      "title": "Merchant Center を使用して商品を宣伝する",
+      "publisher": "Google Merchant Center ヘルプ",
+      "url": "https://support.google.com/merchants/answer/12500202?hl=ja",
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "id": "g-shopping-req",
+      "title": "ショッピング広告に関する要件",
+      "publisher": "Google 広告ヘルプ",
+      "url": "https://support.google.com/google-ads/answer/6275312?hl=ja",
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "id": "mc-guidelines",
+      "title": "Merchant Center のガイドラインを遵守してアカウントの承認を維持する",
+      "publisher": "Google Merchant Center ヘルプ",
+      "url": "https://support.google.com/merchants/answer/12756116?hl=ja",
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "id": "g-shopping-about",
+      "title": "ショッピング広告について",
+      "publisher": "Google 広告ヘルプ",
+      "url": "https://support.google.com/google-ads/answer/2454022?hl=ja",
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "id": "mc-start",
+      "title": "Merchant Center の利用を開始する",
+      "publisher": "Google Merchant Center ヘルプ",
+      "url": "https://support.google.com/merchants/answer/12159157?hl=ja",
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "id": "mc-free",
+      "title": "商品の無料リスティング",
+      "publisher": "Google Merchant Center ヘルプ",
+      "url": "https://support.google.com/merchants/answer/13889434?hl=ja",
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "id": "mc-onboarding",
+      "title": "Merchant Center のオンボーディングと審査に向けてビジネスとウェブサイトの準備を整える",
+      "publisher": "Google Merchant Center ヘルプ",
+      "url": "https://support.google.com/merchants/checklist/16993969?hl=ja",
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "id": "mc-policy",
+      "title": "Google のショッピング広告とリスティングのポリシー",
+      "publisher": "Google Merchant Center ヘルプ",
+      "url": "https://support.google.com/merchants/answer/6149970?hl=ja",
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "id": "mc-verify",
+      "title": "オンライン ショップの所有権の証明と申請を行う",
+      "publisher": "Google Merchant Center ヘルプ",
+      "url": "https://support.google.com/merchants/answer/11586344?hl=ja",
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "id": "mc-spec",
+      "title": "商品データ仕様",
+      "publisher": "Google Merchant Center ヘルプ",
+      "url": "https://support.google.com/merchants/answer/7052112?hl=ja",
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "id": "mc-datasource",
+      "title": "商品データソースを作成する",
+      "publisher": "Google Merchant Center ヘルプ",
+      "url": "https://support.google.com/merchants/answer/14990942?hl=ja",
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "id": "mc-link",
+      "title": "Google 広告アカウントを Merchant Center にリンクする",
+      "publisher": "Google Merchant Center ヘルプ",
+      "url": "https://support.google.com/merchants/answer/12499498?hl=ja",
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "id": "g-shopping-create",
+      "title": "ショッピング キャンペーンを作成する",
+      "publisher": "Google 広告ヘルプ",
+      "url": "https://support.google.com/google-ads/answer/3455481?hl=ja",
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "id": "g-budget-cap",
+      "title": "費用の上限について",
+      "publisher": "Google 広告ヘルプ",
+      "url": "https://support.google.com/google-ads/answer/10486637?hl=ja",
+      "accessedAt": "2026-12-14"
+    },
+    {
+      "id": "mc-issues",
+      "title": "Merchant Center に関する問題",
+      "publisher": "Google Merchant Center ヘルプ",
+      "url": "https://support.google.com/merchants/answer/12153802?hl=ja",
+      "accessedAt": "2026-12-14"
+    }
+  ]
+}

@@ -128,7 +128,7 @@
 | 91 | utm-parameters | UTMパラメータの付け方：流入元を正しく分ける管理ルール | UTMパラメータ 付け方 | utm_source／キャンペーンURL | I | Web集客 | D | 子 | アナリティクスヘルプ | 命名ルール表 | #59から被リンク | 完了（自動 2026-12-13） |
 | 92 | google-tag-manager-basics | Googleタグマネージャーの基本：タグ管理の始め方 | タグマネージャー 使い方 | GTM 設定 | I | Web集客 | D | 子 | タグマネージャーヘルプ | 権限を分けて運用するときの注意 | #11の子 | 完了（自動 2026-12-13） |
 | 93 | meta-advantage-plus-sales | Advantage+ セールスキャンペーンとは：EC・販売での使いどころ | Advantage+ セールスキャンペーン | Advantage+ ショッピング（旧称） | I | 広告運用 | B | 子 | Metaヘルプ | 計測とカタログの準備で判断（名称は公式で要確認） | #5の子 | 完了（自動 2026-12-14） |
-| 94 | google-shopping-merchant-center | Googleショッピング広告の始め方：Merchant Centerの準備 | Googleショッピング広告 始め方 | Merchant Center 登録／商品フィード | I | 広告運用 | C | 子 | Merchant Centerヘルプ、Google広告ヘルプ | EC事業者の準備とポリシー確認 | #34・#64 | 未着手 |
+| 94 | google-shopping-merchant-center | Googleショッピング広告の始め方：Merchant Centerの準備 | Googleショッピング広告 始め方 | Merchant Center 登録／商品フィード | I | 広告運用 | C | 子 | Merchant Centerヘルプ、Google広告ヘルプ | EC事業者の準備とポリシー確認 | #34・#64 | 完了（自動 2026-12-14） |
 | 95 | tiktok-ads-business | TikTok広告の始め方：企業アカウントと広告の基本 | TikTok広告 始め方 | TikTok 企業アカウント | I | SNSマーケティング | H | 子 | TikTokビジネスヘルプ | 縦型動画素材の準備と少額での始め方 | sns記事の子 | 未着手 |
 | 96 | sns-guideline-company | 企業SNSの運用ルールの作り方：著作権・ステマ・炎上への備え | SNS 運用ルール 企業 | SNSガイドライン 作り方 | I | SNSマーケティング | H | 子 | 文化庁、消費者庁、各SNSガイドライン | 少人数向けの最小限のルール | #32 | 未着手 |
 | 97 | anti-spam-email-law | メルマガ・営業メールと特定電子メール法：同意と表示の基本 | 特定電子メール法 | オプトイン／BtoB 営業メール 法律 | I | マーケティング戦略 | I | 子 | 総務省・消費者庁（ガイドライン）、日本データ通信協会 | 配信前の確認表（一般論） | #75 | 見送り（自社の営業メール運用と整合を社長確認） |
