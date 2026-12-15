@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 660" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="660" fill="#f7f7f4"/>
+  <!-- 1 -->
+  <rect x="30" y="20" width="740" height="100" rx="10" fill="#ffffff" stroke="#191c19" stroke-width="3"/>
+  <text x="50" y="60" font-size="24" font-weight="bold" fill="#191c19">1 報告を送る</text>
+  <text x="50" y="98" font-size="22" fill="#41483c">［クチコミを読む］の［報告］、またはクチコミ管理ツール</text>
+  <path d="M400 122 L400 146" stroke="#806222" stroke-width="3"/>
+  <path d="M390 140 L400 154 L410 140 Z" fill="#806222"/>
+  <!-- 2 -->
+  <rect x="30" y="156" width="740" height="96" rx="10" fill="#ffffff" stroke="#191c19" stroke-width="3"/>
+  <text x="50" y="196" font-size="24" font-weight="bold" fill="#191c19">2 「判定待ち」</text>
+  <text x="50" y="232" font-size="22" fill="#41483c">クチコミの評価には通常数日かかる</text>
+  <path d="M210 254 L210 280" stroke="#806222" stroke-width="3"/>
+  <path d="M200 274 L210 288 L220 274 Z" fill="#806222"/>
+  <path d="M590 254 L590 280" stroke="#806222" stroke-width="3"/>
+  <path d="M580 274 L590 288 L600 274 Z" fill="#806222"/>
+  <!-- results -->
+  <rect x="30" y="290" width="360" height="130" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="50" y="330" font-size="24" font-weight="bold" fill="#191c19">違反あり</text>
+  <text x="50" y="366" font-size="22" fill="#41483c">削除され、マップと</text>
+  <text x="50" y="398" font-size="22" fill="#41483c">検索に表示されない</text>
+  <rect x="410" y="290" width="360" height="130" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="3"/>
+  <text x="430" y="330" font-size="24" font-weight="bold" fill="#191c19">「審査完了 - ポリシー</text>
+  <text x="430" y="364" font-size="24" font-weight="bold" fill="#191c19">違反なし」</text>
+  <text x="430" y="400" font-size="22" fill="#41483c">口コミは公開のまま</text>
+  <path d="M590 422 L590 448" stroke="#806222" stroke-width="3"/>
+  <path d="M580 442 L590 456 L600 442 Z" fill="#806222"/>
+  <!-- 3 -->
+  <rect x="410" y="458" width="360" height="96" rx="10" fill="#ffffff" stroke="#191c19" stroke-width="3"/>
+  <text x="430" y="498" font-size="24" font-weight="bold" fill="#191c19">3 再審査を請求</text>
+  <text x="430" y="534" font-size="22" fill="#41483c">1回限り・10件まで選べる</text>
+  <path d="M590 556 L590 572" stroke="#806222" stroke-width="3"/>
+  <path d="M580 566 L590 580 L600 566 Z" fill="#806222"/>
+  <!-- 4 -->
+  <rect x="30" y="582" width="740" height="64" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="50" y="622" font-size="22" fill="#191c19">4 「エスカレーション済み」→結果はメール（違反なら削除）</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 720" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="720" fill="#f7f7f4"/>
+  <!-- Q1 -->
+  <rect x="30" y="24" width="440" height="116" rx="10" fill="#ffffff" stroke="#191c19" stroke-width="3"/>
+  <text x="50" y="66" font-size="24" font-weight="bold" fill="#191c19">Q1 削除と引き換えに</text>
+  <text x="50" y="102" font-size="24" font-weight="bold" fill="#191c19">金銭などを要求されている？</text>
+  <path d="M472 82 L516 82" stroke="#806222" stroke-width="3"/>
+  <path d="M510 72 L524 82 L510 92 Z" fill="#806222"/>
+  <text x="474" y="70" font-size="22" fill="#806222">はい</text>
+  <rect x="526" y="24" width="250" height="116" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="544" y="62" font-size="24" font-weight="bold" fill="#191c19">恐喝の報告</text>
+  <text x="544" y="94" font-size="22" fill="#41483c">フォームで報告</text>
+  <text x="544" y="124" font-size="22" fill="#41483c">支払わない</text>
+
+  <path d="M250 142 L250 190" stroke="#806222" stroke-width="3"/>
+  <path d="M240 184 L250 198 L260 184 Z" fill="#806222"/>
+  <text x="264" y="176" font-size="22" fill="#806222">いいえ</text>
+
+  <!-- Q2 -->
+  <rect x="30" y="200" width="440" height="140" rx="10" fill="#ffffff" stroke="#191c19" stroke-width="3"/>
+  <text x="50" y="242" font-size="24" font-weight="bold" fill="#191c19">Q2 Googleのポリシーの</text>
+  <text x="50" y="278" font-size="24" font-weight="bold" fill="#191c19">禁止事項に当たる？</text>
+  <text x="50" y="316" font-size="22" fill="#41483c">例：虚偽、利益相反、個人情報</text>
+  <path d="M472 270 L516 270" stroke="#806222" stroke-width="3"/>
+  <path d="M510 260 L524 270 L510 280 Z" fill="#806222"/>
+  <text x="474" y="258" font-size="22" fill="#806222">はい</text>
+  <rect x="526" y="200" width="250" height="140" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="544" y="240" font-size="24" font-weight="bold" fill="#191c19">［報告］する</text>
+  <text x="544" y="274" font-size="22" fill="#41483c">違反なしなら</text>
+  <text x="544" y="304" font-size="22" fill="#41483c">再審査を1回</text>
+
+  <path d="M250 342 L250 390" stroke="#806222" stroke-width="3"/>
+  <path d="M240 384 L250 398 L260 384 Z" fill="#806222"/>
+  <text x="264" y="376" font-size="22" fill="#806222">いいえ</text>
+
+  <!-- Q3 -->
+  <rect x="30" y="400" width="440" height="140" rx="10" fill="#ffffff" stroke="#191c19" stroke-width="3"/>
+  <text x="50" y="442" font-size="24" font-weight="bold" fill="#191c19">Q3 虚偽の内容で会社の</text>
+  <text x="50" y="478" font-size="24" font-weight="bold" fill="#191c19">名誉を傷つけている？</text>
+  <text x="50" y="516" font-size="22" fill="#41483c">法律上の理由があると考える</text>
+  <path d="M472 470 L516 470" stroke="#806222" stroke-width="3"/>
+  <path d="M510 460 L524 470 L510 480 Z" fill="#806222"/>
+  <text x="474" y="458" font-size="22" fill="#806222">はい</text>
+  <rect x="526" y="400" width="250" height="140" rx="10" fill="#ffffff" stroke="#c9a84c" stroke-width="3"/>
+  <text x="544" y="440" font-size="24" font-weight="bold" fill="#191c19">法的な削除</text>
+  <text x="544" y="474" font-size="24" font-weight="bold" fill="#191c19">リクエスト</text>
+  <text x="544" y="510" font-size="22" fill="#41483c">弁護士・相談窓口</text>
+
+  <path d="M250 542 L250 590" stroke="#806222" stroke-width="3"/>
+  <path d="M240 584 L250 598 L260 584 Z" fill="#806222"/>
+  <text x="264" y="576" font-size="22" fill="#806222">いいえ</text>
+
+  <!-- final -->
+  <rect x="30" y="600" width="746" height="100" rx="10" fill="#ffffff" stroke="#e3e2dc" stroke-width="3"/>
+  <text x="50" y="640" font-size="24" font-weight="bold" fill="#191c19">記録を確かめて、返信で事情を伝える</text>
+  <text x="50" y="678" font-size="22" fill="#41483c">節度をもって書かれた不満の体験談は削除されない</text>
+</svg>
