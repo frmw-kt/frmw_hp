@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <rect width="800" height="540" fill="#ffffff"/>
+  <text x="20" y="36" font-size="22" fill="#41483c">更新の対象</text>
+  <text x="340" y="36" font-size="22" fill="#41483c">既定の自動更新（WordPress.org）</text>
+
+  <rect x="20" y="52" width="300" height="88" fill="#191c19"/>
+  <text x="40" y="106" font-size="24" fill="#ffffff" font-weight="bold">本体のマイナー更新</text>
+  <rect x="330" y="52" width="450" height="88" fill="#f7f7f4" stroke="#e3e2dc"/>
+  <text x="350" y="106" font-size="24" fill="#191c19">既定で自動</text>
+
+  <rect x="20" y="152" width="300" height="88" fill="#191c19"/>
+  <text x="40" y="206" font-size="24" fill="#ffffff" font-weight="bold">本体のメジャー更新</text>
+  <rect x="330" y="152" width="450" height="88" fill="#f7f7f4" stroke="#e3e2dc"/>
+  <text x="350" y="190" font-size="22" fill="#191c19">5.6以降の新規の設置は自動</text>
+  <text x="350" y="222" font-size="22" fill="#191c19">それより前からのサイトは設定次第</text>
+
+  <rect x="20" y="252" width="300" height="88" fill="#191c19"/>
+  <text x="40" y="306" font-size="24" fill="#ffffff" font-weight="bold">プラグイン・テーマ</text>
+  <rect x="330" y="252" width="450" height="88" fill="#f3ead3" stroke="#c9a84c"/>
+  <text x="350" y="306" font-size="24" fill="#806222" font-weight="bold">既定は特別な場合だけ自動</text>
+
+  <rect x="20" y="352" width="300" height="88" fill="#191c19"/>
+  <text x="40" y="406" font-size="24" fill="#ffffff" font-weight="bold">PHP・データベース</text>
+  <rect x="330" y="352" width="450" height="88" fill="#f3ead3" stroke="#c9a84c"/>
+  <text x="350" y="390" font-size="22" fill="#806222" font-weight="bold">サーバー側で更新する</text>
+  <text x="350" y="422" font-size="22" fill="#41483c">推奨はPHP 8.3以上</text>
+
+  <rect x="20" y="460" width="760" height="64" rx="8" fill="#ffffff" stroke="#c9a84c" stroke-width="2"/>
+  <text x="40" y="501" font-size="22" fill="#191c19">更新の前にバックアップ → 更新後に管理画面で版を確かめる</text>
+</svg>

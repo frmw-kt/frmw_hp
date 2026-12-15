@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" font-family="Hiragino Sans, Hiragino Kaku Gothic ProN, Noto Sans JP, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#41483c"/></marker>
+  </defs>
+  <rect width="800" height="800" fill="#ffffff"/>
+
+  <!-- Q1 -->
+  <rect x="20" y="20" width="470" height="100" rx="8" fill="#f7f7f4" stroke="#191c19" stroke-width="2"/>
+  <text x="40" y="60" font-size="24" fill="#191c19" font-weight="bold">①社内の人が自分で更新する</text>
+  <text x="40" y="96" font-size="24" fill="#191c19" font-weight="bold">ページがある？（お知らせ・事例）</text>
+  <!-- R1 -->
+  <line x1="490" y1="70" x2="548" y2="70" stroke="#41483c" stroke-width="2" marker-end="url(#a)"/>
+  <text x="500" y="58" font-size="22" fill="#806222">いいえ</text>
+  <rect x="552" y="20" width="228" height="100" rx="8" fill="#f3ead3" stroke="#c9a84c" stroke-width="2"/>
+  <text x="666" y="60" font-size="24" fill="#806222" text-anchor="middle" font-weight="bold">静的サイト</text>
+  <text x="666" y="96" font-size="22" fill="#41483c" text-anchor="middle">更新は依頼する</text>
+
+  <line x1="255" y1="120" x2="255" y2="176" stroke="#41483c" stroke-width="2" marker-end="url(#a)"/>
+  <text x="268" y="156" font-size="22" fill="#806222">はい</text>
+
+  <!-- Q2 -->
+  <rect x="20" y="180" width="470" height="100" rx="8" fill="#f7f7f4" stroke="#191c19" stroke-width="2"/>
+  <text x="40" y="220" font-size="24" fill="#191c19" font-weight="bold">②必要な機能は、サービスの</text>
+  <text x="40" y="256" font-size="24" fill="#191c19" font-weight="bold">標準の機能で足りる？</text>
+  <line x1="490" y1="230" x2="548" y2="230" stroke="#41483c" stroke-width="2" marker-end="url(#a)"/>
+  <text x="508" y="218" font-size="22" fill="#806222">はい</text>
+  <rect x="552" y="180" width="228" height="100" rx="8" fill="#f3ead3" stroke="#c9a84c" stroke-width="2"/>
+  <text x="666" y="220" font-size="24" fill="#806222" text-anchor="middle" font-weight="bold">ノーコード型</text>
+  <text x="666" y="256" font-size="22" fill="#41483c" text-anchor="middle">サーバー管理なし</text>
+
+  <line x1="255" y1="280" x2="255" y2="336" stroke="#41483c" stroke-width="2" marker-end="url(#a)"/>
+  <text x="268" y="316" font-size="22" fill="#806222">いいえ</text>
+
+  <!-- Q3 -->
+  <rect x="20" y="340" width="470" height="100" rx="8" fill="#f7f7f4" stroke="#191c19" stroke-width="2"/>
+  <text x="40" y="380" font-size="24" fill="#191c19" font-weight="bold">③本体・プラグイン・PHPの更新</text>
+  <text x="40" y="416" font-size="24" fill="#191c19" font-weight="bold">を担う人か保守契約がある？</text>
+  <line x1="490" y1="390" x2="548" y2="390" stroke="#41483c" stroke-width="2" marker-end="url(#a)"/>
+  <text x="508" y="378" font-size="22" fill="#806222">はい</text>
+  <rect x="552" y="340" width="228" height="100" rx="8" fill="#f3ead3" stroke="#c9a84c" stroke-width="2"/>
+  <text x="666" y="380" font-size="24" fill="#806222" text-anchor="middle" font-weight="bold">WordPress</text>
+  <text x="666" y="416" font-size="22" fill="#41483c" text-anchor="middle">機能を追加できる</text>
+
+  <line x1="255" y1="440" x2="255" y2="496" stroke="#41483c" stroke-width="2" marker-end="url(#a)"/>
+  <text x="268" y="476" font-size="22" fill="#806222">いいえ</text>
+
+  <!-- R4 -->
+  <rect x="20" y="500" width="760" height="120" rx="8" fill="#ffffff" stroke="#c9a84c" stroke-width="2"/>
+  <text x="40" y="544" font-size="22" fill="#191c19">保守を契約に入れてからWordPressにするか、</text>
+  <text x="40" y="580" font-size="22" fill="#191c19">予約・決済などを外部のサービスに分けて</text>
+  <text x="40" y="608" font-size="22" fill="#191c19">ノーコード型にする</text>
+
+  <!-- common -->
+  <rect x="20" y="660" width="760" height="120" rx="8" fill="#191c19"/>
+  <text x="40" y="704" font-size="24" fill="#c9a84c" font-weight="bold">どれを選んでも契約前に確かめる</text>
+  <text x="40" y="748" font-size="22" fill="#ffffff">データの書き出し、301リダイレクト、管理者の名義</text>
+</svg>
